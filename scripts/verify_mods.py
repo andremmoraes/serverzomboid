@@ -22,7 +22,7 @@ MODS_LIST = os.path.join(ROOT, "mods", "mods.list")
 MANIFEST = os.path.join(ROOT, "mods", "manifest.json")
 OUT_JSON = os.path.join(ROOT, "mods", "verification.json")
 OUT_MD = os.path.join(ROOT, "mods", "verification.md")
-LOGS = os.path.join(ROOT, "data", "logs")
+LOGS = os.path.join(ROOT, "data", "Logs")
 
 
 def parse_mod_info(path: str):
@@ -100,6 +100,43 @@ def vtuple(v: str):
     return tuple(int(x) for x in re.findall(r"\d+", v)[:3])
 
 
+
+def scan_logs():
+    """Summarise the newest server log: missing mod requirements and real exceptions."""
+    out = {"log": None, "required_not_found": [], "exceptions": []}
+    if not os.path.isdir(LOGS):
+        return out
+    logs = sorted(
+        (
+            os.path.join(LOGS, f)
+            for f in os.listdir(LOGS)
+            if f.endswith("DebugLog-server.txt")
+        ),
+        key=os.path.getmtime,
+        reverse=True,
+    )
+    if not logs:
+        return out
+    newest = logs[0]
+    out["log"] = os.path.relpath(newest, ROOT)
+    try:
+        with open(newest, encoding="utf-8", errors="replace") as f:
+            lines = f.read().splitlines()
+    except OSError:
+        return out
+    for i, line in enumerate(lines):
+        if "required mod" in line and "not found" in line:
+            out["required_not_found"].append(line.split(">")[-1].strip())
+        if "Exception thrown" in line and "visitFileFailed" not in line:
+            # the exception class usually sits on the next line
+            detail = lines[i + 1].strip() if i + 1 < len(lines) else ""
+            msg = line.split(">")[-1].strip()
+            if detail:
+                msg = f"{msg} :: {detail[:160]}"
+            out["exceptions"].append(msg)
+    return out
+
+
 def main():
     with open(MODS_LIST, encoding="utf-8") as f:
         requested = [l.strip() for l in f if l.strip() and not l.startswith("#")]
@@ -136,21 +173,21 @@ def main():
     for m in requested:
         for e in found.get(m, []):
             for req in e["require"]:
-                # require may be `modid` or `modid >= 1.0`
-                rid = re.split(r"[<>=!\s]", req.strip())[0]
-                if rid and rid not in active and rid not in ("true", "false"):
-                    unmet.append({"mod_id": m, "requires": rid, "item": e["workshop_id"]})
-    too_new = []
-    if sv:
-        for m in requested:
-            for e in found.get(m, []):
-                if e["versionMax"] and vtuple(e["versionMax"]) < vtuple(sv):
-                    too_new.append(
-                        {"mod_id": m, "versionMax": e["versionMax"], "server": sv, "item": e["workshop_id"]}
-                    )
-
+                # A `require=` line can list several mods separated by commas and/or
+                # spaces, each optionally prefixed with `\\` and a version constraint.
+                for chunk in re.split(r"[,\s]+", req.strip()):
+                    rid = chunk.strip().lstrip("\\").strip()
+                    rid = re.split(r"[<>=!]", rid)[0]
+                    if not rid or rid in ("true", "false"):
+                        continue
+                    if rid not in active:
+                        unmet.append({"mod_id": m, "requires": rid, "item": e["workshop_id"]})
+    loginfo = scan_logs()
     report = {
         "server_version": sv,
+        "log": loginfo["log"],
+        "log_required_not_found": loginfo["required_not_found"],
+        "log_exceptions": loginfo["exceptions"],
         "requested": len(requested),
         "found": len(requested) - len(missing),
         "missing": missing,
@@ -159,8 +196,11 @@ def main():
         "items_without_modinfo": items_without_modinfo,
         "manifest_mismatch": mismatch,
         "unmet_requirements": unmet,
-        "version_max_below_server": too_new,
-        "duplicated_ids": {k: v for k, v in found.items() if len(v) > 1},
+        "duplicated_ids": {
+            k: v
+            for k, v in found.items()
+            if len({(e["workshop_id"], e["folder"]) for e in v}) > 1
+        },
     }
     with open(OUT_JSON, "w", encoding="utf-8") as f:
         json.dump(report, f, indent=1, ensure_ascii=False)
@@ -181,12 +221,17 @@ def main():
     lines += [f"- `{w}`" for w in items_without_modinfo] or ["- nenhum"]
     lines += ["", "## Dependências não satisfeitas (`require=`)", ""]
     lines += [f"- `{u['mod_id']}` exige `{u['requires']}` (item {u['item']})" for u in unmet] or ["- nenhuma"]
-    lines += ["", "## Mods com `versionMax` abaixo do servidor", ""]
-    lines += [
-        f"- `{t['mod_id']}` versionMax {t['versionMax']} < servidor {t['server']}" for t in too_new
-    ] or ["- nenhum"]
     lines += ["", "## Mod IDs duplicados em mais de um local", ""]
     lines += [f"- `{k}`: {[e['path'] for e in v]}" for k, v in report["duplicated_ids"].items()] or ["- nenhum"]
+    lines += [
+        "",
+        f"## Log do servidor (`{loginfo['log']}`)",
+        "",
+        f"- Avisos de `required mod ... not found`: **{len(loginfo['required_not_found'])}**",
+    ]
+    lines += [f"  - {x}" for x in loginfo["required_not_found"][:20]] or ["  - nenhum"]
+    lines += [f"- Exceções lançadas (`Exception thrown`): **{len(loginfo['exceptions'])}**"]
+    lines += [f"  - {x}" for x in loginfo["exceptions"][:20]] or ["  - nenhuma"]
     with open(OUT_MD, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
 

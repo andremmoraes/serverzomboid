@@ -1,0 +1,3749 @@
+{
+ "server_version": "42.23.0",
+ "log": "data/Logs/2026-12-26_06-01_DebugLog-server.txt",
+ "log_required_not_found": [],
+ "log_exceptions": [
+  "Exception thrown :: java.lang.RuntimeException: attempted index: render of non-table: null at KahluaThread.tableget(KahluaThread.java:1417).",
+  "Exception thrown java.util.MissingFormatArgumentException: Format specifier '% f' at Formatter.format(null:-1). Message: ERROR: Missing arguments for \"Sandbox_ExplosivesOptions_FireDamageMultiplier_tooltip\". :: [26-12-26 06:05:09.797] WARN : General      f:0 st:3,139,449,235> Translator.reportMissingArgumentsFromPastAbuse> Exception thrown java.util.FormatFlagsConversi",
+  "Exception thrown java.util.FormatFlagsConversionMismatchException: Conversion = b, Flags =   at Formatter$FormatSpecifier.failMismatch(null:-1). Message: ERROR: Formatting \"Sandbox_ModernFirearmsSystemDamageSandbox_FirearmDamage_tooltip\". :: [26-12-26 06:05:09.975] LOG  : Lua          f:0 st:3,139,449,413> ArmasB42: Warning, AttachedWeaponDefinitions missing category: bladeBack.",
+  "Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: SweatWorkzSpotPullUp at IsoPropertyType.lookup(IsoPropertyType",
+  "Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: IsVerticalPipe at IsoPropertyType.lookup(IsoPropertyType.java:",
+  "Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: FlatTextureOffset at IsoPropertyType.lookup(IsoPropertyType.ja",
+  "Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: SweatWorkzSpot at IsoPropertyType.lookup(IsoPropertyType.java:",
+  "Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: IsDrainPipe at IsoPropertyType.lookup(IsoPropertyType.java:278",
+  "Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: SweatWorkzStation at IsoPropertyType.lookup(IsoPropertyType.ja",
+  "Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: SweatWorkzMatCart at IsoPropertyType.lookup(IsoPropertyType.ja",
+  "Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: TunaRackPiece at IsoPropertyType.lookup(IsoPropertyType.java:2",
+  "Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: SweatWorkzYogaMat at IsoPropertyType.lookup(IsoPropertyType.ja",
+  "Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: TunaERPiece at IsoPropertyType.lookup(IsoPropertyType.java:278",
+  "Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: IsGutterPipe at IsoPropertyType.lookup(IsoPropertyType.java:27"
+ ],
+ "requested": 198,
+ "found": 198,
+ "missing": [],
+ "workshop_items_expected": 164,
+ "workshop_items_downloaded": 164,
+ "items_without_modinfo": [],
+ "manifest_mismatch": [],
+ "unmet_requirements": [
+  {
+   "mod_id": "ExcavationIndoorPatch",
+   "requires": "Excavation",
+   "item": "3797745688"
+  }
+ ],
+ "duplicated_ids": {
+  "89defender": [
+   {
+    "workshop_id": "3570973322",
+    "folder": "89defender",
+    "path": "workshop/content/108600/3570973322/mods/89defender",
+    "name": "'89 LAND ROVER Defender",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3570973322",
+    "folder": "42.20",
+    "path": "workshop/content/108600/3570973322/mods/89defender/42.20",
+    "name": "'89 LAND ROVER Defender",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3570973322",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3570973322/mods/89defender/42.0",
+    "name": "'89 LAND ROVER Defender",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3570973322",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3570973322/mods/89defender/42.13",
+    "name": "'89 LAND ROVER Defender",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "82jeepJ10t": [
+   {
+    "workshop_id": "2886832257",
+    "folder": "82jeepJ10t",
+    "path": "workshop/content/108600/2886832257/mods/82jeepJ10t",
+    "name": "'82 Jeep J10 Mellow Yellow",
+    "require": [
+     "82jeepJ10"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2886832257",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2886832257/mods/82jeepJ10t/42.0",
+    "name": "'82 Jeep J10 Mellow Yellow",
+    "require": [
+     "\\82jeepJ10"
+    ],
+    "versionMax": null
+   }
+  ],
+  "82jeepJ10": [
+   {
+    "workshop_id": "2886832257",
+    "folder": "82jeepJ10",
+    "path": "workshop/content/108600/2886832257/mods/82jeepJ10",
+    "name": "'82 Jeep J10",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2886832257",
+    "folder": "42.20",
+    "path": "workshop/content/108600/2886832257/mods/82jeepJ10/42.20",
+    "name": "'82 Jeep J10",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2886832257",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2886832257/mods/82jeepJ10/42.0",
+    "name": "'82 Jeep J10",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2886832257",
+    "folder": "42.13",
+    "path": "workshop/content/108600/2886832257/mods/82jeepJ10/42.13",
+    "name": "'82 Jeep J10",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "89trooper": [
+   {
+    "workshop_id": "2932549988",
+    "folder": "89trooper",
+    "path": "workshop/content/108600/2932549988/mods/89trooper",
+    "name": "'89 Isuzu Trooper",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2932549988",
+    "folder": "42.20",
+    "path": "workshop/content/108600/2932549988/mods/89trooper/42.20",
+    "name": "'89 Isuzu Trooper",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2932549988",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2932549988/mods/89trooper/42.0",
+    "name": "'89 Isuzu Trooper",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2932549988",
+    "folder": "42.13",
+    "path": "workshop/content/108600/2932549988/mods/89trooper/42.13",
+    "name": "'89 Isuzu Trooper",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "manageContainers": [
+   {
+    "workshop_id": "2650547917",
+    "folder": "ManageContainers",
+    "path": "workshop/content/108600/2650547917/mods/ManageContainers",
+    "name": "Manage Containers",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2650547917",
+    "folder": "42",
+    "path": "workshop/content/108600/2650547917/mods/ManageContainers/42",
+    "name": "Manage Containers",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "67commando": [
+   {
+    "workshop_id": "2478247379",
+    "folder": "67commando",
+    "path": "workshop/content/108600/2478247379/mods/67commando",
+    "name": "'67 M706 Cadillac Gage Commando V100",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2478247379",
+    "folder": "42.20",
+    "path": "workshop/content/108600/2478247379/mods/67commando/42.20",
+    "name": "'67 M706 Cadillac Gage Commando V100",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2478247379",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2478247379/mods/67commando/42.0",
+    "name": "'67 M706 Cadillac Gage Commando V100",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2478247379",
+    "folder": "42.13",
+    "path": "workshop/content/108600/2478247379/mods/67commando/42.13",
+    "name": "'67 M706 Cadillac Gage Commando V100",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "69charger": [
+   {
+    "workshop_id": "3631989559",
+    "folder": "69charger",
+    "path": "workshop/content/108600/3631989559/mods/69charger",
+    "name": "'69 Dodge Charger",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3631989559",
+    "folder": "42.20",
+    "path": "workshop/content/108600/3631989559/mods/69charger/42.20",
+    "name": "'69 Dodge Charger",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3631989559",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3631989559/mods/69charger/42.0",
+    "name": "'69 Dodge Charger",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3631989559",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3631989559/mods/69charger/42.13",
+    "name": "'69 Dodge Charger",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "StarlitLibrary": [
+   {
+    "workshop_id": "3378285185",
+    "folder": "StarlitLibrary",
+    "path": "workshop/content/108600/3378285185/mods/StarlitLibrary",
+    "name": "Starlit Library",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3378285185",
+    "folder": "42.15",
+    "path": "workshop/content/108600/3378285185/mods/StarlitLibrary/42.15",
+    "name": "Starlit Library",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "PropaneExchangeCabinet": [
+   {
+    "workshop_id": "3763470184",
+    "folder": "PropaneExchangeCabinet",
+    "path": "workshop/content/108600/3763470184/mods/PropaneExchangeCabinet",
+    "name": "Propane Exchange Cabinet",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3763470184",
+    "folder": "42",
+    "path": "workshop/content/108600/3763470184/mods/PropaneExchangeCabinet/42",
+    "name": "Propane Exchange Cabinet",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "SimpleReadWhileWalking41": [
+   {
+    "workshop_id": "2845952197",
+    "folder": "SimpleReadWhileWalking",
+    "path": "workshop/content/108600/2845952197/mods/SimpleReadWhileWalking",
+    "name": "Read While Walking",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2845952197",
+    "folder": "42",
+    "path": "workshop/content/108600/2845952197/mods/SimpleReadWhileWalking/42",
+    "name": "Read While Walking",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "84gageV300": [
+   {
+    "workshop_id": "3171184800",
+    "folder": "84gageV300",
+    "path": "workshop/content/108600/3171184800/mods/84gageV300",
+    "name": "'84 Cadillac Gage LAV-300",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3171184800",
+    "folder": "42.17",
+    "path": "workshop/content/108600/3171184800/mods/84gageV300/42.17",
+    "name": "'84 Cadillac Gage LAV-300",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "cobbM540": [
+   {
+    "workshop_id": "3722240318",
+    "folder": "cobbM540",
+    "path": "workshop/content/108600/3722240318/mods/cobbM540",
+    "name": "Cobb Motor Company M540",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3722240318",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3722240318/mods/cobbM540/42.13",
+    "name": "Cobb Motor Company M540",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "93fordF350": [
+   {
+    "workshop_id": "3073430075",
+    "folder": "93fordF350",
+    "path": "workshop/content/108600/3073430075/mods/93fordF350",
+    "name": "'93 Ford F-Series",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3073430075",
+    "folder": "42.20",
+    "path": "workshop/content/108600/3073430075/mods/93fordF350/42.20",
+    "name": "'93 Ford F-Series",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3073430075",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3073430075/mods/93fordF350/42.0",
+    "name": "'93 Ford F-Series",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3073430075",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3073430075/mods/93fordF350/42.13",
+    "name": "'93 Ford F-Series",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "TaillightsAndStoplights": [
+   {
+    "workshop_id": "3687394815",
+    "folder": "Taillights and Stoplights",
+    "path": "workshop/content/108600/3687394815/mods/Taillights and Stoplights",
+    "name": "Taillights and stoplights",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3687394815",
+    "folder": "42",
+    "path": "workshop/content/108600/3687394815/mods/Taillights and Stoplights/42",
+    "name": "Taillights and stoplights",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "Mad Crafter": [
+   {
+    "workshop_id": "3418701509",
+    "folder": "42.12",
+    "path": "workshop/content/108600/3418701509/mods/MadCrafter/42.12",
+    "name": "Mad Crafter",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3418701509",
+    "folder": "42.15",
+    "path": "workshop/content/108600/3418701509/mods/MadCrafter/42.15",
+    "name": "Mad Crafter",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3418701509",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3418701509/mods/MadCrafter/42.13",
+    "name": "Mad Crafter",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "FunctionalGutters": [
+   {
+    "workshop_id": "3439305933",
+    "folder": "42.15",
+    "path": "workshop/content/108600/3439305933/mods/FunctionalGutters/42.15",
+    "name": "[B42] Functional Gutters",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3439305933",
+    "folder": "common",
+    "path": "workshop/content/108600/3439305933/mods/FunctionalGutters/common",
+    "name": "[B42] Functional Gutters",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "LongHeMeleeDurabilityB42": [
+   {
+    "workshop_id": "3757543048",
+    "folder": "LongHeMeleeDurabilityB42",
+    "path": "workshop/content/108600/3757543048/mods/LongHeMeleeDurabilityB42",
+    "name": "LongHe Melee Durability B42",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3757543048",
+    "folder": "42",
+    "path": "workshop/content/108600/3757543048/mods/LongHeMeleeDurabilityB42/42",
+    "name": "LongHe Melee Durability B42",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "haloM12warthog": [
+   {
+    "workshop_id": "2682411284",
+    "folder": "m12warthog",
+    "path": "workshop/content/108600/2682411284/mods/m12warthog",
+    "name": "M12 Warthog FAV",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2682411284",
+    "folder": "42.20",
+    "path": "workshop/content/108600/2682411284/mods/m12warthog/42.20",
+    "name": "M12 Warthog FAV",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "88chevyS10": [
+   {
+    "workshop_id": "2886832936",
+    "folder": "88chevyS10",
+    "path": "workshop/content/108600/2886832936/mods/88chevyS10",
+    "name": "'88 Chevrolet S10",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2886832936",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2886832936/mods/88chevyS10/42.0",
+    "name": "'88 Chevrolet S10",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2886832936",
+    "folder": "42.13",
+    "path": "workshop/content/108600/2886832936/mods/88chevyS10/42.13",
+    "name": "'88 Chevrolet S10",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "BarricadesRebuilt": [
+   {
+    "workshop_id": "3795855624",
+    "folder": "BarricadesRebuilt",
+    "path": "workshop/content/108600/3795855624/mods/BarricadesRebuilt",
+    "name": "Barricades Rebuilt 2.3",
+    "require": [
+     "UnofficialMappersCommunityTilePack"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3795855624",
+    "folder": "42",
+    "path": "workshop/content/108600/3795855624/mods/BarricadesRebuilt/42",
+    "name": "Barricades Rebuilt 2.3",
+    "require": [
+     "UnofficialMappersCommunityTilePack"
+    ],
+    "versionMax": null
+   }
+  ],
+  "69fordMustangExtra": [
+   {
+    "workshop_id": "3756938756",
+    "folder": "69fordMustangExtra",
+    "path": "workshop/content/108600/3756938756/mods/69fordMustangExtra",
+    "name": "'69 Ford Mustang Extra Textures",
+    "require": [
+     "69fordMustang"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3756938756",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3756938756/mods/69fordMustangExtra/42.13",
+    "name": "'69 Ford Mustang Extra Textures",
+    "require": [
+     "\\69fordMustang"
+    ],
+    "versionMax": null
+   }
+  ],
+  "69fordMustang": [
+   {
+    "workshop_id": "3756938756",
+    "folder": "69fordMustang",
+    "path": "workshop/content/108600/3756938756/mods/69fordMustang",
+    "name": "'69 Ford Mustang",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3756938756",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3756938756/mods/69fordMustang/42.13",
+    "name": "'69 Ford Mustang",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "87fordB700": [
+   {
+    "workshop_id": "3110911330",
+    "folder": "87fordB700",
+    "path": "workshop/content/108600/3110911330/mods/87fordB700",
+    "name": "'87 Ford B700/F700 Trucks",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3110911330",
+    "folder": "42.20",
+    "path": "workshop/content/108600/3110911330/mods/87fordB700/42.20",
+    "name": "'87 Ford B700/F700 Trucks",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3110911330",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3110911330/mods/87fordB700/42.0",
+    "name": "'87 Ford B700/F700 Trucks",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3110911330",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3110911330/mods/87fordB700/42.13",
+    "name": "'87 Ford B700/F700 Trucks",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "CleanHotBar": [
+   {
+    "workshop_id": "3461263912",
+    "folder": "42.15",
+    "path": "workshop/content/108600/3461263912/mods/CleanHotBar/42.15",
+    "name": "CleanHotBar",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3461263912",
+    "folder": "42",
+    "path": "workshop/content/108600/3461263912/mods/CleanHotBar/42",
+    "name": "CleanHotBar",
+    "require": [],
+    "versionMax": "42.14.99"
+   }
+  ],
+  "78amgeneralM35A2": [
+   {
+    "workshop_id": "2799152995",
+    "folder": "78amgeneralM35A2",
+    "path": "workshop/content/108600/2799152995/mods/78amgeneralM35A2",
+    "name": "'78 AM General M35 Series Trucks",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2799152995",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2799152995/mods/78amgeneralM35A2/42.0",
+    "name": "'78 AM General M35 Series Trucks",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2799152995",
+    "folder": "42.13",
+    "path": "workshop/content/108600/2799152995/mods/78amgeneralM35A2/42.13",
+    "name": "'78 AM General M35 Series Trucks",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "78amgeneralM50A3": [
+   {
+    "workshop_id": "2799152995",
+    "folder": "78amgeneralM50A3",
+    "path": "workshop/content/108600/2799152995/mods/78amgeneralM50A3",
+    "name": "'78 AM General M50A3 Water Tanker",
+    "require": [
+     "78amgeneralM35A2"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2799152995",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2799152995/mods/78amgeneralM50A3/42.0",
+    "name": "'78 AM General M50A3 Water Tanker",
+    "require": [
+     "\\78amgeneralM35A2"
+    ],
+    "versionMax": null
+   }
+  ],
+  "78amgeneralM49A2C": [
+   {
+    "workshop_id": "2799152995",
+    "folder": "78amgeneralM49A2C",
+    "path": "workshop/content/108600/2799152995/mods/78amgeneralM49A2C",
+    "name": "'78 AM General M49A2C",
+    "require": [
+     "78amgeneralM35A2"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2799152995",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2799152995/mods/78amgeneralM49A2C/42.0",
+    "name": "'78 AM General M49A2C",
+    "require": [
+     "\\78amgeneralM35A2"
+    ],
+    "versionMax": null
+   }
+  ],
+  "78amgeneralM62": [
+   {
+    "workshop_id": "2799152995",
+    "folder": "78amgeneralM62",
+    "path": "workshop/content/108600/2799152995/mods/78amgeneralM62",
+    "name": "'78 AM General M62 Wrecker",
+    "require": [
+     "78amgeneralM35A2"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2799152995",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2799152995/mods/78amgeneralM62/42.0",
+    "name": "'78 AM General M62 Wrecker",
+    "require": [
+     "\\78amgeneralM35A2"
+    ],
+    "versionMax": null
+   }
+  ],
+  "77firebird": [
+   {
+    "workshop_id": "3346905070",
+    "folder": "77firebird",
+    "path": "workshop/content/108600/3346905070/mods/77firebird",
+    "name": "'77 Pontiac Firebird",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3346905070",
+    "folder": "42.20",
+    "path": "workshop/content/108600/3346905070/mods/77firebird/42.20",
+    "name": "'77 Pontiac Firebird",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3346905070",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3346905070/mods/77firebird/42.0",
+    "name": "'77 Pontiac Firebird",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3346905070",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3346905070/mods/77firebird/42.13",
+    "name": "'77 Pontiac Firebird",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "ShelterHold_Beehive": [
+   {
+    "workshop_id": "3596827035",
+    "folder": "42",
+    "path": "workshop/content/108600/3596827035/mods/ShelterHold_Beehive/42",
+    "name": "ShelterHold: Beehive",
+    "require": [
+     "\\NeatUI_Framework"
+    ],
+    "versionMax": "42.12.99"
+   },
+   {
+    "workshop_id": "3596827035",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3596827035/mods/ShelterHold_Beehive/42.13",
+    "name": "ShelterHold: Beehive",
+    "require": [
+     "\\NeatUI_Framework"
+    ],
+    "versionMax": null
+   }
+  ],
+  "95impreza": [
+   {
+    "workshop_id": "3647735736",
+    "folder": "95impreza",
+    "path": "workshop/content/108600/3647735736/mods/95impreza",
+    "name": "'95 Subaru Impreza WRX STI",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3647735736",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3647735736/mods/95impreza/42.0",
+    "name": "'95 Subaru Impreza WRX STI",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3647735736",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3647735736/mods/95impreza/42.13",
+    "name": "'95 Subaru Impreza WRX STI",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "Neat_Crafting_AddonXP": [
+   {
+    "workshop_id": "3540503606",
+    "folder": "42.15",
+    "path": "workshop/content/108600/3540503606/mods/NeatCrafting_XP/42.15",
+    "name": "Neat Crafting – XP & Mod Display",
+    "require": [
+     "Neat_Crafting"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3540503606",
+    "folder": "42",
+    "path": "workshop/content/108600/3540503606/mods/NeatCrafting_XP/42",
+    "name": "Neat Crafting – XP & Mod Display [B42.12]",
+    "require": [
+     "\\Neat_Crafting"
+    ],
+    "versionMax": "42.12"
+   },
+   {
+    "workshop_id": "3540503606",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3540503606/mods/NeatCrafting_XP/42.13",
+    "name": "Neat Crafting – XP & Mod Display [B42.13-B42.14]",
+    "require": [
+     "\\Neat_Crafting"
+    ],
+    "versionMax": "42.14"
+   }
+  ],
+  "Neat_Building_AddonXP": [
+   {
+    "workshop_id": "3540503606",
+    "folder": "42.12",
+    "path": "workshop/content/108600/3540503606/mods/NeatBuilding_XP/42.12",
+    "name": "Neat Building – XP & Mod Display [B42.12]",
+    "require": [],
+    "versionMax": "42.12"
+   },
+   {
+    "workshop_id": "3540503606",
+    "folder": "42.15",
+    "path": "workshop/content/108600/3540503606/mods/NeatBuilding_XP/42.15",
+    "name": "Neat Building – XP & Mod Display",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3540503606",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3540503606/mods/NeatBuilding_XP/42.13",
+    "name": "Neat Building – XP & Mod Display [B42.13-B42.14]",
+    "require": [],
+    "versionMax": "42.14"
+   }
+  ],
+  "BicycleMod": [
+   {
+    "workshop_id": "3461415167",
+    "folder": "42.20",
+    "path": "workshop/content/108600/3461415167/mods/Bicycle/42.20",
+    "name": "[B42.15+/MP] Bicycle!",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3461415167",
+    "folder": "42.12",
+    "path": "workshop/content/108600/3461415167/mods/Bicycle/42.12",
+    "name": "[B42.12+] Bicycle!",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3461415167",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3461415167/mods/Bicycle/42.13",
+    "name": "[B42.15+/MP] Bicycle!",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "PNV": [
+   {
+    "workshop_id": "3470491629",
+    "folder": "Night Vision",
+    "path": "workshop/content/108600/3470491629/mods/Night Vision",
+    "name": "Night Vision Goggles",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3470491629",
+    "folder": "42.12",
+    "path": "workshop/content/108600/3470491629/mods/Night Vision/42.12",
+    "name": "Night Vision Goggles",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3470491629",
+    "folder": "42.15",
+    "path": "workshop/content/108600/3470491629/mods/Night Vision/42.15",
+    "name": "Night Vision Goggles",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3470491629",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3470491629/mods/Night Vision/42.13",
+    "name": "Night Vision Goggles",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "96lancerEVO": [
+   {
+    "workshop_id": "3647736504",
+    "folder": "96lancerEVO",
+    "path": "workshop/content/108600/3647736504/mods/96lancerEVO",
+    "name": "'96 Mitsubishi Lancer EVO IV",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3647736504",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3647736504/mods/96lancerEVO/42.0",
+    "name": "'96 Mitsubishi Lancer EVO IV",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3647736504",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3647736504/mods/96lancerEVO/42.13",
+    "name": "'96 Mitsubishi Lancer EVO IV",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "GydeTraitMags": [
+   {
+    "workshop_id": "3342191739",
+    "folder": "GydeTraitMagazines",
+    "path": "workshop/content/108600/3342191739/mods/GydeTraitMagazines",
+    "name": "Gyde's Trait Magazines",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3342191739",
+    "folder": "42.15",
+    "path": "workshop/content/108600/3342191739/mods/GydeTraitMagazines/42.15",
+    "name": "Gyde's Trait Magazines",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3342191739",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3342191739/mods/GydeTraitMagazines/42.0",
+    "name": "Gyde's Trait Magazines",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3342191739",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3342191739/mods/GydeTraitMagazines/42.13",
+    "name": "Gyde's Trait Magazines",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3342191739",
+    "folder": "42.20.1",
+    "path": "workshop/content/108600/3342191739/mods/GydeTraitMagazines/42.20.1",
+    "name": "Gyde's Trait Magazines",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "67chevyImpala": [
+   {
+    "workshop_id": "3820938264",
+    "folder": "67chevyImpala",
+    "path": "workshop/content/108600/3820938264/mods/67chevyImpala",
+    "name": "'67 Chevrolet Impala",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3820938264",
+    "folder": "42.20",
+    "path": "workshop/content/108600/3820938264/mods/67chevyImpala/42.20",
+    "name": "'67 Chevrolet Impala",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "92nissanGTR": [
+   {
+    "workshop_id": "2846036306",
+    "folder": "92nissanGTR",
+    "path": "workshop/content/108600/2846036306/mods/92nissanGTR",
+    "name": "'92 NISSAN Skyline GT-R (R32)",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2846036306",
+    "folder": "42.20",
+    "path": "workshop/content/108600/2846036306/mods/92nissanGTR/42.20",
+    "name": "'92 NISSAN Skyline GT-R (R32)",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2846036306",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2846036306/mods/92nissanGTR/42.0",
+    "name": "'92 NISSAN Skyline GT-R (R32)",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2846036306",
+    "folder": "42.13",
+    "path": "workshop/content/108600/2846036306/mods/92nissanGTR/42.13",
+    "name": "'92 NISSAN Skyline GT-R (R32)",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "ArmasB42": [
+   {
+    "workshop_id": "3787234689",
+    "folder": "ArmasB42",
+    "path": "workshop/content/108600/3787234689/mods/ArmasB42",
+    "name": "Armas & Profissões B42",
+    "require": [],
+    "versionMax": ""
+   },
+   {
+    "workshop_id": "3787234689",
+    "folder": "42",
+    "path": "workshop/content/108600/3787234689/mods/ArmasB42/42",
+    "name": "Armas & Profissões B42",
+    "require": [],
+    "versionMax": ""
+   }
+  ],
+  "91range": [
+   {
+    "workshop_id": "2409333430",
+    "folder": "91range",
+    "path": "workshop/content/108600/2409333430/mods/91range",
+    "name": "'91 RANGE ROVER Classic",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2409333430",
+    "folder": "42.20",
+    "path": "workshop/content/108600/2409333430/mods/91range/42.20",
+    "name": "'91 RANGE ROVER Classic",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2409333430",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2409333430/mods/91range/42.0",
+    "name": "'91 RANGE ROVER Classic",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2409333430",
+    "folder": "42.13",
+    "path": "workshop/content/108600/2409333430/mods/91range/42.13",
+    "name": "'91 RANGE ROVER Classic",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "KI5campers": [
+   {
+    "workshop_id": "3670064951",
+    "folder": "KI5campers",
+    "path": "workshop/content/108600/3670064951/mods/KI5campers",
+    "name": "Campers!",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3670064951",
+    "folder": "42.20",
+    "path": "workshop/content/108600/3670064951/mods/KI5campers/42.20",
+    "name": "Campers!",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3670064951",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3670064951/mods/KI5campers/42.0",
+    "name": "Campers!",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3670064951",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3670064951/mods/KI5campers/42.13",
+    "name": "Campers!",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "83gmcGseriesVans": [
+   {
+    "workshop_id": "3799732653",
+    "folder": "83gmcGseriesVans",
+    "path": "workshop/content/108600/3799732653/mods/83gmcGseriesVans",
+    "name": "'83 GMC G-Series Vans",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3799732653",
+    "folder": "42.20",
+    "path": "workshop/content/108600/3799732653/mods/83gmcGseriesVans/42.20",
+    "name": "'83 GMC G-Series Vans",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "83gmcVanduraATeam": [
+   {
+    "workshop_id": "3799732653",
+    "folder": "83gmcVanduraATeam",
+    "path": "workshop/content/108600/3799732653/mods/83gmcVanduraATeam",
+    "name": "'83 GMC Vandura A-Team Van",
+    "require": [
+     "83gmcGseriesVans"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3799732653",
+    "folder": "42.20",
+    "path": "workshop/content/108600/3799732653/mods/83gmcVanduraATeam/42.20",
+    "name": "'83 GMC Vandura A-Team Van",
+    "require": [
+     "\\83gmcGseriesVans"
+    ],
+    "versionMax": null
+   }
+  ],
+  "UnofficialMappersCommunityTilePack": [
+   {
+    "workshop_id": "3628736763",
+    "folder": "CommunityTilePack",
+    "path": "workshop/content/108600/3628736763/mods/CommunityTilePack",
+    "name": "CommunityTilePack",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3628736763",
+    "folder": "42",
+    "path": "workshop/content/108600/3628736763/mods/CommunityTilePack/42",
+    "name": "CommunityTilePack",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "91fordRanger": [
+   {
+    "workshop_id": "3539691958",
+    "folder": "91fordRanger",
+    "path": "workshop/content/108600/3539691958/mods/91fordRanger",
+    "name": "'91 Ford Ranger",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3539691958",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3539691958/mods/91fordRanger/42.0",
+    "name": "'91 Ford Ranger",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3539691958",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3539691958/mods/91fordRanger/42.13",
+    "name": "'91 Ford Ranger",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "49powerWagon": [
+   {
+    "workshop_id": "2900580391",
+    "folder": "49powerWagon",
+    "path": "workshop/content/108600/2900580391/mods/49powerWagon",
+    "name": "'49 Dodge Power Wagon Crew Cab",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2900580391",
+    "folder": "42.20",
+    "path": "workshop/content/108600/2900580391/mods/49powerWagon/42.20",
+    "name": "'49 Dodge Power Wagon Crew Cab",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2900580391",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2900580391/mods/49powerWagon/42.0",
+    "name": "'49 Dodge Power Wagon Crew Cab",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2900580391",
+    "folder": "42.13",
+    "path": "workshop/content/108600/2900580391/mods/49powerWagon/42.13",
+    "name": "'49 Dodge Power Wagon Crew Cab",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "86chevyCUCV": [
+   {
+    "workshop_id": "3428008364",
+    "folder": "86chevyCUCV",
+    "path": "workshop/content/108600/3428008364/mods/86chevyCUCV",
+    "name": "'86 Chevrolet CUCVs + M101A2 Trailer",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3428008364",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3428008364/mods/86chevyCUCV/42.0",
+    "name": "'86 Chevrolet CUCVs + M101A2 Trailer",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3428008364",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3428008364/mods/86chevyCUCV/42.13",
+    "name": "'86 Chevrolet CUCVs + M101A2 Trailer",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3428008364",
+    "folder": "42.17",
+    "path": "workshop/content/108600/3428008364/mods/86chevyCUCV/42.17",
+    "name": "'86 Chevrolet CUCVs + M101A2 Trailer",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "BurdSurvivalJournals": [
+   {
+    "workshop_id": "3639628777",
+    "folder": "BurdSurvivalJournals",
+    "path": "workshop/content/108600/3639628777/mods/BurdSurvivalJournals",
+    "name": "Burd's Survival Journals",
+    "require": [],
+    "versionMax": "41.99"
+   },
+   {
+    "workshop_id": "3639628777",
+    "folder": "42.15",
+    "path": "workshop/content/108600/3639628777/mods/BurdSurvivalJournals/42.15",
+    "name": "Burd's Survival Journals",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "04dodgeRam": [
+   {
+    "workshop_id": "3846879111",
+    "folder": "04dodgeRam",
+    "path": "workshop/content/108600/3846879111/mods/04dodgeRam",
+    "name": "'04 Dodge RAM",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3846879111",
+    "folder": "42.20",
+    "path": "workshop/content/108600/3846879111/mods/04dodgeRam/42.20",
+    "name": "'04 Dodge RAM",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "GoonzGatz": [
+   {
+    "workshop_id": "3853626973",
+    "folder": "GoonzGatz",
+    "path": "workshop/content/108600/3853626973/mods/GoonzGatz",
+    "name": "Goonz Gatz",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3853626973",
+    "folder": "42",
+    "path": "workshop/content/108600/3853626973/mods/GoonzGatz/42",
+    "name": "Goonz Gatz",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "TheShortcut": [
+   {
+    "workshop_id": "3470659758",
+    "folder": "42.12",
+    "path": "workshop/content/108600/3470659758/mods/TheShortcut/42.12",
+    "name": "TheShortcut [Legacy]",
+    "require": [
+     "\\NeatUI_Framework"
+    ],
+    "versionMax": "42.12.99"
+   },
+   {
+    "workshop_id": "3470659758",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3470659758/mods/TheShortcut/42.13",
+    "name": "TheShortcut [B42.13]",
+    "require": [
+     "\\NeatUI_Framework"
+    ],
+    "versionMax": "42.13.99"
+   },
+   {
+    "workshop_id": "3470659758",
+    "folder": "42.14",
+    "path": "workshop/content/108600/3470659758/mods/TheShortcut/42.14",
+    "name": "TheShortcut",
+    "require": [
+     "\\NeatUI_Framework"
+    ],
+    "versionMax": null
+   }
+  ],
+  "haloM12C": [
+   {
+    "workshop_id": "2839713081",
+    "folder": "m12C",
+    "path": "workshop/content/108600/2839713081/mods/m12C",
+    "name": "M12-C Hog",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2839713081",
+    "folder": "42.20",
+    "path": "workshop/content/108600/2839713081/mods/m12C/42.20",
+    "name": "M12-C Hog",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "BetterSortCC": [
+   {
+    "workshop_id": "2313387159",
+    "folder": "BetterSorting",
+    "path": "workshop/content/108600/2313387159/mods/BetterSorting",
+    "name": "Better Sorting",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2313387159",
+    "folder": "42",
+    "path": "workshop/content/108600/2313387159/mods/BetterSorting/42",
+    "name": "Better Sorting",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "RepairableWindows": [
+   {
+    "workshop_id": "3378304610",
+    "folder": "RepairableWindows",
+    "path": "workshop/content/108600/3378304610/mods/RepairableWindows",
+    "name": "Repairable Windows",
+    "require": [
+     "StarlitLibrary"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3378304610",
+    "folder": "42",
+    "path": "workshop/content/108600/3378304610/mods/RepairableWindows/42",
+    "name": "Repairable Windows",
+    "require": [
+     "\\StarlitLibrary"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3378304610",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3378304610/mods/RepairableWindows/42.13",
+    "name": "Repairable Windows",
+    "require": [
+     "\\StarlitLibrary"
+    ],
+    "versionMax": null
+   }
+  ],
+  "MapLegendUI": [
+   {
+    "workshop_id": "2710167561",
+    "folder": "MapLegendUI",
+    "path": "workshop/content/108600/2710167561/mods/MapLegendUI",
+    "name": "Map Legend UI",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2710167561",
+    "folder": "42",
+    "path": "workshop/content/108600/2710167561/mods/MapLegendUI/42",
+    "name": "Map Legend UI",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "FullBookcases": [
+   {
+    "workshop_id": "3804156157",
+    "folder": "FullBookcases",
+    "path": "workshop/content/108600/3804156157/mods/FullBookcases",
+    "name": "BADLANDS Furniture",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3804156157",
+    "folder": "42",
+    "path": "workshop/content/108600/3804156157/mods/FullBookcases/42",
+    "name": "BADLANDS Furniture",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "85chevyStepVan": [
+   {
+    "workshop_id": "3614034284",
+    "folder": "85chevyStepVan",
+    "path": "workshop/content/108600/3614034284/mods/85chevyStepVan",
+    "name": "'85 Chevrolet Step-Van",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3614034284",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3614034284/mods/85chevyStepVan/42.0",
+    "name": "'85 Chevrolet Step-Van",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3614034284",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3614034284/mods/85chevyStepVan/42.13",
+    "name": "'85 Chevrolet Step-Van",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "85chevyStepVanexpanded": [
+   {
+    "workshop_id": "3614034284",
+    "folder": "85chevyStepVanExpanded",
+    "path": "workshop/content/108600/3614034284/mods/85chevyStepVanExpanded",
+    "name": "'85 Chevrolet Step-Van Expanded",
+    "require": [
+     "85chevyStepVan"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3614034284",
+    "folder": "42.20",
+    "path": "workshop/content/108600/3614034284/mods/85chevyStepVanExpanded/42.20",
+    "name": "'85 Chevrolet Step-Van Expanded",
+    "require": [
+     "\\85chevyStepVan"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3614034284",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3614034284/mods/85chevyStepVanExpanded/42.0",
+    "name": "'85 Chevrolet Step-Van Expanded",
+    "require": [
+     "\\85chevyStepVan"
+    ],
+    "versionMax": null
+   }
+  ],
+  "[B42] Tatrapan": [
+   {
+    "workshop_id": "3402789975",
+    "folder": "Tatrapan",
+    "path": "workshop/content/108600/3402789975/mods/Tatrapan",
+    "name": "Tatrapan",
+    "require": [
+     "tsarslib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3402789975",
+    "folder": "42",
+    "path": "workshop/content/108600/3402789975/mods/Tatrapan/42",
+    "name": "[B42] Tatrapan",
+    "require": [
+     "\\tsarslib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "74amgeneralM151A2": [
+   {
+    "workshop_id": "2785549133",
+    "folder": "74amgeneralM151A2",
+    "path": "workshop/content/108600/2785549133/mods/74amgeneralM151A2",
+    "name": "'74 AM General M151A2 MUTT",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2785549133",
+    "folder": "42.20",
+    "path": "workshop/content/108600/2785549133/mods/74amgeneralM151A2/42.20",
+    "name": "'74 AM General M151A2 MUTT",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "PAR": [
+   {
+    "workshop_id": "3749848348",
+    "folder": "Plysken Attachments Reborn",
+    "path": "workshop/content/108600/3749848348/mods/Plysken Attachments Reborn",
+    "name": "Plysken Attachments Reborn",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3749848348",
+    "folder": "42.1",
+    "path": "workshop/content/108600/3749848348/mods/Plysken Attachments Reborn/42.1",
+    "name": "Plysken Attachments Reborn",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "KillCount": [
+   {
+    "workshop_id": "2553809727",
+    "folder": "KillCount",
+    "path": "workshop/content/108600/2553809727/mods/KillCount",
+    "name": "KillCount",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2553809727",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2553809727/mods/KillCount/42.0",
+    "name": "KillCount",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2553809727",
+    "folder": "common",
+    "path": "workshop/content/108600/2553809727/mods/KillCount/common",
+    "name": "Kill Count",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "63Type2Van": [
+   {
+    "workshop_id": "3041122351",
+    "folder": "63Type2Van",
+    "path": "workshop/content/108600/3041122351/mods/63Type2Van",
+    "name": "'63 Volkswagen Type 2 Van",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3041122351",
+    "folder": "42.20",
+    "path": "workshop/content/108600/3041122351/mods/63Type2Van/42.20",
+    "name": "'63 Volkswagen Type 2 Van",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3041122351",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3041122351/mods/63Type2Van/42.0",
+    "name": "'63 Volkswagen Type 2 Van",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3041122351",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3041122351/mods/63Type2Van/42.13",
+    "name": "'63 Volkswagen Type 2 Van",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "80manKat1": [
+   {
+    "workshop_id": "3248388837",
+    "folder": "80manKat1",
+    "path": "workshop/content/108600/3248388837/mods/80manKat1",
+    "name": "'80 MAN KAT1",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3248388837",
+    "folder": "42.20",
+    "path": "workshop/content/108600/3248388837/mods/80manKat1/42.20",
+    "name": "'80 MAN KAT1",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3248388837",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3248388837/mods/80manKat1/42.0",
+    "name": "'80 MAN KAT1",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "FunctionalAppliances2": [
+   {
+    "workshop_id": "3042138819",
+    "folder": "FunctionalAppliances2",
+    "path": "workshop/content/108600/3042138819/mods/FunctionalAppliances2",
+    "name": "Functional Appliances 2",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3042138819",
+    "folder": "42.20",
+    "path": "workshop/content/108600/3042138819/mods/FunctionalAppliances2/42.20",
+    "name": "Functional Appliances 2",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3042138819",
+    "folder": "42.16",
+    "path": "workshop/content/108600/3042138819/mods/FunctionalAppliances2/42.16",
+    "name": "Functional Appliances 2",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "KATTAJ1_ClothesCore": [
+   {
+    "workshop_id": "3470422050",
+    "folder": "KATTAJ1 Clothes Core",
+    "path": "workshop/content/108600/3470422050/mods/KATTAJ1 Clothes Core",
+    "name": "KATTAJ1 Clothes Core",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3470422050",
+    "folder": "42.12",
+    "path": "workshop/content/108600/3470422050/mods/KATTAJ1 Clothes Core/42.12",
+    "name": "KATTAJ1 Clothes Core",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3470422050",
+    "folder": "42.15",
+    "path": "workshop/content/108600/3470422050/mods/KATTAJ1 Clothes Core/42.15",
+    "name": "KATTAJ1 Clothes Core",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3470422050",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3470422050/mods/KATTAJ1 Clothes Core/42.13",
+    "name": "KATTAJ1 Clothes Core",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "Project_Cook": [
+   {
+    "workshop_id": "3490188370",
+    "folder": "42.15",
+    "path": "workshop/content/108600/3490188370/mods/Project_Cook/42.15",
+    "name": "Project Cook",
+    "require": [
+     "NeatUI_Framework"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3490188370",
+    "folder": "42",
+    "path": "workshop/content/108600/3490188370/mods/Project_Cook/42",
+    "name": "Project Cook [Legacy]",
+    "require": [
+     "NeatUI_Framework"
+    ],
+    "versionMax": "42.12"
+   },
+   {
+    "workshop_id": "3490188370",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3490188370/mods/Project_Cook/42.13",
+    "name": "Project Cook [Legacy]",
+    "require": [
+     "NeatUI_Framework"
+    ],
+    "versionMax": "42.14"
+   }
+  ],
+  "Project_Cook_Pixel_Icon_Pack": [
+   {
+    "workshop_id": "3490188370",
+    "folder": "42.15",
+    "path": "workshop/content/108600/3490188370/mods/Project_Cook_Pixel_Icon/42.15",
+    "name": "Project Cook Pixel Icon Pack",
+    "require": [
+     "NeatUI_Framework,Project_Cook"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3490188370",
+    "folder": "42",
+    "path": "workshop/content/108600/3490188370/mods/Project_Cook_Pixel_Icon/42",
+    "name": "Project Cook Pixel Icon Pack [Legacy]",
+    "require": [
+     "\\NeatUI_Framework,\\Project_Cook"
+    ],
+    "versionMax": "42.14"
+   }
+  ],
+  "POM": [
+   {
+    "workshop_id": "2879960936",
+    "folder": "PlayersOnMap",
+    "path": "workshop/content/108600/2879960936/mods/PlayersOnMap",
+    "name": "PlayersOnMap",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2879960936",
+    "folder": "42",
+    "path": "workshop/content/108600/2879960936/mods/PlayersOnMap/42",
+    "name": "PlayersOnMap",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "PingItemsFriendsLoLWheel": [
+   {
+    "workshop_id": "3776262249",
+    "folder": "PingItemsFriendsLoLWheel",
+    "path": "workshop/content/108600/3776262249/mods/PingItemsFriendsLoLWheel",
+    "name": "Ping Items! Friends! - LoL Wheel",
+    "require": [
+     "\\PingItemsFriends"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3776262249",
+    "folder": "42",
+    "path": "workshop/content/108600/3776262249/mods/PingItemsFriendsLoLWheel/42",
+    "name": "Ping Items! Friends! - LoL Wheel",
+    "require": [
+     "\\PingItemsFriends"
+    ],
+    "versionMax": null
+   }
+  ],
+  "PingItemsFriends": [
+   {
+    "workshop_id": "3776262249",
+    "folder": "PingItemsFriends",
+    "path": "workshop/content/108600/3776262249/mods/PingItemsFriends",
+    "name": "Ping Items! Friends! - Core",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3776262249",
+    "folder": "42",
+    "path": "workshop/content/108600/3776262249/mods/PingItemsFriends/42",
+    "name": "Ping Items! Friends! - Core",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "PingItemsFriendsDefaultWheel": [
+   {
+    "workshop_id": "3776262249",
+    "folder": "PingItemsFriendsDefaultWheel",
+    "path": "workshop/content/108600/3776262249/mods/PingItemsFriendsDefaultWheel",
+    "name": "Ping Items! Friends! - Default Wheel",
+    "require": [
+     "\\PingItemsFriends"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3776262249",
+    "folder": "42",
+    "path": "workshop/content/108600/3776262249/mods/PingItemsFriendsDefaultWheel/42",
+    "name": "Ping Items! Friends! - Default Wheel",
+    "require": [
+     "\\PingItemsFriends"
+    ],
+    "versionMax": null
+   }
+  ],
+  "92amgeneralM998": [
+   {
+    "workshop_id": "2642541073",
+    "folder": "92amgeneralM998",
+    "path": "workshop/content/108600/2642541073/mods/92amgeneralM998",
+    "name": "'92 AM General M998 + M101A3 Trailer",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2642541073",
+    "folder": "42.20",
+    "path": "workshop/content/108600/2642541073/mods/92amgeneralM998/42.20",
+    "name": "'92 AM General M998 + M101A3 Trailer",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2642541073",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2642541073/mods/92amgeneralM998/42.0",
+    "name": "'92 AM General M998 + M101A3 Trailer",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2642541073",
+    "folder": "42.13",
+    "path": "workshop/content/108600/2642541073/mods/92amgeneralM998/42.13",
+    "name": "'92 AM General M998 + M101A3 Trailer",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "84merc": [
+   {
+    "workshop_id": "2805630347",
+    "folder": "84mercW460",
+    "path": "workshop/content/108600/2805630347/mods/84mercW460",
+    "name": "'84 Mercedes Benz W460",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2805630347",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2805630347/mods/84mercW460/42.0",
+    "name": "'84 Mercedes Benz W460",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2805630347",
+    "folder": "42.13",
+    "path": "workshop/content/108600/2805630347/mods/84mercW460/42.13",
+    "name": "'84 Mercedes Benz W460",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "OpenAllContainers": [
+   {
+    "workshop_id": "3465040406",
+    "folder": "OpenAllContainers",
+    "path": "workshop/content/108600/3465040406/mods/OpenAllContainers",
+    "name": "Open All Containers",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3465040406",
+    "folder": "42",
+    "path": "workshop/content/108600/3465040406/mods/OpenAllContainers/42",
+    "name": "Open All Containers",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "98stagea": [
+   {
+    "workshop_id": "3315443103",
+    "folder": "98stagea",
+    "path": "workshop/content/108600/3315443103/mods/98stagea",
+    "name": "'98 Nissan Stagea 260RS Autech",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3315443103",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3315443103/mods/98stagea/42.0",
+    "name": "'98 Nissan Stagea 260RS Autech",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3315443103",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3315443103/mods/98stagea/42.13",
+    "name": "'98 Nissan Stagea 260RS Autech",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "lockMartM577": [
+   {
+    "workshop_id": "3652371248",
+    "folder": "lockMartM577",
+    "path": "workshop/content/108600/3652371248/mods/lockMartM577",
+    "name": "Lock-Mart Industries M577",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3652371248",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3652371248/mods/lockMartM577/42.0",
+    "name": "Lock-Mart Industries M577",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3652371248",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3652371248/mods/lockMartM577/42.13",
+    "name": "Lock-Mart Industries M577",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "KATTAJ1_Military": [
+   {
+    "workshop_id": "3470426196",
+    "folder": "KATTAJ1 Military Pack",
+    "path": "workshop/content/108600/3470426196/mods/KATTAJ1 Military Pack",
+    "name": "KATTAJ1 Military Pack",
+    "require": [
+     "KATTAJ1_ClothesCore"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3470426196",
+    "folder": "42.12",
+    "path": "workshop/content/108600/3470426196/mods/KATTAJ1 Military Pack/42.12",
+    "name": "KATTAJ1 Military Pack",
+    "require": [
+     "\\KATTAJ1_ClothesCore"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3470426196",
+    "folder": "42.15",
+    "path": "workshop/content/108600/3470426196/mods/KATTAJ1 Military Pack/42.15",
+    "name": "KATTAJ1 Military Pack",
+    "require": [
+     "\\KATTAJ1_ClothesCore"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3470426196",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3470426196/mods/KATTAJ1 Military Pack/42.13",
+    "name": "KATTAJ1 Military Pack",
+    "require": [
+     "\\KATTAJ1_ClothesCore"
+    ],
+    "versionMax": null
+   }
+  ],
+  "Atlas Underground": [
+   {
+    "workshop_id": "3717208771",
+    "folder": "Atlas Underground Complex",
+    "path": "workshop/content/108600/3717208771/mods/Atlas Underground Complex",
+    "name": "Atlas Underground Complex, KY",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3717208771",
+    "folder": "42",
+    "path": "workshop/content/108600/3717208771/mods/Atlas Underground Complex/42",
+    "name": "Atlas Underground Complex, KY",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "ProximityInventory": [
+   {
+    "workshop_id": "2847184718",
+    "folder": "ProximityInventory",
+    "path": "workshop/content/108600/2847184718/mods/ProximityInventory",
+    "name": "Proximity Inventory",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2847184718",
+    "folder": "42",
+    "path": "workshop/content/108600/2847184718/mods/ProximityInventory/42",
+    "name": "Proximity Inventory B42",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "89dodgeCaravan": [
+   {
+    "workshop_id": "3034636011",
+    "folder": "89dodgeCaravan",
+    "path": "workshop/content/108600/3034636011/mods/89dodgeCaravan",
+    "name": "'89 Dodge Caravan",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3034636011",
+    "folder": "42.20",
+    "path": "workshop/content/108600/3034636011/mods/89dodgeCaravan/42.20",
+    "name": "'89 Dodge Caravan",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3034636011",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3034636011/mods/89dodgeCaravan/42.0",
+    "name": "'89 Dodge Caravan",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3034636011",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3034636011/mods/89dodgeCaravan/42.13",
+    "name": "'89 Dodge Caravan",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "[J&G] Trauma Responder Uniform": [
+   {
+    "workshop_id": "3443982326",
+    "folder": "[J&G] Trauma Responder Uniform",
+    "path": "workshop/content/108600/3443982326/mods/[J&G] Trauma Responder Uniform",
+    "name": "[J&G] Trauma Responder Uniform",
+    "require": [
+     "KATTAJ1_ClothesCore"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3443982326",
+    "folder": "42.19",
+    "path": "workshop/content/108600/3443982326/mods/[J&G] Trauma Responder Uniform/42.19",
+    "name": "[J&G] Trauma Responder Uniform [B42/41]",
+    "require": [
+     "\\KATTAJ1_ClothesCore"
+    ],
+    "versionMax": null
+   }
+  ],
+  "97bushmaster": [
+   {
+    "workshop_id": "2897390033",
+    "folder": "97bushmaster",
+    "path": "workshop/content/108600/2897390033/mods/97bushmaster",
+    "name": "'97 ADI Bushmaster",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2897390033",
+    "folder": "42.20",
+    "path": "workshop/content/108600/2897390033/mods/97bushmaster/42.20",
+    "name": "'97 ADI Bushmaster",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2897390033",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2897390033/mods/97bushmaster/42.0",
+    "name": "'97 ADI Bushmaster",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2897390033",
+    "folder": "42.13",
+    "path": "workshop/content/108600/2897390033/mods/97bushmaster/42.13",
+    "name": "'97 ADI Bushmaster",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "AbsoluteBarricades_Uninstall": [
+   {
+    "workshop_id": "3832592795",
+    "folder": "AbsoluteBarricades_Uninstall",
+    "path": "workshop/content/108600/3832592795/mods/AbsoluteBarricades_Uninstall",
+    "name": "Absolute Barricades - Uninstall",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3832592795",
+    "folder": "42",
+    "path": "workshop/content/108600/3832592795/mods/AbsoluteBarricades_Uninstall/42",
+    "name": "Absolute Barricades - Uninstall",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3832592795",
+    "folder": "common",
+    "path": "workshop/content/108600/3832592795/mods/AbsoluteBarricades_Uninstall/common",
+    "name": "Absolute Barricades - Uninstall",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "AbsoluteBarricades": [
+   {
+    "workshop_id": "3832592795",
+    "folder": "AbsoluteBarricades",
+    "path": "workshop/content/108600/3832592795/mods/AbsoluteBarricades",
+    "name": "Absolute Barricades",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3832592795",
+    "folder": "42",
+    "path": "workshop/content/108600/3832592795/mods/AbsoluteBarricades/42",
+    "name": "Absolute Barricades",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3832592795",
+    "folder": "common",
+    "path": "workshop/content/108600/3832592795/mods/AbsoluteBarricades/common",
+    "name": "Absolute Barricades",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "ModernFirearmsSystem": [
+   {
+    "workshop_id": "3633421539",
+    "folder": "Escape from Kentucky4215",
+    "path": "workshop/content/108600/3633421539/mods/Escape from Kentucky4215",
+    "name": "AAA_ModernFirearmsSystem(42.19)(SP/MP)",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3633421539",
+    "folder": "42",
+    "path": "workshop/content/108600/3633421539/mods/Escape from Kentucky4215/42",
+    "name": "AAA_ModernFirearmsSystem(42.19)(SP/MP)",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "BladesmithSystemB42": [
+   {
+    "workshop_id": "3633421539",
+    "folder": "BladesmithSystem",
+    "path": "workshop/content/108600/3633421539/mods/BladesmithSystem",
+    "name": "AAA_BladesmithSystem(42.20)(SP/MP)",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3633421539",
+    "folder": "42",
+    "path": "workshop/content/108600/3633421539/mods/BladesmithSystem/42",
+    "name": "AAA_BladesmithSystem(42.19)(SP/MP)",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "BackpackSystemB42": [
+   {
+    "workshop_id": "3633421539",
+    "folder": "BackpackSystem",
+    "path": "workshop/content/108600/3633421539/mods/BackpackSystem",
+    "name": "AAA_BackpackSystem(42.20)(SP/MP)",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3633421539",
+    "folder": "42",
+    "path": "workshop/content/108600/3633421539/mods/BackpackSystem/42",
+    "name": "AAA_BackpackSystem(42.19)(SP/MP)",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "ItemSpawnBlocker": [
+   {
+    "workshop_id": "3633421539",
+    "folder": "ItemSpawnBlocker",
+    "path": "workshop/content/108600/3633421539/mods/ItemSpawnBlocker",
+    "name": "Item Spawn Blocker",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3633421539",
+    "folder": "42",
+    "path": "workshop/content/108600/3633421539/mods/ItemSpawnBlocker/42",
+    "name": "Item Spawn Blocker",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "ModernFirearmsSystemDamageSandbox": [
+   {
+    "workshop_id": "3633421539",
+    "folder": "ModernFirearmsSystemDamageSandbox",
+    "path": "workshop/content/108600/3633421539/mods/ModernFirearmsSystemDamageSandbox",
+    "name": "AAA_MFSGunDamageSandbox枪械伤害沙盒",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3633421539",
+    "folder": "42",
+    "path": "workshop/content/108600/3633421539/mods/ModernFirearmsSystemDamageSandbox/42",
+    "name": "AAA_MFSGunDamageSandbox枪械伤害沙盒",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "73fordFalcon": [
+   {
+    "workshop_id": "3490370700",
+    "folder": "73fordFalcon",
+    "path": "workshop/content/108600/3490370700/mods/73fordFalcon",
+    "name": "'73 Ford Falcon",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3490370700",
+    "folder": "42.20",
+    "path": "workshop/content/108600/3490370700/mods/73fordFalcon/42.20",
+    "name": "'73 Ford Falcon",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3490370700",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3490370700/mods/73fordFalcon/42.0",
+    "name": "'73 Ford Falcon",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3490370700",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3490370700/mods/73fordFalcon/42.13",
+    "name": "'73 Ford Falcon",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "73fordFalconPS": [
+   {
+    "workshop_id": "3490370700",
+    "folder": "73fordFalconPS",
+    "path": "workshop/content/108600/3490370700/mods/73fordFalconPS",
+    "name": "'73 Ford Falcon XB GT Pursuit Special",
+    "require": [
+     "73fordFalcon"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3490370700",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3490370700/mods/73fordFalconPS/42.0",
+    "name": "'73 Ford Falcon XB GT Pursuit Special",
+    "require": [
+     "\\73fordFalcon"
+    ],
+    "versionMax": null
+   }
+  ],
+  "89batmobile": [
+   {
+    "workshop_id": "3856302443",
+    "folder": "89batmobile",
+    "path": "workshop/content/108600/3856302443/mods/89batmobile",
+    "name": "'89 Batmobile",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3856302443",
+    "folder": "42.20",
+    "path": "workshop/content/108600/3856302443/mods/89batmobile/42.20",
+    "name": "'89 Batmobile",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "82oshkoshM911": [
+   {
+    "workshop_id": "2618213077",
+    "folder": "82oshkoshM911",
+    "path": "workshop/content/108600/2618213077/mods/82oshkoshM911",
+    "name": "'82 Oshkosh M911",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2618213077",
+    "folder": "42.20",
+    "path": "workshop/content/108600/2618213077/mods/82oshkoshM911/42.20",
+    "name": "'82 Oshkosh M911",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2618213077",
+    "folder": "42.13",
+    "path": "workshop/content/108600/2618213077/mods/82oshkoshM911/42.13",
+    "name": "'82 Oshkosh M911",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "serellancustomspawn": [
+   {
+    "workshop_id": "3287958074",
+    "folder": "SerellanCustomSpawn",
+    "path": "workshop/content/108600/3287958074/mods/SerellanCustomSpawn",
+    "name": "Choose Your Spawn!",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3287958074",
+    "folder": "42",
+    "path": "workshop/content/108600/3287958074/mods/SerellanCustomSpawn/42",
+    "name": "Choose Your Spawn! *B42 UNSTABLE*",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "Neat_Building_UIOnly": [
+   {
+    "workshop_id": "3536052310",
+    "folder": "42.22",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building_UIOnly/42.22",
+    "name": "Neat Building - UI Only",
+    "require": [
+     "\\NeatUI_Framework"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3536052310",
+    "folder": "42.15",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building_UIOnly/42.15",
+    "name": "Neat Building - UI Only",
+    "require": [
+     "\\NeatUI_Framework"
+    ],
+    "versionMax": "42.21.99"
+   },
+   {
+    "workshop_id": "3536052310",
+    "folder": "42",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building_UIOnly/42",
+    "name": "Neat Building - UI Only [B42.12]",
+    "require": [
+     "\\NeatUI_Framework"
+    ],
+    "versionMax": "42.12.99"
+   },
+   {
+    "workshop_id": "3536052310",
+    "folder": "42.23",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building_UIOnly/42.23",
+    "name": "Neat Building - UI Only",
+    "require": [
+     "\\NeatUI_Framework"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3536052310",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building_UIOnly/42.13",
+    "name": "Neat Building - UI Only [B42.13]",
+    "require": [
+     "\\NeatUI_Framework"
+    ],
+    "versionMax": "42.13.99"
+   },
+   {
+    "workshop_id": "3536052310",
+    "folder": "42.14",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building_UIOnly/42.14",
+    "name": "Neat Building - UI Only",
+    "require": [
+     "\\NeatUI_Framework"
+    ],
+    "versionMax": "42.14.99"
+   }
+  ],
+  "Neat_Building_Buildables_SESCompat": [
+   {
+    "workshop_id": "3536052310",
+    "folder": "42.22",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building_Buildables_SESCompat/42.22",
+    "name": "Neat Building - Buildables SES Compatible",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3536052310",
+    "folder": "42.15",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building_Buildables_SESCompat/42.15",
+    "name": "Neat Building - Buildables SES Compatible",
+    "require": [],
+    "versionMax": "42.21.99"
+   },
+   {
+    "workshop_id": "3536052310",
+    "folder": "42",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building_Buildables_SESCompat/42",
+    "name": "Neat Building - Buildables SES Compatible [B42.12]",
+    "require": [],
+    "versionMax": "42.12.99"
+   },
+   {
+    "workshop_id": "3536052310",
+    "folder": "42.23",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building_Buildables_SESCompat/42.23",
+    "name": "Neat Building - Buildables SES Compatible",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3536052310",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building_Buildables_SESCompat/42.13",
+    "name": "Neat Building - Buildables SES Compatible [B42.13]",
+    "require": [],
+    "versionMax": "42.13.99"
+   },
+   {
+    "workshop_id": "3536052310",
+    "folder": "42.14",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building_Buildables_SESCompat/42.14",
+    "name": "Neat Building - Buildables SES Compatible",
+    "require": [],
+    "versionMax": "42.14.99"
+   }
+  ],
+  "Neat_Building_Railings": [
+   {
+    "workshop_id": "3536052310",
+    "folder": "42.22",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building_Railings/42.22",
+    "name": "Neat Building - Railings Pack",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3536052310",
+    "folder": "42.15",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building_Railings/42.15",
+    "name": "Neat Building - Railings Pack",
+    "require": [],
+    "versionMax": "42.21.99"
+   },
+   {
+    "workshop_id": "3536052310",
+    "folder": "42",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building_Railings/42",
+    "name": "Neat Building - Railings Pack [B42.12]",
+    "require": [],
+    "versionMax": "42.12.99"
+   },
+   {
+    "workshop_id": "3536052310",
+    "folder": "42.23",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building_Railings/42.23",
+    "name": "Neat Building - Railings Pack",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3536052310",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building_Railings/42.13",
+    "name": "Neat Building - Railings Pack [B42.13]",
+    "require": [],
+    "versionMax": "42.13.99"
+   },
+   {
+    "workshop_id": "3536052310",
+    "folder": "42.14",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building_Railings/42.14",
+    "name": "Neat Building - Railings Pack",
+    "require": [],
+    "versionMax": "42.14.99"
+   }
+  ],
+  "Neat_Building": [
+   {
+    "workshop_id": "3536052310",
+    "folder": "42.22",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building/42.22",
+    "name": "Neat Building",
+    "require": [
+     "\\NeatUI_Framework"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3536052310",
+    "folder": "42.15",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building/42.15",
+    "name": "Neat Building",
+    "require": [
+     "\\NeatUI_Framework"
+    ],
+    "versionMax": "42.21.99"
+   },
+   {
+    "workshop_id": "3536052310",
+    "folder": "42",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building/42",
+    "name": "Neat Building [B42.12]",
+    "require": [
+     "\\NeatUI_Framework"
+    ],
+    "versionMax": "42.12.99"
+   },
+   {
+    "workshop_id": "3536052310",
+    "folder": "42.23",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building/42.23",
+    "name": "Neat Building",
+    "require": [
+     "\\NeatUI_Framework"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3536052310",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building/42.13",
+    "name": "Neat Building [B42.13]",
+    "require": [
+     "\\NeatUI_Framework"
+    ],
+    "versionMax": "42.13.99"
+   },
+   {
+    "workshop_id": "3536052310",
+    "folder": "42.14",
+    "path": "workshop/content/108600/3536052310/mods/Neat_Building/42.14",
+    "name": "Neat Building",
+    "require": [
+     "\\NeatUI_Framework"
+    ],
+    "versionMax": "42.14.99"
+   }
+  ],
+  "KI5trailers": [
+   {
+    "workshop_id": "3330403100",
+    "folder": "KI5trailers",
+    "path": "workshop/content/108600/3330403100/mods/KI5trailers",
+    "name": "Trailers!",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3330403100",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3330403100/mods/KI5trailers/42.0",
+    "name": "Trailers!",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3330403100",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3330403100/mods/KI5trailers/42.13",
+    "name": "Trailers!",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "PSR": [
+   {
+    "workshop_id": "3725311427",
+    "folder": "Plysken Solar Revolution",
+    "path": "workshop/content/108600/3725311427/mods/Plysken Solar Revolution",
+    "name": "Plysken Solar Revolution",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3725311427",
+    "folder": "42.1",
+    "path": "workshop/content/108600/3725311427/mods/Plysken Solar Revolution/42.1",
+    "name": "Plysken Solar Revolution",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "FNVG": [
+   {
+    "workshop_id": "3303590197",
+    "folder": "FNVG",
+    "path": "workshop/content/108600/3303590197/mods/FNVG",
+    "name": "Fred's Night Vision Goggles",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3303590197",
+    "folder": "42",
+    "path": "workshop/content/108600/3303590197/mods/FNVG/42",
+    "name": "Fred's Night Vision Goggles",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "88toyotaHilux": [
+   {
+    "workshop_id": "3435796523",
+    "folder": "88toyotaHilux",
+    "path": "workshop/content/108600/3435796523/mods/88toyotaHilux",
+    "name": "'88 Toyota Hilux",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3435796523",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3435796523/mods/88toyotaHilux/42.0",
+    "name": "'88 Toyota Hilux",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3435796523",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3435796523/mods/88toyotaHilux/42.13",
+    "name": "'88 Toyota Hilux",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "87chevySuburban": [
+   {
+    "workshop_id": "3196180339",
+    "folder": "87chevySuburban",
+    "path": "workshop/content/108600/3196180339/mods/87chevySuburban",
+    "name": "'87 Chevrolet Suburban",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3196180339",
+    "folder": "42.20",
+    "path": "workshop/content/108600/3196180339/mods/87chevySuburban/42.20",
+    "name": "'87 Chevrolet Suburban",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3196180339",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3196180339/mods/87chevySuburban/42.0",
+    "name": "'87 Chevrolet Suburban",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3196180339",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3196180339/mods/87chevySuburban/42.13",
+    "name": "'87 Chevrolet Suburban",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3196180339",
+    "folder": "42.17",
+    "path": "workshop/content/108600/3196180339/mods/87chevySuburban/42.17",
+    "name": "'87 Chevrolet Suburban",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "CHStatusHUD": [
+   {
+    "workshop_id": "3776182375",
+    "folder": "CHStatusHUD",
+    "path": "workshop/content/108600/3776182375/mods/CHStatusHUD",
+    "name": "CH Status HUD",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3776182375",
+    "folder": "42",
+    "path": "workshop/content/108600/3776182375/mods/CHStatusHUD/42",
+    "name": "CH Status HUD",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "84jeepXJ": [
+   {
+    "workshop_id": "3409287192",
+    "folder": "84jeepXJ",
+    "path": "workshop/content/108600/3409287192/mods/84jeepXJ",
+    "name": "'84 Jeep XJ Cherokee",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3409287192",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3409287192/mods/84jeepXJ/42.0",
+    "name": "'84 Jeep XJ Cherokee",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3409287192",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3409287192/mods/84jeepXJ/42.13",
+    "name": "'84 Jeep XJ Cherokee",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "MoGArmySurplusGunNutLoot": [
+   {
+    "workshop_id": "3801860979",
+    "folder": "MoGArmySurplusGunNutLoot",
+    "path": "workshop/content/108600/3801860979/mods/MoGArmySurplusGunNutLoot",
+    "name": "MoG Army Surplus and Gun-Nut Loot",
+    "require": [
+     "GunsOfMarz"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3801860979",
+    "folder": "42",
+    "path": "workshop/content/108600/3801860979/mods/MoGArmySurplusGunNutLoot/42",
+    "name": "MoG Army Surplus and Gun-Nut Loot",
+    "require": [
+     "GunsOfMarz"
+    ],
+    "versionMax": null
+   }
+  ],
+  "93fordElgin": [
+   {
+    "workshop_id": "2969343830",
+    "folder": "93fordElgin",
+    "path": "workshop/content/108600/2969343830/mods/93fordElgin",
+    "name": "'93 Ford CF8000 Elgin Street Sweeper",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2969343830",
+    "folder": "42.20",
+    "path": "workshop/content/108600/2969343830/mods/93fordElgin/42.20",
+    "name": "'93 Ford CF8000 Elgin Street Sweeper",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2969343830",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2969343830/mods/93fordElgin/42.0",
+    "name": "'93 Ford CF8000 Elgin Street Sweeper",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2969343830",
+    "folder": "42.13",
+    "path": "workshop/content/108600/2969343830/mods/93fordElgin/42.13",
+    "name": "'93 Ford CF8000 Elgin Street Sweeper",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2969343830",
+    "folder": "42.17",
+    "path": "workshop/content/108600/2969343830/mods/93fordElgin/42.17",
+    "name": "'93 Ford CF8000 Elgin Street Sweeper",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "SandboxOptionsEditorV99": [
+   {
+    "workshop_id": "3836526668",
+    "folder": "SandboxOptionsEditorV99",
+    "path": "workshop/content/108600/3836526668/mods/SandboxOptionsEditorV99",
+    "name": "Sandbox Options Editor V99 [B42]",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3836526668",
+    "folder": "42",
+    "path": "workshop/content/108600/3836526668/mods/SandboxOptionsEditorV99/42",
+    "name": "Sandbox Options Editor V99 [B42]",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "ChevalDeFrise": [
+   {
+    "workshop_id": "2927800433",
+    "folder": "ChevalDeFrise",
+    "path": "workshop/content/108600/2927800433/mods/ChevalDeFrise",
+    "name": "Cheval de frise",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2927800433",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2927800433/mods/ChevalDeFrise/42.0",
+    "name": "Cheval de frise",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "90fordF350ambulance": [
+   {
+    "workshop_id": "2952802178",
+    "folder": "90fordF350ambulance",
+    "path": "workshop/content/108600/2952802178/mods/90fordF350ambulance",
+    "name": "'90 Ford F350 Ambulance Type 1",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2952802178",
+    "folder": "42.20",
+    "path": "workshop/content/108600/2952802178/mods/90fordF350ambulance/42.20",
+    "name": "'90 Ford F350 Ambulance Type 1",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2952802178",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2952802178/mods/90fordF350ambulance/42.0",
+    "name": "'90 Ford F350 Ambulance Type 1",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2952802178",
+    "folder": "42.13",
+    "path": "workshop/content/108600/2952802178/mods/90fordF350ambulance/42.13",
+    "name": "'90 Ford F350 Ambulance Type 1",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "62daimlerFerret": [
+   {
+    "workshop_id": "3787530735",
+    "folder": "62daimlerFerret",
+    "path": "workshop/content/108600/3787530735/mods/62daimlerFerret",
+    "name": "'62 Daimler Ferret",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3787530735",
+    "folder": "42.17",
+    "path": "workshop/content/108600/3787530735/mods/62daimlerFerret/42.17",
+    "name": "'62 Daimler Ferret",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "KatanaStance2": [
+   {
+    "workshop_id": "3308966632",
+    "folder": "KatanaStance2",
+    "path": "workshop/content/108600/3308966632/mods/KatanaStance2",
+    "name": "KatanaStance2",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3308966632",
+    "folder": "42",
+    "path": "workshop/content/108600/3308966632/mods/KatanaStance2/42",
+    "name": "KatanaStance2",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "AliceGear": [
+   {
+    "workshop_id": "3610005735",
+    "folder": "AliceMod",
+    "path": "workshop/content/108600/3610005735/mods/AliceMod",
+    "name": "ALICE Gear",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3610005735",
+    "folder": "42.15",
+    "path": "workshop/content/108600/3610005735/mods/AliceMod/42.15",
+    "name": "ALICE Gear",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3610005735",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3610005735/mods/AliceMod/42.13",
+    "name": "ALICE Gear",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3610005735",
+    "folder": "common",
+    "path": "workshop/content/108600/3610005735/mods/AliceMod/common",
+    "name": "ALICE Gear",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "Neat_Crafting": [
+   {
+    "workshop_id": "3502080466",
+    "folder": "42",
+    "path": "workshop/content/108600/3502080466/mods/Neat_Crafting/42",
+    "name": "Neat Crafting [B42.12]",
+    "require": [
+     "\\NeatUI_Framework"
+    ],
+    "versionMax": "42.12"
+   },
+   {
+    "workshop_id": "3502080466",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3502080466/mods/Neat_Crafting/42.13",
+    "name": "Neat Crafting",
+    "require": [
+     "\\NeatUI_Framework"
+    ],
+    "versionMax": null
+   }
+  ],
+  "WorkingStreetLights": [
+   {
+    "workshop_id": "3849443932",
+    "folder": "42",
+    "path": "workshop/content/108600/3849443932/mods/WorkingStreetLights/42",
+    "name": "Working Street Lights",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3849443932",
+    "folder": "common",
+    "path": "workshop/content/108600/3849443932/mods/WorkingStreetLights/common",
+    "name": "Working Street Lights",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "SecondDawnWeaponry18": [
+   {
+    "workshop_id": "3680810727",
+    "folder": "42.15",
+    "path": "workshop/content/108600/3680810727/mods/SecondDawnWeaponry/42.15",
+    "name": "Second Dawn Weaponry",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3680810727",
+    "folder": "42",
+    "path": "workshop/content/108600/3680810727/mods/SecondDawnWeaponry/42",
+    "name": "Second Dawn Weaponry",
+    "require": [
+     "\\StarlitLibrary,"
+    ],
+    "versionMax": null
+   }
+  ],
+  "ModernStatus": [
+   {
+    "workshop_id": "3451167732",
+    "folder": "42",
+    "path": "workshop/content/108600/3451167732/mods/MS/42",
+    "name": "ModernStatus [Legacy B42]",
+    "require": [],
+    "versionMax": "42.12"
+   },
+   {
+    "workshop_id": "3451167732",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3451167732/mods/MS/42.13",
+    "name": "ModernStatus",
+    "require": [
+     "\\NeatUI_Framework"
+    ],
+    "versionMax": null
+   }
+  ],
+  "90pierceArrow": [
+   {
+    "workshop_id": "2942793445",
+    "folder": "90pierceArrow",
+    "path": "workshop/content/108600/2942793445/mods/90pierceArrow",
+    "name": "'90 Pierce Arrow Pumper and Ladder Trucks",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2942793445",
+    "folder": "42.13",
+    "path": "workshop/content/108600/2942793445/mods/90pierceArrow/42.13",
+    "name": "'90 Pierce Arrow Pumper and Ladder Trucks",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "SearchModeAPI41": [
+   {
+    "workshop_id": "2851764922",
+    "folder": "SearchModeAPI",
+    "path": "workshop/content/108600/2851764922/mods/SearchModeAPI",
+    "name": "SearchModeAPI",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2851764922",
+    "folder": "42",
+    "path": "workshop/content/108600/2851764922/mods/SearchModeAPI/42",
+    "name": "SearchModeAPI",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "damnlib": [
+   {
+    "workshop_id": "3171167894",
+    "folder": "damnlib",
+    "path": "workshop/content/108600/3171167894/mods/damnlib",
+    "name": "that DAMN Library 0.9917b",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3171167894",
+    "folder": "42.20",
+    "path": "workshop/content/108600/3171167894/mods/damnlib/42.20",
+    "name": "that DAMN Library",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3171167894",
+    "folder": "42.0",
+    "path": "workshop/content/108600/3171167894/mods/damnlib/42.0",
+    "name": "that DAMN Library",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3171167894",
+    "folder": "42.13",
+    "path": "workshop/content/108600/3171167894/mods/damnlib/42.13",
+    "name": "that DAMN Library",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3171167894",
+    "folder": "42.17",
+    "path": "workshop/content/108600/3171167894/mods/damnlib/42.17",
+    "name": "that DAMN Library",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "86oshkoshP19A": [
+   {
+    "workshop_id": "2566953935",
+    "folder": "86oshkoshP19A",
+    "path": "workshop/content/108600/2566953935/mods/86oshkoshP19A",
+    "name": "'86 Oshkosh P19A + Military Trailers",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2566953935",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2566953935/mods/86oshkoshP19A/42.0",
+    "name": "'86 Oshkosh P19A + Military Trailers",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2566953935",
+    "folder": "42.13",
+    "path": "workshop/content/108600/2566953935/mods/86oshkoshP19A/42.13",
+    "name": "'86 Oshkosh P19A + Military Trailers",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "EQUIPMENT_UI": [
+   {
+    "workshop_id": "2950902979",
+    "folder": "EquipmentUI",
+    "path": "workshop/content/108600/2950902979/mods/EquipmentUI",
+    "name": "Equipment UI",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2950902979",
+    "folder": "42",
+    "path": "workshop/content/108600/2950902979/mods/EquipmentUI/42",
+    "name": "Equipment UI",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2950902979",
+    "folder": "42.13",
+    "path": "workshop/content/108600/2950902979/mods/EquipmentUI/42.13",
+    "name": "Equipment UI",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "83amgeneralM923": [
+   {
+    "workshop_id": "2811383142",
+    "folder": "83amgeneralM923",
+    "path": "workshop/content/108600/2811383142/mods/83amgeneralM923",
+    "name": "'83 AM General M923 Hillbilly",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2811383142",
+    "folder": "42.20",
+    "path": "workshop/content/108600/2811383142/mods/83amgeneralM923/42.20",
+    "name": "'83 AM General M923 Hillbilly",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2811383142",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2811383142/mods/83amgeneralM923/42.0",
+    "name": "'83 AM General M923 Hillbilly",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "NWMF1": [
+   {
+    "workshop_id": "3651242585",
+    "folder": "42.15",
+    "path": "workshop/content/108600/3651242585/mods/NWMFweaponry/42.15",
+    "name": "NWMFweaponry",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3651242585",
+    "folder": "42",
+    "path": "workshop/content/108600/3651242585/mods/NWMFweaponry/42",
+    "name": "NWMFweaponry",
+    "require": [],
+    "versionMax": null
+   }
+  ],
+  "86fordE150dnd": [
+   {
+    "workshop_id": "2870394916",
+    "folder": "86fordE150dnd",
+    "path": "workshop/content/108600/2870394916/mods/86fordE150dnd",
+    "name": "'86 Ford Econoline E150 Mutt Cutts van",
+    "require": [
+     "86fordE150"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2870394916",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2870394916/mods/86fordE150dnd/42.0",
+    "name": "'86 Ford Econoline E150 Mutt Cutts van",
+    "require": [
+     "\\86fordE150"
+    ],
+    "versionMax": null
+   }
+  ],
+  "86fordE150pd": [
+   {
+    "workshop_id": "2870394916",
+    "folder": "86fordE150pd",
+    "path": "workshop/content/108600/2870394916/mods/86fordE150pd",
+    "name": "'86 Ford Econoline E150 Payday Escape Van",
+    "require": [
+     "86fordE150"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2870394916",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2870394916/mods/86fordE150pd/42.0",
+    "name": "'86 Ford Econoline E150 Payday Escape Van",
+    "require": [
+     "\\86fordE150"
+    ],
+    "versionMax": null
+   }
+  ],
+  "86fordE150expanded": [
+   {
+    "workshop_id": "2870394916",
+    "folder": "86fordE150expanded",
+    "path": "workshop/content/108600/2870394916/mods/86fordE150expanded",
+    "name": "'86 Ford Econoline E150 Expanded",
+    "require": [
+     "86fordE150"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2870394916",
+    "folder": "42.20",
+    "path": "workshop/content/108600/2870394916/mods/86fordE150expanded/42.20",
+    "name": "'86 Ford Econoline E150 Expanded",
+    "require": [
+     "\\86fordE150"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2870394916",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2870394916/mods/86fordE150expanded/42.0",
+    "name": "'86 Ford Econoline E150 Expanded",
+    "require": [
+     "\\86fordE150"
+    ],
+    "versionMax": null
+   }
+  ],
+  "86fordE150": [
+   {
+    "workshop_id": "2870394916",
+    "folder": "86fordE150",
+    "path": "workshop/content/108600/2870394916/mods/86fordE150",
+    "name": "'86 Ford Econoline E150",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2870394916",
+    "folder": "42.20",
+    "path": "workshop/content/108600/2870394916/mods/86fordE150/42.20",
+    "name": "'86 Ford Econoline E150",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2870394916",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2870394916/mods/86fordE150/42.0",
+    "name": "'86 Ford Econoline E150",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2870394916",
+    "folder": "42.13",
+    "path": "workshop/content/108600/2870394916/mods/86fordE150/42.13",
+    "name": "'86 Ford Econoline E150",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ],
+  "86fordE150mm": [
+   {
+    "workshop_id": "2870394916",
+    "folder": "86fordE150mm",
+    "path": "workshop/content/108600/2870394916/mods/86fordE150mm",
+    "name": "'86 Ford Econoline E150 Mystery Machine",
+    "require": [
+     "86fordE150"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2870394916",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2870394916/mods/86fordE150mm/42.0",
+    "name": "'86 Ford Econoline E150 Mystery Machine",
+    "require": [
+     "\\86fordE150"
+    ],
+    "versionMax": null
+   }
+  ],
+  "89fordBronco": [
+   {
+    "workshop_id": "2886833398",
+    "folder": "89fordBronco",
+    "path": "workshop/content/108600/2886833398/mods/89fordBronco",
+    "name": "'89 Ford Bronco",
+    "require": [
+     "damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2886833398",
+    "folder": "42.20",
+    "path": "workshop/content/108600/2886833398/mods/89fordBronco/42.20",
+    "name": "'89 Ford Bronco",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2886833398",
+    "folder": "42.0",
+    "path": "workshop/content/108600/2886833398/mods/89fordBronco/42.0",
+    "name": "'89 Ford Bronco",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2886833398",
+    "folder": "42.13",
+    "path": "workshop/content/108600/2886833398/mods/89fordBronco/42.13",
+    "name": "'89 Ford Bronco",
+    "require": [
+     "\\damnlib"
+    ],
+    "versionMax": null
+   }
+  ]
+ }
+}

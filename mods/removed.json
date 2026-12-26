@@ -1,0 +1,11 @@
+{
+ "removed": [
+  {
+   "mod_id": "ArcheryNexus",
+   "workshop_id": "3617854007",
+   "title": "Archery Nexus",
+   "reason": "Exception no boot: zombie.util.PZXmlParserException / FileNotFoundException em media/AnimSets/player/aim/aim.xml (o mod só tem a pasta 42.16; servidor roda 42.23.0). Item oficial sem atualização compatível; existe 'Archery Nexus [Fixed] (B42)' (3731579266) da comunidade, não incluído por não estar na lista pedida.",
+   "evidence": "data/Logs/2026-12-26_05-49_DebugLog-server.txt — ERROR: AnimNode.Parse> Exception thrown (após SERVER STARTED)"
+  }
+ ]
+}

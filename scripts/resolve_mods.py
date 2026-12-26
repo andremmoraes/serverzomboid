@@ -38,6 +38,7 @@ MODS_LIST = os.path.join(ROOT, "mods", "mods.list")
 MANIFEST = os.path.join(ROOT, "mods", "manifest.json")
 OVERRIDES = os.path.join(ROOT, "mods", "overrides.json")
 DETAILS = os.path.join(STEAM, "pfdetails.json")
+PLYSKEN = os.path.join(STEAM, "plysken.json")
 APPID = 108600
 MAX_CANDIDATES = 8
 UA = (
@@ -305,10 +306,135 @@ def load_overrides():
     return {}
 
 
-def cmd_resolve():
-    cand_map = candidate_lists()
+PLYSKEN_ID_URL = "https://plysken.com/en/modids/{q}"
+
+
+def plysken_modids(mod_id: str):
+    """Catalogue from plysken.com: [(workshop_id, subscribers)] most subscribed first."""
+    q = urllib.parse.quote(mod_id, safe="")
+    html = fetch(PLYSKEN_ID_URL.format(q=q), polite=0.7)
+    rows = re.findall(
+        r'<a class="mtitle" href="/en/mods/(\d+)">(.*?)</a>.*?<td class="num r"[^>]*>([\d,]+)</td>',
+        html,
+        re.S,
+    )
+    rows = [(title, wid, subs) for wid, title, subs in rows]
+    out = []
+    seen = set()
+    for _title, wid, subs in rows:
+        if wid in seen:
+            continue
+        seen.add(wid)
+        out.append((wid, int(subs.replace(",", "") or 0)))
+    return out
+
+
+def load_plysken():
+    if os.path.exists(PLYSKEN):
+        with open(PLYSKEN, encoding="utf-8") as f:
+            return json.load(f)
+    return {}
+
+
+def save_plysken(d):
+    os.makedirs(STEAM, exist_ok=True)
+    with open(PLYSKEN, "w", encoding="utf-8") as f:
+        json.dump(d, f, indent=0, ensure_ascii=False)
+
+
+def cmd_plysken():
+    store = load_plysken()
+    mods = load_mod_list()
+    todo = [m for m in mods if m not in store]
+
+    def one(m):
+        try:
+            store[m] = plysken_modids(m)
+            return None
+        except Exception as e:  # noqa: BLE001
+            return f"FAIL {m}: {e}"
+
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        for res in ex.map(one, todo):
+            if res:
+                print(res, flush=True)
+    save_plysken(store)
+    print(f"plysken: {len([m for m in mods if m in store])}/{len(mods)} mod ids mapeados")
+    # make sure the description of the top candidates is cached
     have = load_details()
+    wanted = []
+    for rows in store.values():
+        for wid, _subs in rows[:5]:
+            if str(wid) not in have and str(wid) not in wanted:
+                wanted.append(str(wid))
+    if wanted:
+        print(f"baixando descricoes de {len(wanted)} itens citados pelo plysken")
+        have.update(fetch_details(wanted))
+        save_details(have)
+
+
+PACK_HINTS = re.compile(r"(modpack|mod pack|pack|collection|cole[cç][aã]o|自用|自用包|server|for server|mega)", re.I)
+
+
+def _item_score(mod_id: str, det: dict, plysken_rank: int | None = None) -> float:
+    """Score a Workshop item as the canonical source of a Mod ID.
+
+    Signals: subscriber count (log), plysken catalogue position, how many Mod IDs
+    the item declares (packs are penalised), title similarity, size and B41-only
+    markers.
+    """
+    import math
+
+    declared = declared_mod_ids(det.get("description", ""))
+    n = max(len(declared), 1)
+    subs = det.get("subscriptions") or 0
+    score = 100.0
+    score += 20.0 * math.log10(subs + 1)  # 3M subs ~ +130, 2k subs ~ +66
+    if plysken_rank is not None:
+        score += {0: 25.0, 1: 15.0, 2: 8.0, 3: 5.0}.get(plysken_rank, 0.0)
+    if n <= 2:
+        pass
+    elif n <= 5:
+        score -= 12
+    elif n <= 12:
+        score -= 40
+    else:
+        score -= 100
+    title = det.get("title", "") or ""
+    nm = norm(mod_id)
+    tn = norm(title)
+    if tn == nm:
+        score += 25
+    elif nm and len(nm) > 3 and (nm in tn or (tn and tn in nm)):
+        score += 15
+    if PACK_HINTS.search(title):
+        score -= 30
+    if re.search(r"(only for b41|\[b41\]|b41 only|j?ogo b41|b41\.78)", title, re.I):
+        score -= 60
+    size = det.get("file_size") or 0
+    if size > 3_000_000_000:
+        score -= 40
+    elif size > 1_000_000_000:
+        score -= 20
+    return score
+
+
+def cmd_resolve():
     overrides = load_overrides()
+    have = load_details()
+    plysken = load_plysken()
+    # rank lookup: (norm mod id, workshop id) -> position in plysken list
+    rank: dict[tuple[str, str], int] = {}
+    for mid, rows in plysken.items():
+        for pos, (wid, _subs) in enumerate(rows):
+            rank[(norm(mid), str(wid))] = pos
+    # index: normalized declared mod id -> [(score, det)]
+    index: dict[str, list[tuple[float, dict]]] = {}
+    for det in have.values():
+        for d in declared_mod_ids(det.get("description", "")):
+            r = rank.get((norm(d), str(det["workshop_id"])))
+            index.setdefault(norm(d), []).append((_item_score(d, det, r), det))
+
     manifest = {}
     for mod_id in load_mod_list():
         nm = norm(mod_id)
@@ -329,70 +455,28 @@ def cmd_resolve():
                 "needs_download_verification": ov.get("needs_download_verification", False),
             }
             continue
-        tried = []
-        best = None
-        for c in cand_map.get(mod_id, []):
-            wid = c["workshop_id"]
-            det = have.get(wid)
-            if not det:
-                continue
-            declared = declared_mod_ids(det.get("description", ""))
-            tried.append(
-                {
-                    "workshop_id": wid,
-                    "title": det.get("title") or c["title"],
-                    "declared": declared,
-                }
-            )
-            if any(norm(d) == nm for d in declared):
-                best = {
-                    "mod_id": mod_id,
-                    "status": "matched",
-                    "workshop_id": wid,
-                    "title": det.get("title") or c["title"],
-                    "declared_mod_ids": declared,
-                    "file_size": c["file_size"] or det.get("file_size") or 0,
-                    "tags": c["tags"],
-                    "time_updated": c["time_updated"],
-                    "subscriptions": c["subscriptions"],
-                }
-                break
-        if not best:
-            # global fallback: any cached Workshop item whose description declares this id
-            for wid, det in have.items():
-                declared = declared_mod_ids(det.get("description", ""))
-                if any(norm(d) == nm for d in declared):
-                    best = {
-                        "mod_id": mod_id,
-                        "status": "matched",
-                        "workshop_id": wid,
-                        "title": det.get("title", ""),
-                        "declared_mod_ids": declared,
-                        "file_size": det.get("file_size") or 0,
-                        "tags": [],
-                        "time_updated": det.get("time_updated"),
-                        "subscriptions": det.get("subscriptions"),
-                        "via": "global-scan",
-                    }
-                    break
-        if best:
-            manifest[mod_id] = best
-        else:
-            # fall back: item sharing a similar declared id (variant / bundle)
-            near = None
-            for t in tried:
-                for d in t["declared"]:
-                    if len(norm(d)) >= 5 and (nm in norm(d) or norm(d) in nm):
-                        near = {**t, "declared_match": d}
-                        break
-                if near:
-                    break
-            manifest[mod_id] = {
-                "mod_id": mod_id,
-                "status": "unresolved",
-                "tried": tried[:MAX_CANDIDATES],
-                "near": near,
-            }
+        picks = sorted(index.get(nm, []), key=lambda x: -x[0])
+        if not picks:
+            manifest[mod_id] = {"mod_id": mod_id, "status": "unresolved"}
+            continue
+        best_score, det = picks[0]
+        manifest[mod_id] = {
+            "mod_id": mod_id,
+            "status": "matched",
+            "workshop_id": str(det["workshop_id"]),
+            "title": det.get("title", ""),
+            "declared_mod_ids": declared_mod_ids(det.get("description", "")),
+            "file_size": det.get("file_size") or 0,
+            "tags": [],
+            "time_updated": det.get("time_updated"),
+            "subscriptions": det.get("subscriptions"),
+            "via": "declared-id",
+            "score": round(best_score, 1),
+            "alternatives": [
+                {"workshop_id": str(d["workshop_id"]), "title": d.get("title", ""), "score": round(sc, 1)}
+                for sc, d in picks[1:4]
+            ],
+        }
     with open(MANIFEST, "w", encoding="utf-8") as f:
         json.dump(manifest, f, indent=1, ensure_ascii=False)
     print(Counter(v["status"] for v in manifest.values()))
@@ -437,7 +521,9 @@ def cmd_env():
 def cmd_all():
     cmd_fetch()
     cmd_details()
+    cmd_plysken()
     cmd_resolve()
+    cmd_env()
 
 
 if __name__ == "__main__":
@@ -445,6 +531,7 @@ if __name__ == "__main__":
         "fetch": cmd_fetch,
         "details": cmd_details,
         "resolve": cmd_resolve,
+        "plysken": cmd_plysken,
         "env": cmd_env,
         "all": cmd_all,
     }
