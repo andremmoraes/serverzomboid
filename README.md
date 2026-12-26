@@ -82,3 +82,38 @@ Detalhes e evidências: [`mods/removed.json`](mods/removed.json).
   é minúsculo — no log **não** houve aviso de `required mod ... not found`, então o jogo casou.
 
 Verificação completa: [`mods/verification.md`](mods/verification.md).
+
+## Migrar um mundo de um servidor antigo
+
+O script `scripts/migrate_legacy.py` traz a progressão de um servidor antigo (nativo ou de
+outro container) para este `data/`:
+
+```bash
+docker compose down                                  # servidor parado
+python3 scripts/migrate_legacy.py --src /caminho/para/Zomboid --old-name servertest          # dry-run
+python3 scripts/migrate_legacy.py --src /caminho/para/Zomboid --old-name servertest --apply  # copia
+docker compose up -d
+```
+
+Ele copia (renomeando para o `SERVER_NAME` deste projeto):
+
+| Origem (servidor antigo) | Destino |
+|---|---|
+| `Saves/Multiplayer/<antigo>/` | `data/Saves/Multiplayer/serverzomboid/` |
+| `Server/<antigo>.ini` | `data/Server/serverzomboid.ini` |
+| `Server/<antigo>_SandboxVars.lua` | `data/Server/serverzomboid_SandboxVars.lua` |
+| `Server/<antigo>_spawnregions.lua` / `_spawnpoints.lua` | idem com o nome novo |
+| `db/<antigo>.db` | `data/db/serverzomboid.db` (contas/whitelist) |
+
+Antes de copiar, ele lista o que existe, compara `Mods=`/`WorkshopItems=` do `.ini` antigo
+com `config/mods.env` e faz backup do `data/` em `backups/pre-migracao-<data>.tar.gz`.
+
+Requisitos para o mundo abrir:
+
+- **Mesmo build**: mundo de Build 41 não abre em Build 42 (formato de save mudou). O servidor aqui roda 42.23.0.
+- **Mesmo conjunto de mods**: itens/veículos/tiles de mods somem (ou quebram) se o mod sair;
+  se o `.ini` antigo tinha mods diferentes, troque `mods/mods.list` pela `Mods=` antiga e rode
+  `python3 scripts/resolve_mods.py resolve && python3 scripts/resolve_mods.py env`.
+- `SERVER_NAME` do `.env` define o nome do perfil: o script já renomeia tudo para ele.
+- O entrypoint reescreve as chaves controladas por variáveis de ambiente do `.ini`
+  (`Public`, `MaxPlayers`, `Mods`, `WorkshopItems`, ...); o resto do `.ini` antigo é preservado.
