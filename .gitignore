@@ -9,3 +9,6 @@ workshop/
 .cache/
 __pycache__/
 *.pyc
+
+# backups gerados pelo script de migração
+backups/
