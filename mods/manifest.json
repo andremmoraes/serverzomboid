@@ -1,0 +1,4113 @@
+{
+ "damnlib": {
+  "mod_id": "damnlib",
+  "status": "matched",
+  "workshop_id": "3171167894",
+  "title": "that DAMN Library",
+  "declared_mod_ids": [
+   "damnlib",
+   "damnlibGlass"
+  ],
+  "file_size": 44271510,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Framework",
+   "Multiplayer"
+  ],
+  "time_updated": 1798217802,
+  "subscriptions": 3356023
+ },
+ "04dodgeRam": {
+  "mod_id": "04dodgeRam",
+  "status": "matched",
+  "workshop_id": "3846879111",
+  "title": "'04 Dodge RAM",
+  "declared_mod_ids": [
+   "04dodgeRam"
+  ],
+  "file_size": 26390996,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Vehicles"
+  ],
+  "time_updated": 1797606046,
+  "subscriptions": 59396
+ },
+ "49powerWagon": {
+  "mod_id": "49powerWagon",
+  "status": "matched",
+  "workshop_id": "2900580391",
+  "title": "'49 Dodge Power Wagon Crew Cab",
+  "declared_mod_ids": [
+   "49powerWagon"
+  ],
+  "file_size": 14310820,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Military",
+   "Vehicles"
+  ],
+  "time_updated": 1792694844,
+  "subscriptions": 1257729
+ },
+ "62daimlerFerret": {
+  "mod_id": "62daimlerFerret",
+  "status": "matched",
+  "workshop_id": "3787530735",
+  "title": "'62 Daimler Ferret",
+  "declared_mod_ids": [
+   "62daimlerFerret"
+  ],
+  "file_size": 9516292,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Vehicles"
+  ],
+  "time_updated": 1792087076,
+  "subscriptions": 360187
+ },
+ "63Type2Van": {
+  "mod_id": "63Type2Van",
+  "status": "matched",
+  "workshop_id": "3041122351",
+  "title": "'63 Volkswagen Type 2 Van",
+  "declared_mod_ids": [
+   "63Type2Van"
+  ],
+  "file_size": 27306961,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Items",
+   "Military",
+   "Multiplayer",
+   "Pop Culture",
+   "Silly/Fun",
+   "Vehicles"
+  ],
+  "time_updated": 1792694733,
+  "subscriptions": 1156418
+ },
+ "67chevyImpala": {
+  "mod_id": "67chevyImpala",
+  "status": "matched",
+  "workshop_id": "3820938264",
+  "title": "'67 Chevrolet Impala",
+  "declared_mod_ids": [
+   "67chevyImpala"
+  ],
+  "file_size": 12580916,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Pop Culture",
+   "Vehicles"
+  ],
+  "time_updated": 1795116063,
+  "subscriptions": 155197
+ },
+ "67commando": {
+  "mod_id": "67commando",
+  "status": "matched",
+  "workshop_id": "3780876252",
+  "title": "67commando-dd自用",
+  "declared_mod_ids": [
+   "67commando"
+  ],
+  "file_size": 15275972,
+  "tags": [
+   "Build 42"
+  ],
+  "time_updated": 1786331955,
+  "subscriptions": 4
+ },
+ "69charger": {
+  "mod_id": "69charger",
+  "status": "matched",
+  "workshop_id": "2790957886",
+  "title": "69 Charger",
+  "declared_mod_ids": [
+   "69_Charger"
+  ],
+  "file_size": 4365003,
+  "tags": [
+   "Vehicles"
+  ],
+  "time_updated": 1649385250,
+  "subscriptions": 1233
+ },
+ "69fordMustang": {
+  "mod_id": "69fordMustang",
+  "status": "matched",
+  "workshop_id": "3756938756",
+  "title": "'69 Ford Mustang",
+  "declared_mod_ids": [
+   "69fordMustang",
+   "69fordMustangExtra"
+  ],
+  "file_size": 26894964,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Pop Culture",
+   "Vehicles"
+  ],
+  "time_updated": 1786648458,
+  "subscriptions": 694978
+ },
+ "69fordMustangExtra": {
+  "mod_id": "69fordMustangExtra",
+  "status": "matched",
+  "workshop_id": "3756938756",
+  "title": "'69 Ford Mustang",
+  "declared_mod_ids": [
+   "69fordMustang",
+   "69fordMustangExtra"
+  ],
+  "file_size": 26894964,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Pop Culture",
+   "Vehicles"
+  ],
+  "time_updated": 1786648458,
+  "subscriptions": 694978
+ },
+ "73fordFalcon": {
+  "mod_id": "73fordFalcon",
+  "status": "matched",
+  "workshop_id": "3490370700",
+  "title": "'73 Ford Falcon",
+  "declared_mod_ids": [
+   "73fordFalcon",
+   "73fordFalconPS"
+  ],
+  "file_size": 15025983,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Pop Culture",
+   "Vehicles"
+  ],
+  "time_updated": 1789062293,
+  "subscriptions": 719660
+ },
+ "73fordFalconPS": {
+  "mod_id": "73fordFalconPS",
+  "status": "matched",
+  "workshop_id": "3490370700",
+  "title": "'73 Ford Falcon",
+  "declared_mod_ids": [
+   "73fordFalcon",
+   "73fordFalconPS"
+  ],
+  "file_size": 15025983,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Pop Culture",
+   "Vehicles"
+  ],
+  "time_updated": 1789062293,
+  "subscriptions": 719660
+ },
+ "74amgeneralM151A2": {
+  "mod_id": "74amgeneralM151A2",
+  "status": "matched",
+  "workshop_id": "2785549133",
+  "title": "'74 AM General M151A2 MUTT",
+  "declared_mod_ids": [
+   "74amgeneralM151A2"
+  ],
+  "file_size": 17148889,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Military",
+   "Multiplayer",
+   "Vehicles"
+  ],
+  "time_updated": 1793731924,
+  "subscriptions": 1119500
+ },
+ "74amgeneralM151A2extra": {
+  "mod_id": "74amgeneralM151A2extra",
+  "status": "matched",
+  "workshop_id": "2785549133",
+  "title": "'74 AM General M151A2 MUTT",
+  "declared_mod_ids": [
+   "74amgeneralM151A2"
+  ],
+  "file_size": 0,
+  "tags": [],
+  "time_updated": null,
+  "subscriptions": null,
+  "via": "override",
+  "evidence": "nenhum item público declara este Mod ID isolado; presumido como 2º mod dentro do item do Ki5 (confirmar em mod.info após download)",
+  "needs_download_verification": true
+ },
+ "77firebird": {
+  "mod_id": "77firebird",
+  "status": "matched",
+  "workshop_id": "3346905070",
+  "title": "'77 Pontiac Firebird",
+  "declared_mod_ids": [
+   "77firebird"
+  ],
+  "file_size": 16107215,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Pop Culture",
+   "Vehicles"
+  ],
+  "time_updated": 1792694942,
+  "subscriptions": 838156
+ },
+ "78amgeneralM35A2": {
+  "mod_id": "78amgeneralM35A2",
+  "status": "matched",
+  "workshop_id": "3780876483",
+  "title": "78amgeneralM35A2-dd自用",
+  "declared_mod_ids": [
+   "78amgeneralM35A2"
+  ],
+  "file_size": 30008969,
+  "tags": [
+   "Build 42"
+  ],
+  "time_updated": 1786331549,
+  "subscriptions": 32
+ },
+ "78amgeneralM35A2extra": {
+  "mod_id": "78amgeneralM35A2extra",
+  "status": "matched",
+  "workshop_id": "2799152995",
+  "title": "'78 AM General M35 Series Trucks",
+  "declared_mod_ids": [
+   "78amgeneralM35A2",
+   "78amgeneralM35A2extra",
+   "78amgeneralM49A2C",
+   "78amgeneralM50A3",
+   "78amgeneralM62"
+  ],
+  "file_size": 34848590,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Military",
+   "Multiplayer",
+   "Vehicles"
+  ],
+  "time_updated": 1778782962,
+  "subscriptions": 2121380
+ },
+ "78amgeneralM49A2C": {
+  "mod_id": "78amgeneralM49A2C",
+  "status": "matched",
+  "workshop_id": "2799152995",
+  "title": "'78 AM General M35 Series Trucks",
+  "declared_mod_ids": [
+   "78amgeneralM35A2",
+   "78amgeneralM35A2extra",
+   "78amgeneralM49A2C",
+   "78amgeneralM50A3",
+   "78amgeneralM62"
+  ],
+  "file_size": 34848590,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Military",
+   "Multiplayer",
+   "Vehicles"
+  ],
+  "time_updated": 1778782962,
+  "subscriptions": 2121381
+ },
+ "78amgeneralM50A3": {
+  "mod_id": "78amgeneralM50A3",
+  "status": "matched",
+  "workshop_id": "2799152995",
+  "title": "'78 AM General M35 Series Trucks",
+  "declared_mod_ids": [
+   "78amgeneralM35A2",
+   "78amgeneralM35A2extra",
+   "78amgeneralM49A2C",
+   "78amgeneralM50A3",
+   "78amgeneralM62"
+  ],
+  "file_size": 34848590,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Military",
+   "Multiplayer",
+   "Vehicles"
+  ],
+  "time_updated": 1778782962,
+  "subscriptions": 2121381
+ },
+ "78amgeneralM62": {
+  "mod_id": "78amgeneralM62",
+  "status": "matched",
+  "workshop_id": "2799152995",
+  "title": "'78 AM General M35 Series Trucks",
+  "declared_mod_ids": [
+   "78amgeneralM35A2",
+   "78amgeneralM35A2extra",
+   "78amgeneralM49A2C",
+   "78amgeneralM50A3",
+   "78amgeneralM62"
+  ],
+  "file_size": 34848590,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Military",
+   "Multiplayer",
+   "Vehicles"
+  ],
+  "time_updated": 1778782962,
+  "subscriptions": 2121381
+ },
+ "80manKat1": {
+  "mod_id": "80manKat1",
+  "status": "matched",
+  "workshop_id": "3780876628",
+  "title": "80manKat1-dd自用",
+  "declared_mod_ids": [
+   "80manKat1"
+  ],
+  "file_size": 9917367,
+  "tags": [
+   "Build 42"
+  ],
+  "time_updated": 1786331678,
+  "subscriptions": 0
+ },
+ "82jeepJ10": {
+  "mod_id": "82jeepJ10",
+  "status": "matched",
+  "workshop_id": "2886832257",
+  "title": "'82 Jeep J10",
+  "declared_mod_ids": [
+   "82jeepJ10",
+   "82jeepJ10t"
+  ],
+  "file_size": 13919046,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Pop Culture",
+   "Vehicles"
+  ],
+  "time_updated": 1792695086,
+  "subscriptions": 1532846
+ },
+ "82jeepJ10t": {
+  "mod_id": "82jeepJ10t",
+  "status": "matched",
+  "workshop_id": "3332829196",
+  "title": " 82jeep skin car",
+  "declared_mod_ids": [
+   "82jeepJ10",
+   "82jeepJ10t"
+  ],
+  "file_size": 6220205,
+  "tags": [
+   "Vehicles"
+  ],
+  "time_updated": 1726622403,
+  "subscriptions": 37
+ },
+ "82oshkoshM911": {
+  "mod_id": "82oshkoshM911",
+  "status": "matched",
+  "workshop_id": "3780877594",
+  "title": "82oshkoshM911-dd自用",
+  "declared_mod_ids": [
+   "82oshkoshM911"
+  ],
+  "file_size": 30719781,
+  "tags": [
+   "Build 42"
+  ],
+  "time_updated": 1786331697,
+  "subscriptions": 183
+ },
+ "83amgeneralM923": {
+  "mod_id": "83amgeneralM923",
+  "status": "matched",
+  "workshop_id": "2811383142",
+  "title": "'83 AM General M923",
+  "declared_mod_ids": [
+   "83amgeneralM923"
+  ],
+  "file_size": 14456218,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Military",
+   "Multiplayer",
+   "Vehicles"
+  ],
+  "time_updated": 1793126474,
+  "subscriptions": 1689308
+ },
+ "83amgeneralM923extra": {
+  "mod_id": "83amgeneralM923extra",
+  "status": "matched",
+  "workshop_id": "2811383142",
+  "title": "'83 AM General M923",
+  "declared_mod_ids": [
+   "83amgeneralM923"
+  ],
+  "file_size": 0,
+  "tags": [],
+  "time_updated": null,
+  "subscriptions": null,
+  "via": "override",
+  "evidence": "nenhum item público declara este Mod ID isolado; presumido como 2º mod dentro do item do Ki5 (confirmar em mod.info após download)",
+  "needs_download_verification": true
+ },
+ "83gmcGseriesVans": {
+  "mod_id": "83gmcGseriesVans",
+  "status": "matched",
+  "workshop_id": "3799732653",
+  "title": "'83 GMC G-Series Vans",
+  "declared_mod_ids": [
+   "83gmcGseriesVans",
+   "83gmcVanduraATeam"
+  ],
+  "file_size": 12776862,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Pop Culture",
+   "Vehicles"
+  ],
+  "time_updated": 1792695142,
+  "subscriptions": 280912
+ },
+ "83gmcVanduraATeam": {
+  "mod_id": "83gmcVanduraATeam",
+  "status": "matched",
+  "workshop_id": "3843193687",
+  "title": "LithopiaCarPack",
+  "declared_mod_ids": [
+   "67chevyImpala",
+   "83gmcGseriesVans",
+   "83gmcVanduraATeam",
+   "85chevyStepVan",
+   "85chevyStepVanexpanded",
+   "86fordE150",
+   "86fordE150dnd",
+   "86fordE150expanded",
+   "86fordE150mm",
+   "86fordE150pd",
+   "90fordF350ambulance",
+   "91range",
+   "93fordF350",
+   "damnlib",
+   "damnlibGlass"
+  ],
+  "file_size": 238680801,
+  "tags": [
+   "Build 42"
+  ],
+  "time_updated": 1795218097,
+  "subscriptions": 15
+ },
+ "84gageV300": {
+  "mod_id": "84gageV300",
+  "status": "matched",
+  "workshop_id": "3171184800",
+  "title": "'84 Cadillac Gage LAV-300",
+  "declared_mod_ids": [
+   "84gageV300"
+  ],
+  "file_size": 13954691,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Military",
+   "Multiplayer",
+   "Vehicles"
+  ],
+  "time_updated": 1787857740,
+  "subscriptions": 764322
+ },
+ "84jeepXJ": {
+  "mod_id": "84jeepXJ",
+  "status": "matched",
+  "workshop_id": "3409287192",
+  "title": "'84 Jeep XJ Cherokee",
+  "declared_mod_ids": [
+   "84jeepXJ"
+  ],
+  "file_size": 17745631,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Vehicles"
+  ],
+  "time_updated": 1793126210,
+  "subscriptions": 821869
+ },
+ "84merc": {
+  "mod_id": "84merc",
+  "status": "matched",
+  "workshop_id": "3780879355",
+  "title": "84merc-dd自用",
+  "declared_mod_ids": [
+   "84merc"
+  ],
+  "file_size": 28081455,
+  "tags": [
+   "Build 42"
+  ],
+  "time_updated": 1786331989,
+  "subscriptions": 3
+ },
+ "85chevyStepVan": {
+  "mod_id": "85chevyStepVan",
+  "status": "matched",
+  "workshop_id": "3780883148",
+  "title": "85chevyStepVan-dd自用",
+  "declared_mod_ids": [
+   "85chevyStepVan"
+  ],
+  "file_size": 12092488,
+  "tags": [
+   "Build 42"
+  ],
+  "time_updated": 1786332737,
+  "subscriptions": 17
+ },
+ "85chevyStepVanexpanded": {
+  "mod_id": "85chevyStepVanexpanded",
+  "status": "matched",
+  "workshop_id": "3614034284",
+  "title": "'85 Chevrolet Step-Van",
+  "declared_mod_ids": [
+   "85chevyStepVan",
+   "85chevyStepVanexpanded"
+  ],
+  "file_size": 28373857,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Vehicles"
+  ],
+  "time_updated": 1792087176,
+  "subscriptions": 865665
+ },
+ "86chevyCUCV": {
+  "mod_id": "86chevyCUCV",
+  "status": "matched",
+  "workshop_id": "3780883499",
+  "title": "86chevyCUCV-dd自用",
+  "declared_mod_ids": [
+   "86chevyCUCV"
+  ],
+  "file_size": 41040022,
+  "tags": [
+   "Build 42"
+  ],
+  "time_updated": 1786332794,
+  "subscriptions": 20
+ },
+ "86fordE150": {
+  "mod_id": "86fordE150",
+  "status": "matched",
+  "workshop_id": "2870394916",
+  "title": "'86 Ford Econoline E-150 + Pop Culture vans",
+  "declared_mod_ids": [
+   "86fordE150",
+   "86fordE150dnd",
+   "86fordE150mm",
+   "86fordE150pd",
+   "86fordE150expanded"
+  ],
+  "file_size": 56479405,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Items",
+   "Multiplayer",
+   "Pop Culture",
+   "Silly/Fun",
+   "Vehicles"
+  ],
+  "time_updated": 1788459129,
+  "subscriptions": 1578845
+ },
+ "86fordE150dnd": {
+  "mod_id": "86fordE150dnd",
+  "status": "matched",
+  "workshop_id": "2870394916",
+  "title": "'86 Ford Econoline E-150 + Pop Culture vans",
+  "declared_mod_ids": [
+   "86fordE150",
+   "86fordE150dnd",
+   "86fordE150mm",
+   "86fordE150pd",
+   "86fordE150expanded"
+  ],
+  "file_size": 56479405,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Items",
+   "Multiplayer",
+   "Pop Culture",
+   "Silly/Fun",
+   "Vehicles"
+  ],
+  "time_updated": 1788459129,
+  "subscriptions": 1578845
+ },
+ "86fordE150expanded": {
+  "mod_id": "86fordE150expanded",
+  "status": "matched",
+  "workshop_id": "2870394916",
+  "title": "'86 Ford Econoline E-150 + Pop Culture vans",
+  "declared_mod_ids": [
+   "86fordE150",
+   "86fordE150dnd",
+   "86fordE150mm",
+   "86fordE150pd",
+   "86fordE150expanded"
+  ],
+  "file_size": 56479405,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Items",
+   "Multiplayer",
+   "Pop Culture",
+   "Silly/Fun",
+   "Vehicles"
+  ],
+  "time_updated": 1788459129,
+  "subscriptions": 1578845
+ },
+ "86fordE150mm": {
+  "mod_id": "86fordE150mm",
+  "status": "matched",
+  "workshop_id": "2870394916",
+  "title": "'86 Ford Econoline E-150 + Pop Culture vans",
+  "declared_mod_ids": [
+   "86fordE150",
+   "86fordE150dnd",
+   "86fordE150mm",
+   "86fordE150pd",
+   "86fordE150expanded"
+  ],
+  "file_size": 56479405,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Items",
+   "Multiplayer",
+   "Pop Culture",
+   "Silly/Fun",
+   "Vehicles"
+  ],
+  "time_updated": 1788459129,
+  "subscriptions": 1578845
+ },
+ "86fordE150pd": {
+  "mod_id": "86fordE150pd",
+  "status": "matched",
+  "workshop_id": "2870394916",
+  "title": "'86 Ford Econoline E-150 + Pop Culture vans",
+  "declared_mod_ids": [
+   "86fordE150",
+   "86fordE150dnd",
+   "86fordE150mm",
+   "86fordE150pd",
+   "86fordE150expanded"
+  ],
+  "file_size": 56479405,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Items",
+   "Multiplayer",
+   "Pop Culture",
+   "Silly/Fun",
+   "Vehicles"
+  ],
+  "time_updated": 1788459129,
+  "subscriptions": 1578845
+ },
+ "86oshkoshP19A": {
+  "mod_id": "86oshkoshP19A",
+  "status": "matched",
+  "workshop_id": "3780883694",
+  "title": "86oshkoshP19A-dd自用",
+  "declared_mod_ids": [
+   "86oshkoshP19A"
+  ],
+  "file_size": 22501937,
+  "tags": [
+   "Build 42"
+  ],
+  "time_updated": 1786332836,
+  "subscriptions": 0
+ },
+ "87chevySuburban": {
+  "mod_id": "87chevySuburban",
+  "status": "matched",
+  "workshop_id": "3196180339",
+  "title": "'87 Chevrolet Suburban",
+  "declared_mod_ids": [
+   "87chevySuburban"
+  ],
+  "file_size": 15966851,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Military",
+   "Multiplayer",
+   "Vehicles"
+  ],
+  "time_updated": 1795127742,
+  "subscriptions": 965382
+ },
+ "87fordB700": {
+  "mod_id": "87fordB700",
+  "status": "matched",
+  "workshop_id": "3780883971",
+  "title": "87fordB700-dd自用",
+  "declared_mod_ids": [
+   "87fordB700"
+  ],
+  "file_size": 30680532,
+  "tags": [
+   "Build 42"
+  ],
+  "time_updated": 1786332864,
+  "subscriptions": 3
+ },
+ "88chevyS10": {
+  "mod_id": "88chevyS10",
+  "status": "matched",
+  "workshop_id": "3542543058",
+  "title": "S10 Trunk Fix",
+  "declared_mod_ids": [
+   "88chevyS10"
+  ],
+  "file_size": 3592209,
+  "tags": [],
+  "time_updated": 1754386469,
+  "subscriptions": 146
+ },
+ "88toyotaHilux": {
+  "mod_id": "88toyotaHilux",
+  "status": "matched",
+  "workshop_id": "3780884100",
+  "title": "88toyotaHilux-dd自用",
+  "declared_mod_ids": [
+   "88toyotaHilux"
+  ],
+  "file_size": 11811514,
+  "tags": [
+   "Build 42"
+  ],
+  "time_updated": 1786332887,
+  "subscriptions": 1
+ },
+ "89batmobile": {
+  "mod_id": "89batmobile",
+  "status": "matched",
+  "workshop_id": "3856302443",
+  "title": "'89 Batmobile",
+  "declared_mod_ids": [
+   "89batmobile"
+  ],
+  "file_size": 5693276,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Pop Culture",
+   "Vehicles"
+  ],
+  "time_updated": 1797605963,
+  "subscriptions": 13693
+ },
+ "89defender": {
+  "mod_id": "89defender",
+  "status": "matched",
+  "workshop_id": "3780884214",
+  "title": "89defender-dd自用",
+  "declared_mod_ids": [
+   "89defender"
+  ],
+  "file_size": 29291707,
+  "tags": [
+   "Build 42"
+  ],
+  "time_updated": 1786332907,
+  "subscriptions": 11
+ },
+ "89dodgeCaravan": {
+  "mod_id": "89dodgeCaravan",
+  "status": "matched",
+  "workshop_id": "3034636011",
+  "title": "'89 Dodge Caravan",
+  "declared_mod_ids": [
+   "89dodgeCaravan"
+  ],
+  "file_size": 26675652,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Vehicles"
+  ],
+  "time_updated": 1793039138,
+  "subscriptions": 1039740
+ },
+ "89fordBronco": {
+  "mod_id": "89fordBronco",
+  "status": "matched",
+  "workshop_id": "2886833398",
+  "title": "'89 Ford Bronco",
+  "declared_mod_ids": [
+   "89fordBronco"
+  ],
+  "file_size": 11800716,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Military",
+   "Multiplayer",
+   "Pop Culture",
+   "Vehicles"
+  ],
+  "time_updated": 1793039238,
+  "subscriptions": 1381372
+ },
+ "89trooper": {
+  "mod_id": "89trooper",
+  "status": "matched",
+  "workshop_id": "2932549988",
+  "title": "'89 Isuzu Trooper",
+  "declared_mod_ids": [
+   "89trooper"
+  ],
+  "file_size": 17882719,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Vehicles"
+  ],
+  "time_updated": 1793038984,
+  "subscriptions": 1345043
+ },
+ "90fordF350ambulance": {
+  "mod_id": "90fordF350ambulance",
+  "status": "matched",
+  "workshop_id": "3780884362",
+  "title": "90fordF350ambulance-dd自用",
+  "declared_mod_ids": [
+   "90fordF350ambulance"
+  ],
+  "file_size": 10079679,
+  "tags": [
+   "Build 42"
+  ],
+  "time_updated": 1786332939,
+  "subscriptions": 0
+ },
+ "90pierceArrow": {
+  "mod_id": "90pierceArrow",
+  "status": "matched",
+  "workshop_id": "3780884490",
+  "title": "90pierceArrow-dd自用",
+  "declared_mod_ids": [
+   "90pierceArrow"
+  ],
+  "file_size": 14320704,
+  "tags": [
+   "Build 42"
+  ],
+  "time_updated": 1786332957,
+  "subscriptions": 0
+ },
+ "91fordRanger": {
+  "mod_id": "91fordRanger",
+  "status": "matched",
+  "workshop_id": "3539691958",
+  "title": "'91 Ford Ranger",
+  "declared_mod_ids": [
+   "91fordRanger"
+  ],
+  "file_size": 14413373,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Vehicles"
+  ],
+  "time_updated": 1772133014,
+  "subscriptions": 931566
+ },
+ "91range": {
+  "mod_id": "91range",
+  "status": "matched",
+  "workshop_id": "2409333430",
+  "title": "'91 RANGE ROVER Classic",
+  "declared_mod_ids": [
+   "91range"
+  ],
+  "file_size": 18928379,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Pop Culture",
+   "Vehicles"
+  ],
+  "time_updated": 1791483143,
+  "subscriptions": 2066142
+ },
+ "92amgeneralM998": {
+  "mod_id": "92amgeneralM998",
+  "status": "matched",
+  "workshop_id": "3780884738",
+  "title": "92amgeneralM998-dd自用",
+  "declared_mod_ids": [
+   "92amgeneralM998"
+  ],
+  "file_size": 22345386,
+  "tags": [
+   "Build 42"
+  ],
+  "time_updated": 1786333016,
+  "subscriptions": 18
+ },
+ "92amgeneralM998extra": {
+  "mod_id": "92amgeneralM998extra",
+  "status": "matched",
+  "workshop_id": "3780884828",
+  "title": "92amgeneralM998extra-dd自用",
+  "declared_mod_ids": [
+   "92amgeneralM998extra"
+  ],
+  "file_size": 1430032,
+  "tags": [
+   "Build 42"
+  ],
+  "time_updated": 1786333032,
+  "subscriptions": 57
+ },
+ "92nissanGTR": {
+  "mod_id": "92nissanGTR",
+  "status": "matched",
+  "workshop_id": "2846036306",
+  "title": "'92 NISSAN Skyline GT-R (R32)",
+  "declared_mod_ids": [
+   "92nissanGTR"
+  ],
+  "file_size": 19011993,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Pop Culture",
+   "Vehicles"
+  ],
+  "time_updated": 1793039306,
+  "subscriptions": 1976868
+ },
+ "93fordElgin": {
+  "mod_id": "93fordElgin",
+  "status": "matched",
+  "workshop_id": "2969343830",
+  "title": "'93 Ford CF8000 Elgin Street Sweeper",
+  "declared_mod_ids": [
+   "93fordElgin"
+  ],
+  "file_size": 13464295,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Vehicles"
+  ],
+  "time_updated": 1793126711,
+  "subscriptions": 1027383
+ },
+ "93fordF350": {
+  "mod_id": "93fordF350",
+  "status": "matched",
+  "workshop_id": "3542549145",
+  "title": "Ford 350 Trunk Fix",
+  "declared_mod_ids": [
+   "93fordF350"
+  ],
+  "file_size": 30001729,
+  "tags": [],
+  "time_updated": 1754387396,
+  "subscriptions": 146
+ },
+ "95impreza": {
+  "mod_id": "95impreza",
+  "status": "matched",
+  "workshop_id": "3709055633",
+  "title": "mods for server",
+  "declared_mod_ids": [
+   "63beetle",
+   "82firebird",
+   "82firebirdKITT",
+   "89trooper",
+   "91nissan240sx",
+   "92fordCVPI",
+   "95impreza",
+   "admin_vehicle_spawn",
+   "BetterSafehouse",
+   "BurdSurvivalJournals",
+   "CerberusPack",
+   "damnlib",
+   "KATTAJ1_ClothesCore",
+   "KI5trailers",
+   "LDB42",
+   "LKB42",
+   "NeatUI_Framework",
+   "Neat_Crafting",
+   "phunzones2",
+   "Project_Cook",
+   "Project_Cook_Pixel_Icon_Pack",
+   "safehousefixbutton",
+   "ServerShop",
+   "VehicleRepairOverhaul",
+   "VehicleSalvageOverhaulB42",
+   "VehicleClaimWG",
+   "VehicleGroundGuard"
+  ],
+  "file_size": 258793149,
+  "tags": [
+   "Build 42"
+  ],
+  "time_updated": 1776713941,
+  "subscriptions": 12
+ },
+ "96lancerEVO": {
+  "mod_id": "96lancerEVO",
+  "status": "matched",
+  "workshop_id": "3634752536",
+  "title": "Ayazzzz",
+  "declared_mod_ids": [
+   "82porsche911",
+   "96lancerEVO",
+   "NSOCustomMods",
+   "mersi84",
+   "mobil1",
+   "questpack",
+   "SVL",
+   "tobrut",
+   "VehicleBlacklist"
+  ],
+  "file_size": 153612426,
+  "tags": [
+   "Build 42"
+  ],
+  "time_updated": 1782414294,
+  "subscriptions": 1052
+ },
+ "97bushmaster": {
+  "mod_id": "97bushmaster",
+  "status": "matched",
+  "workshop_id": "2898154191",
+  "title": "97bushmaster[moyu]",
+  "declared_mod_ids": [
+   "97bushmaster"
+  ],
+  "file_size": 6354419,
+  "tags": [],
+  "time_updated": 1678953012,
+  "subscriptions": 56
+ },
+ "98stagea": {
+  "mod_id": "98stagea",
+  "status": "matched",
+  "workshop_id": "3315443103",
+  "title": "'98 Nissan Stagea 260RS Autech",
+  "declared_mod_ids": [
+   "98stagea"
+  ],
+  "file_size": 13454787,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Vehicles"
+  ],
+  "time_updated": 1771527583,
+  "subscriptions": 581797
+ },
+ "AbsoluteBarricades": {
+  "mod_id": "AbsoluteBarricades",
+  "status": "matched",
+  "workshop_id": "3832592795",
+  "title": "Absolute Barricades",
+  "declared_mod_ids": [
+   "AbsoluteBarricades",
+   "AbsoluteBarricades_Uninstall"
+  ],
+  "file_size": 487985,
+  "tags": [
+   "Build 42",
+   "building",
+   "Language/Translation",
+   "Multiplayer",
+   "Textures"
+  ],
+  "time_updated": 1797868923,
+  "subscriptions": 1583
+ },
+ "AbsoluteBarricades_Uninstall": {
+  "mod_id": "AbsoluteBarricades_Uninstall",
+  "status": "matched",
+  "workshop_id": "3832592795",
+  "title": "Absolute Barricades",
+  "declared_mod_ids": [
+   "AbsoluteBarricades",
+   "AbsoluteBarricades_Uninstall"
+  ],
+  "file_size": 487985,
+  "tags": [],
+  "time_updated": 1797868923,
+  "subscriptions": 1583,
+  "via": "global-scan"
+ },
+ "AliceGear": {
+  "mod_id": "AliceGear",
+  "status": "matched",
+  "workshop_id": "3610005735",
+  "title": "ALICE Gear [B41/B42.20]",
+  "declared_mod_ids": [
+   "AliceGear"
+  ],
+  "file_size": 28809161,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Clothing/Armor",
+   "Items",
+   "Military",
+   "Models",
+   "Multiplayer",
+   "Realistic",
+   "Textures",
+   "Weapons"
+  ],
+  "time_updated": 1789848624,
+  "subscriptions": 595322
+ },
+ "ArcheryNexus": {
+  "mod_id": "ArcheryNexus",
+  "status": "matched",
+  "workshop_id": "3617854007",
+  "title": "Archery Nexus",
+  "declared_mod_ids": [
+   "ArcheryNexus"
+  ],
+  "file_size": 9395136,
+  "tags": [
+   "Build 42",
+   "Animals",
+   "Hardmode",
+   "Items",
+   "Misc",
+   "Models",
+   "Multiplayer",
+   "Realistic",
+   "Silly/Fun",
+   "Weapons"
+  ],
+  "time_updated": 1776389417,
+  "subscriptions": 73721
+ },
+ "ArmasB42": {
+  "mod_id": "ArmasB42",
+  "status": "matched",
+  "workshop_id": "3787234689",
+  "title": "Armas & Profissões B42",
+  "declared_mod_ids": [
+   "ArmasB42"
+  ],
+  "file_size": 0,
+  "tags": [],
+  "time_updated": null,
+  "subscriptions": null,
+  "via": "override",
+  "evidence": "plysken.com/en/modids/ArmasB42 — único item que declara o Mod ID (descrição, footer)",
+  "needs_download_verification": false
+ },
+ "Atlas Underground": {
+  "mod_id": "Atlas Underground",
+  "status": "matched",
+  "workshop_id": "3807623781",
+  "title": "Atlas Underground Complex - Foraging Fix [B42]",
+  "declared_mod_ids": [
+   "Atlas Underground)",
+   "AtlasUndergroundForagingFix"
+  ],
+  "file_size": 528281,
+  "tags": [
+   "Build 42",
+   "Misc",
+   "Multiplayer"
+  ],
+  "time_updated": 1790565734,
+  "subscriptions": 298
+ },
+ "AttachmentsUI": {
+  "mod_id": "AttachmentsUI",
+  "status": "matched",
+  "workshop_id": "3816324722",
+  "title": "Attachments UI [B42]",
+  "declared_mod_ids": [
+   "AttachmentsUI"
+  ],
+  "file_size": 1177065,
+  "tags": [
+   "Build 42",
+   "Framework",
+   "Interface",
+   "Military",
+   "Misc",
+   "Multiplayer",
+   "Realistic",
+   "QOL"
+  ],
+  "time_updated": 1797253146,
+  "subscriptions": 209799
+ },
+ "AutoDrinkFromBags": {
+  "mod_id": "AutoDrinkFromBags",
+  "status": "matched",
+  "workshop_id": "3833673930",
+  "title": "Auto Drink From Bags [B42]",
+  "declared_mod_ids": [
+   "AutoDrinkFromBags"
+  ],
+  "file_size": 8896,
+  "tags": [
+   "Build 42",
+   "Multiplayer",
+   "Interface",
+   "Misc"
+  ],
+  "time_updated": 1793811157,
+  "subscriptions": 274
+ },
+ "B42PackMule": {
+  "mod_id": "B42PackMule",
+  "status": "matched",
+  "workshop_id": "3540903327",
+  "title": "[B42] Pack Mule",
+  "declared_mod_ids": [
+   "B42PackMule"
+  ],
+  "file_size": 112327,
+  "tags": [
+   "Build 42",
+   "Balance",
+   "Clothing/Armor",
+   "Items",
+   "Misc",
+   "Multiplayer",
+   "Realistic",
+   "QOL",
+   "WIP"
+  ],
+  "time_updated": 1786668212,
+  "subscriptions": 185280
+ },
+ "BackpackSystemB42": {
+  "mod_id": "BackpackSystemB42",
+  "status": "matched",
+  "workshop_id": "3633421539",
+  "title": "ModernFirearmsSystem 42.23(SP/MP)",
+  "declared_mod_ids": [
+   "BackpackSystemB42",
+   "BladesmithSystemB42",
+   "ModernFirearmsSystem",
+   "ItemSpawnBlocker",
+   "ModernFirearmsSystemDamageSandbox"
+  ],
+  "file_size": 4044193007,
+  "tags": [],
+  "time_updated": 1797642335,
+  "subscriptions": 259791,
+  "via": "global-scan"
+ },
+ "BarrettM107A1": {
+  "mod_id": "BarrettM107A1",
+  "status": "matched",
+  "workshop_id": "3822690766",
+  "title": "Barrett M107A1",
+  "declared_mod_ids": [
+   "BarrettM107A1"
+  ],
+  "file_size": 2479855,
+  "tags": [
+   "Build 42",
+   "Audio",
+   "Models",
+   "Multiplayer",
+   "Weapons"
+  ],
+  "time_updated": 1794625448,
+  "subscriptions": 374
+ },
+ "UnofficialMappersCommunityTilePack": {
+  "mod_id": "UnofficialMappersCommunityTilePack",
+  "status": "matched",
+  "workshop_id": "3827415627",
+  "title": "Community Tiles Pack B42 Redux Test",
+  "declared_mod_ids": [
+   "UnofficialMappersCommunityTilePack"
+  ],
+  "file_size": 117803429,
+  "tags": [
+   "Build 42",
+   "Map",
+   "Multiplayer"
+  ],
+  "time_updated": 1793544167,
+  "subscriptions": 1169
+ },
+ "BarricadesRebuilt": {
+  "mod_id": "BarricadesRebuilt",
+  "status": "matched",
+  "workshop_id": "3795855624",
+  "title": "Barricades Rebuilt 2.3b",
+  "declared_mod_ids": [
+   "BarricadesRebuilt"
+  ],
+  "file_size": 2093538,
+  "tags": [
+   "Build 42",
+   "building",
+   "Items",
+   "Misc",
+   "Multiplayer",
+   "Realistic",
+   "QOL"
+  ],
+  "time_updated": 1789580865,
+  "subscriptions": 22335
+ },
+ "BetterSortCC": {
+  "mod_id": "BetterSortCC",
+  "status": "matched",
+  "workshop_id": "2313387159",
+  "title": "Better Sorting",
+  "declared_mod_ids": [
+   "BetterSortCC"
+  ],
+  "file_size": 1823379,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Interface",
+   "Items",
+   "Multiplayer"
+  ],
+  "time_updated": 1789177396,
+  "subscriptions": 3326681
+ },
+ "BicycleMod": {
+  "mod_id": "BicycleMod",
+  "status": "matched",
+  "workshop_id": "3780207717",
+  "title": "Starter Bicycle Once",
+  "declared_mod_ids": [
+   "BicycleMod",
+   "StarterBicycleOnce"
+  ],
+  "file_size": 23257,
+  "tags": [
+   "Build 42",
+   "Multiplayer"
+  ],
+  "time_updated": 1787111087,
+  "subscriptions": 82
+ },
+ "BladesmithSystemB42": {
+  "mod_id": "BladesmithSystemB42",
+  "status": "matched",
+  "workshop_id": "3633421539",
+  "title": "ModernFirearmsSystem 42.23(SP/MP)",
+  "declared_mod_ids": [
+   "BackpackSystemB42",
+   "BladesmithSystemB42",
+   "ModernFirearmsSystem",
+   "ItemSpawnBlocker",
+   "ModernFirearmsSystemDamageSandbox"
+  ],
+  "file_size": 4044193007,
+  "tags": [],
+  "time_updated": 1797642335,
+  "subscriptions": 259791,
+  "via": "global-scan"
+ },
+ "BunkerGate": {
+  "mod_id": "BunkerGate",
+  "status": "matched",
+  "workshop_id": "3857356123",
+  "title": "Bunker Gate - Indestructible Blast Door & Checkpoint [B42]",
+  "declared_mod_ids": [
+   "BunkerGate"
+  ],
+  "file_size": 51188645,
+  "tags": [
+   "Build 42",
+   "building",
+   "Multiplayer"
+  ],
+  "time_updated": 1798162353,
+  "subscriptions": 10994
+ },
+ "BurdSurvivalJournals": {
+  "mod_id": "BurdSurvivalJournals",
+  "status": "matched",
+  "workshop_id": "3639628777",
+  "title": "Burd's Survival Journals (B41/42)",
+  "declared_mod_ids": [
+   "BurdSurvivalJournals"
+  ],
+  "file_size": 24617633,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Balance",
+   "Interface",
+   "Items",
+   "Literature",
+   "Misc",
+   "Multiplayer",
+   "Skills",
+   "Traits",
+   "QOL"
+  ],
+  "time_updated": 1798143378,
+  "subscriptions": 186987
+ },
+ "CHStatusHUD": {
+  "mod_id": "CHStatusHUD",
+  "status": "matched",
+  "workshop_id": "3776182375",
+  "title": "CH Status HUD",
+  "declared_mod_ids": [
+   "CHStatusHUD"
+  ],
+  "file_size": 3058714,
+  "tags": [
+   "Build 42",
+   "Interface",
+   "Multiplayer"
+  ],
+  "time_updated": 1792098790,
+  "subscriptions": 168761
+ },
+ "ChevalDeFrise": {
+  "mod_id": "ChevalDeFrise",
+  "status": "matched",
+  "workshop_id": "2927800433",
+  "title": "Cheval de frise",
+  "declared_mod_ids": [
+   "ChevalDeFrise"
+  ],
+  "file_size": 461942,
+  "tags": [
+   "Build 41",
+   "Realistic",
+   "Balance",
+   "Multiplayer",
+   "Build 42"
+  ],
+  "time_updated": 1737333185,
+  "subscriptions": 169138
+ },
+ "CleanHotBar": {
+  "mod_id": "CleanHotBar",
+  "status": "matched",
+  "workshop_id": "3461263912",
+  "title": "Clean HotBar [B42]",
+  "declared_mod_ids": [
+   "CleanHotBar"
+  ],
+  "file_size": 898402,
+  "tags": [
+   "Build 42",
+   "Interface",
+   "Multiplayer",
+   "QOL",
+   "WIP"
+  ],
+  "time_updated": 1797778002,
+  "subscriptions": 1403663
+ },
+ "CraftableMilitaryFences": {
+  "mod_id": "CraftableMilitaryFences",
+  "status": "matched",
+  "workshop_id": "3781771367",
+  "title": "Craftable Military Fences",
+  "declared_mod_ids": [
+   "CraftableMilitaryFences"
+  ],
+  "file_size": 1739359,
+  "tags": [
+   "Build 42",
+   "building",
+   "Items",
+   "Military",
+   "Multiplayer",
+   "QOL"
+  ],
+  "time_updated": 1786537208,
+  "subscriptions": 30066
+ },
+ "CraftableSecurityFences": {
+  "mod_id": "CraftableSecurityFences",
+  "status": "matched",
+  "workshop_id": "3781771737",
+  "title": "Craftable Security Fences",
+  "declared_mod_ids": [
+   "CraftableSecurityFences"
+  ],
+  "file_size": 1751508,
+  "tags": [
+   "Build 42",
+   "building",
+   "Items",
+   "Military",
+   "Multiplayer",
+   "QOL"
+  ],
+  "time_updated": 1786537262,
+  "subscriptions": 15308
+ },
+ "CraftableTallWoodenFences": {
+  "mod_id": "CraftableTallWoodenFences",
+  "status": "matched",
+  "workshop_id": "3781002132",
+  "title": "Craftable Tall Wooden Fences",
+  "declared_mod_ids": [
+   "CraftableTallWoodenFences"
+  ],
+  "file_size": 1049008,
+  "tags": [
+   "Build 42",
+   "building",
+   "Interface",
+   "Items",
+   "Multiplayer",
+   "QOL"
+  ],
+  "time_updated": 1786442616,
+  "subscriptions": 33423
+ },
+ "EQUIPMENT_UI": {
+  "mod_id": "EQUIPMENT_UI",
+  "status": "matched",
+  "workshop_id": "2950902979",
+  "title": "Equipment UI - Paper Doll Equipment Interface [DISCONTINUED]",
+  "declared_mod_ids": [
+   "EQUIPMENT_UI"
+  ],
+  "file_size": 491751,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Clothing/Armor",
+   "Interface",
+   "Misc",
+   "Multiplayer"
+  ],
+  "time_updated": 1766601882,
+  "subscriptions": 1720427
+ },
+ "StarlitLibrary": {
+  "mod_id": "StarlitLibrary",
+  "status": "matched",
+  "workshop_id": "3378285185",
+  "title": "Starlit Library",
+  "declared_mod_ids": [
+   "StarlitLibrary"
+  ],
+  "file_size": 416232,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Framework",
+   "Misc"
+  ],
+  "time_updated": 1796167965,
+  "subscriptions": 801157
+ },
+ "excavation": {
+  "mod_id": "excavation",
+  "status": "matched",
+  "workshop_id": "3647069191",
+  "title": "Excavation Revamped [B42.13.1MP]",
+  "declared_mod_ids": [
+   "Excavation",
+   "ExcavationRevamped"
+  ],
+  "file_size": 4106132,
+  "tags": [
+   "Multiplayer",
+   "Build 42",
+   "WIP"
+  ],
+  "time_updated": 1768755705,
+  "subscriptions": 649
+ },
+ "ExcavationIndoorPatch": {
+  "mod_id": "ExcavationIndoorPatch",
+  "status": "matched",
+  "workshop_id": "3797745688",
+  "title": "[B42MP] Excavation Indoor Patch",
+  "declared_mod_ids": [
+   "ExcavationIndoorPatch"
+  ],
+  "file_size": 132791,
+  "tags": [
+   "Build 42",
+   "building",
+   "Misc",
+   "Multiplayer",
+   "Realistic"
+  ],
+  "time_updated": 1797341739,
+  "subscriptions": 4691
+ },
+ "Explosives": {
+  "mod_id": "Explosives",
+  "status": "matched",
+  "workshop_id": "3745718141",
+  "title": "US Military Grenades [B42]",
+  "declared_mod_ids": [
+   "Explosives"
+  ],
+  "file_size": 0,
+  "tags": [],
+  "time_updated": null,
+  "subscriptions": null,
+  "via": "override",
+  "evidence": "plysken.com/en/modids/Explosives — 2 itens declaram 'Explosives'; escolhido o B42 ativo (195k inscritos) em vez do antigo B41 'Rocket launcher and land mines Mod'",
+  "needs_download_verification": false
+ },
+ "FNVG": {
+  "mod_id": "FNVG",
+  "status": "matched",
+  "workshop_id": "3303590197",
+  "title": "Fred's Night Vision Goggles",
+  "declared_mod_ids": [
+   "FNVG"
+  ],
+  "file_size": 3125963,
+  "tags": [
+   "Build 42",
+   "Clothing/Armor",
+   "Items",
+   "Military",
+   "Multiplayer",
+   "Realistic"
+  ],
+  "time_updated": 1791999055,
+  "subscriptions": 44550
+ },
+ "FittedBarricades": {
+  "mod_id": "FittedBarricades",
+  "status": "matched",
+  "workshop_id": "3795414660",
+  "title": "Fitted Barricades",
+  "declared_mod_ids": [
+   "FittedBarricades"
+  ],
+  "file_size": 11713961,
+  "tags": [
+   "Build 42",
+   "Balance"
+  ],
+  "time_updated": 1788563329,
+  "subscriptions": 294655
+ },
+ "FittedSheets": {
+  "mod_id": "FittedSheets",
+  "status": "matched",
+  "workshop_id": "3794207681",
+  "title": "Fitted Sheets",
+  "declared_mod_ids": [
+   "FittedSheets"
+  ],
+  "file_size": 995262,
+  "tags": [
+   "Build 42",
+   "Textures"
+  ],
+  "time_updated": 1790355251,
+  "subscriptions": 411473
+ },
+ "FrockinLootBalance": {
+  "mod_id": "FrockinLootBalance",
+  "status": "matched",
+  "workshop_id": "3825192271",
+  "title": "Frockin Loot Balance [B42]",
+  "declared_mod_ids": [
+   "FrockinLootBalance"
+  ],
+  "file_size": 527470,
+  "tags": [
+   "Build 42",
+   "Balance",
+   "Clothing/Armor",
+   "Multiplayer"
+  ],
+  "time_updated": 1792844313,
+  "subscriptions": 11453
+ },
+ "FullBookcases": {
+  "mod_id": "FullBookcases",
+  "status": "matched",
+  "workshop_id": "3804156157",
+  "title": "BADLANDS Furniture",
+  "declared_mod_ids": [
+   "FullBookcases"
+  ],
+  "file_size": 0,
+  "tags": [],
+  "time_updated": null,
+  "subscriptions": null,
+  "via": "override",
+  "evidence": "descrição do item traz 'Server operators WorkshopItems=3804156157 Mods=FullBookcases' (sem linha 'Mod ID:')",
+  "needs_download_verification": false
+ },
+ "FunctionalAppliances2": {
+  "mod_id": "FunctionalAppliances2",
+  "status": "matched",
+  "workshop_id": "3042138819",
+  "title": "Functional Appliances 2",
+  "declared_mod_ids": [
+   "TrueMusicJukebox",
+   "FunctionalAppliances2"
+  ],
+  "file_size": 9600833,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Food",
+   "Items",
+   "Multiplayer",
+   "Realistic"
+  ],
+  "time_updated": 1788918965,
+  "subscriptions": 385672
+ },
+ "FunctionalGutters": {
+  "mod_id": "FunctionalGutters",
+  "status": "matched",
+  "workshop_id": "3439305933",
+  "title": "[B42] Functional Gutters",
+  "declared_mod_ids": [
+   "FunctionalGutters",
+   "FunctionalGuttersRemoved"
+  ],
+  "file_size": 1579643,
+  "tags": [
+   "Build 42",
+   "Balance",
+   "building",
+   "Multiplayer",
+   "Realistic"
+  ],
+  "time_updated": 1788638047,
+  "subscriptions": 93344
+ },
+ "GarageWorks": {
+  "mod_id": "GarageWorks",
+  "status": "matched",
+  "workshop_id": "3827271522",
+  "title": "GarageWorks [B42]",
+  "declared_mod_ids": [
+   "GarageWorks",
+   "GarageWorksSafeRemoval"
+  ],
+  "file_size": 18845895,
+  "tags": [
+   "Build 42",
+   "building",
+   "Multiplayer",
+   "Vehicles"
+  ],
+  "time_updated": 1798043737,
+  "subscriptions": 99807
+ },
+ "GoonzGatz": {
+  "mod_id": "GoonzGatz",
+  "status": "matched",
+  "workshop_id": "3853626973",
+  "title": "Goonz Gatz",
+  "declared_mod_ids": [
+   "GoonzGatz"
+  ],
+  "file_size": 190419326,
+  "tags": [
+   "Build 42",
+   "Items",
+   "Military",
+   "Multiplayer",
+   "Weapons"
+  ],
+  "time_updated": 1798094866,
+  "subscriptions": 452
+ },
+ "HBVCEFb42": {
+  "mod_id": "HBVCEFb42",
+  "status": "matched",
+  "workshop_id": "3780892386",
+  "title": "HBVCEFb42-dd自用",
+  "declared_mod_ids": [
+   "HBVCEFb42"
+  ],
+  "file_size": 8334860,
+  "tags": [
+   "Build 42"
+  ],
+  "time_updated": 1786334691,
+  "subscriptions": 267
+ },
+ "SWMG": {
+  "mod_id": "SWMG",
+  "status": "matched",
+  "workshop_id": "3722064198",
+  "title": "[42.21MP] Gunworks Framework",
+  "declared_mod_ids": [
+   "SWMG"
+  ],
+  "file_size": 1132277,
+  "tags": [],
+  "time_updated": 1796125289,
+  "subscriptions": 824983,
+  "via": "global-scan"
+ },
+ "GunsOfMarz": {
+  "mod_id": "GunsOfMarz",
+  "status": "matched",
+  "workshop_id": "3722134990",
+  "title": "[42.22.2MP] GoM - Gunz of Marz",
+  "declared_mod_ids": [
+   "GunsOfMarz"
+  ],
+  "file_size": 60721826,
+  "tags": [],
+  "time_updated": 1796125303,
+  "subscriptions": 612472,
+  "via": "global-scan"
+ },
+ "GunsOfYor": {
+  "mod_id": "GunsOfYor",
+  "status": "matched",
+  "workshop_id": "3836434826",
+  "title": "Guns of Yor (Guns of Marz Addon)",
+  "declared_mod_ids": [
+   "GunsOfYor"
+  ],
+  "file_size": 17247085,
+  "tags": [
+   "Build 42",
+   "Military",
+   "Models",
+   "Multiplayer",
+   "Realistic",
+   "Weapons"
+  ],
+  "time_updated": 1795052150,
+  "subscriptions": 11354
+ },
+ "GydeTraitMags": {
+  "mod_id": "GydeTraitMags",
+  "status": "matched",
+  "workshop_id": "3342191739",
+  "title": "Gyde's Trait Magazines",
+  "declared_mod_ids": [
+   "GydeTraitMags"
+  ],
+  "file_size": 10924976,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Literature",
+   "Multiplayer",
+   "Traits",
+   "QOL"
+  ],
+  "time_updated": 1786722500,
+  "subscriptions": 553998
+ },
+ "HBAmmoCraft": {
+  "mod_id": "HBAmmoCraft",
+  "status": "matched",
+  "workshop_id": "3610677934",
+  "title": "[41/42.21MP] Visible Casing Ejection Framework - Hot Brass",
+  "declared_mod_ids": [
+   "HBVCEFb42",
+   "HBTacReload",
+   "HBAmmoCraft"
+  ],
+  "file_size": 0,
+  "tags": [],
+  "time_updated": null,
+  "subscriptions": null,
+  "via": "override",
+  "evidence": "descrição declara Mod ID: HBVCEFb42 / HBTacReload / HBAmmoCraft",
+  "needs_download_verification": false
+ },
+ "HBTacReload": {
+  "mod_id": "HBTacReload",
+  "status": "matched",
+  "workshop_id": "3610677934",
+  "title": "[41/42.21MP] Visible Casing Ejection Framework - Hot Brass",
+  "declared_mod_ids": [
+   "HBVCEFb42",
+   "HBTacReload",
+   "HBAmmoCraft"
+  ],
+  "file_size": 0,
+  "tags": [],
+  "time_updated": null,
+  "subscriptions": null,
+  "via": "override",
+  "evidence": "descrição declara Mod ID: HBVCEFb42 / HBTacReload / HBAmmoCraft",
+  "needs_download_verification": false
+ },
+ "HardwoodsTurnoutGear": {
+  "mod_id": "HardwoodsTurnoutGear",
+  "status": "matched",
+  "workshop_id": "3671351750",
+  "title": "Hardwood's FireFighter's Finery",
+  "declared_mod_ids": [
+   "HardwoodsTurnoutGear"
+  ],
+  "file_size": 2177764,
+  "tags": [
+   "Build 42",
+   "Clothing/Armor",
+   "Items",
+   "Models",
+   "Multiplayer",
+   "Textures"
+  ],
+  "time_updated": 1774019609,
+  "subscriptions": 115666
+ },
+ "ItemSpawnBlocker": {
+  "mod_id": "ItemSpawnBlocker",
+  "status": "matched",
+  "workshop_id": "3633421539",
+  "title": "ModernFirearmsSystem 42.23(SP/MP)",
+  "declared_mod_ids": [
+   "BackpackSystemB42",
+   "BladesmithSystemB42",
+   "ModernFirearmsSystem",
+   "ItemSpawnBlocker",
+   "ModernFirearmsSystemDamageSandbox"
+  ],
+  "file_size": 4044193007,
+  "tags": [],
+  "time_updated": 1797642335,
+  "subscriptions": 259791,
+  "via": "global-scan"
+ },
+ "KATTAJ1_ClothesCore": {
+  "mod_id": "KATTAJ1_ClothesCore",
+  "status": "matched",
+  "workshop_id": "3470422050",
+  "title": "KATTAJ1 Clothes Core [B41/B42MP]",
+  "declared_mod_ids": [
+   "KATTAJ1_ClothesCore"
+  ],
+  "file_size": 20882885,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Balance",
+   "Clothing/Armor",
+   "Framework",
+   "Items",
+   "Military",
+   "Misc",
+   "Models",
+   "Multiplayer",
+   "Pop Culture",
+   "Realistic",
+   "Textures",
+   "QOL"
+  ],
+  "time_updated": 1790503110,
+  "subscriptions": 688266
+ },
+ "JnG_Trauma_Responder_Uniform": {
+  "mod_id": "JnG_Trauma_Responder_Uniform",
+  "status": "matched",
+  "workshop_id": "3443982326",
+  "title": "[J&G] Trauma Responder Uniform [B42/41]",
+  "declared_mod_ids": [
+   "[J&G] Trauma Responder Uniform",
+   "JnG_Trauma_Responder_Uniform"
+  ],
+  "file_size": 14274212,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Balance",
+   "Clothing/Armor",
+   "Items",
+   "Military",
+   "Misc",
+   "Models",
+   "Multiplayer",
+   "Realistic",
+   "Silly/Fun",
+   "Textures"
+  ],
+  "time_updated": 1797308921,
+  "subscriptions": 131092
+ },
+ "JoinLeaveMessage": {
+  "mod_id": "JoinLeaveMessage",
+  "status": "matched",
+  "workshop_id": "3722357516",
+  "title": "[Join/Leave] Player Message",
+  "declared_mod_ids": [
+   "JoinLeaveMessage"
+  ],
+  "file_size": 753063,
+  "tags": [
+   "Build 42",
+   "Balance",
+   "Multiplayer",
+   "QOL"
+  ],
+  "time_updated": 1792616967,
+  "subscriptions": 8420
+ },
+ "KATTAJ1_Military": {
+  "mod_id": "KATTAJ1_Military",
+  "status": "matched",
+  "workshop_id": "3470426196",
+  "title": "KATTAJ1 Military Pack [B41/B42MP]",
+  "declared_mod_ids": [
+   "KATTAJ1_Military"
+  ],
+  "file_size": 117914279,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Balance",
+   "Clothing/Armor",
+   "Items",
+   "Military",
+   "Misc",
+   "Multiplayer",
+   "Pop Culture",
+   "Realistic",
+   "Silly/Fun",
+   "Textures",
+   "QOL"
+  ],
+  "time_updated": 1790503185,
+  "subscriptions": 419123
+ },
+ "KI5campers": {
+  "mod_id": "KI5campers",
+  "status": "matched",
+  "workshop_id": "3670064951",
+  "title": "Campers!",
+  "declared_mod_ids": [
+   "KI5campers"
+  ],
+  "file_size": 28114112,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Vehicles"
+  ],
+  "time_updated": 1789673072,
+  "subscriptions": 1002291
+ },
+ "KI5trailers": {
+  "mod_id": "KI5trailers",
+  "status": "matched",
+  "workshop_id": "3709055633",
+  "title": "mods for server",
+  "declared_mod_ids": [
+   "63beetle",
+   "82firebird",
+   "82firebirdKITT",
+   "89trooper",
+   "91nissan240sx",
+   "92fordCVPI",
+   "95impreza",
+   "admin_vehicle_spawn",
+   "BetterSafehouse",
+   "BurdSurvivalJournals",
+   "CerberusPack",
+   "damnlib",
+   "KATTAJ1_ClothesCore",
+   "KI5trailers",
+   "LDB42",
+   "LKB42",
+   "NeatUI_Framework",
+   "Neat_Crafting",
+   "phunzones2",
+   "Project_Cook",
+   "Project_Cook_Pixel_Icon_Pack",
+   "safehousefixbutton",
+   "ServerShop",
+   "VehicleRepairOverhaul",
+   "VehicleSalvageOverhaulB42",
+   "VehicleClaimWG",
+   "VehicleGroundGuard"
+  ],
+  "file_size": 258793149,
+  "tags": [],
+  "time_updated": 1776713941,
+  "subscriptions": 12,
+  "via": "global-scan"
+ },
+ "KatanaStance2": {
+  "mod_id": "KatanaStance2",
+  "status": "matched",
+  "workshop_id": "3308966632",
+  "title": "KatanaStance2",
+  "declared_mod_ids": [
+   "SlayerArsenal",
+   "megaviblades",
+   "BastardSword",
+   "Tactical Weapons",
+   "Max",
+   "DEV410",
+   "nph_Swords",
+   "MichonnesKatana",
+   "RUNE-SCIM",
+   "TKS",
+   "MedievalArmory",
+   "KatanaStance2"
+  ],
+  "file_size": 39895485,
+  "tags": [
+   "building",
+   "Build 41",
+   "Realistic",
+   "Textures",
+   "Items",
+   "Models",
+   "Food",
+   "Framework",
+   "Vehicles",
+   "Military",
+   "Balance",
+   "Silly/Fun",
+   "Misc",
+   "Multiplayer",
+   "Pop Culture",
+   "Weapons",
+   "Build 42"
+  ],
+  "time_updated": 1754500325,
+  "subscriptions": 7700
+ },
+ "KillCount": {
+  "mod_id": "KillCount",
+  "status": "matched",
+  "workshop_id": "2553809727",
+  "title": "KillCount",
+  "declared_mod_ids": [
+   "KillCount"
+  ],
+  "file_size": 0,
+  "tags": [],
+  "time_updated": null,
+  "subscriptions": null,
+  "via": "override",
+  "evidence": "descrição declara Mod ID: KillCount (busca por título; a busca pelo id só trazia patches)",
+  "needs_download_verification": false
+ },
+ "LGExtendedElectricity": {
+  "mod_id": "LGExtendedElectricity",
+  "status": "matched",
+  "workshop_id": "3779562002",
+  "title": "LG Extended Electricity",
+  "declared_mod_ids": [
+   "LGExtendedElectricity",
+   "LGRealisticPowerUsage"
+  ],
+  "file_size": 4182601,
+  "tags": [
+   "Build 42",
+   "building",
+   "Multiplayer",
+   "Realistic",
+   "QOL"
+  ],
+  "time_updated": 1790800321,
+  "subscriptions": 145364
+ },
+ "LGRealisticPowerUsage": {
+  "mod_id": "LGRealisticPowerUsage",
+  "status": "matched",
+  "workshop_id": "3779562002",
+  "title": "LG Extended Electricity",
+  "declared_mod_ids": [
+   "LGExtendedElectricity",
+   "LGRealisticPowerUsage"
+  ],
+  "file_size": 4182601,
+  "tags": [],
+  "time_updated": 1790800321,
+  "subscriptions": 145367,
+  "via": "global-scan"
+ },
+ "LongHeMeleeDurabilityB42": {
+  "mod_id": "LongHeMeleeDurabilityB42",
+  "status": "matched",
+  "workshop_id": "3757543048",
+  "title": "LongHe Melee Durability B42",
+  "declared_mod_ids": [
+   "LongHeMeleeDurabilityB42"
+  ],
+  "file_size": 131277,
+  "tags": [
+   "Balance",
+   "Multiplayer",
+   "Weapons",
+   "Build 42"
+  ],
+  "time_updated": 1786206088,
+  "subscriptions": 1293
+ },
+ "MadCrafter": {
+  "mod_id": "MadCrafter",
+  "status": "matched",
+  "workshop_id": "3418701509",
+  "title": "Mad Crafter [B42]",
+  "declared_mod_ids": [
+   "migration",
+   "for your game build:",
+   "MadCrafter"
+  ],
+  "file_size": 47696615,
+  "tags": [
+   "Build 42",
+   "Items",
+   "Multiplayer",
+   "WIP",
+   "Weapons"
+  ],
+  "time_updated": 1797175407,
+  "subscriptions": 52756
+ },
+ "MapLegendUI": {
+  "mod_id": "MapLegendUI",
+  "status": "matched",
+  "workshop_id": "2802032763",
+  "title": "Map Legend UI 41.xx",
+  "declared_mod_ids": [
+   "MapLegendUI"
+  ],
+  "file_size": 392860,
+  "tags": [
+   "Interface"
+  ],
+  "time_updated": 1651447090,
+  "subscriptions": 701
+ },
+ "MapSymbolsPlus": {
+  "mod_id": "MapSymbolsPlus",
+  "status": "matched",
+  "workshop_id": "3815686260",
+  "title": "Map Symbols+ [42.21]",
+  "declared_mod_ids": [
+   "MapSymbolsPlus"
+  ],
+  "file_size": 488854,
+  "tags": [
+   "Build 42",
+   "Interface",
+   "Map",
+   "Multiplayer",
+   "QOL"
+  ],
+  "time_updated": 1791444729,
+  "subscriptions": 7497
+ },
+ "MinidoracatUIFor42": {
+  "mod_id": "MinidoracatUIFor42",
+  "status": "matched",
+  "workshop_id": "3789836701",
+  "title": "[B42] UI Library by Minidoracat",
+  "declared_mod_ids": [
+   "MinidoracatUIFor42"
+  ],
+  "file_size": 1313683,
+  "tags": [
+   "Build 42",
+   "Framework",
+   "Interface",
+   "Multiplayer"
+  ],
+  "time_updated": 1798213533,
+  "subscriptions": 64478
+ },
+ "MinidoracatBuilderFor42": {
+  "mod_id": "MinidoracatBuilderFor42",
+  "status": "matched",
+  "workshop_id": "3830045886",
+  "title": "[B42] Build Anything by Minidoracat",
+  "declared_mod_ids": [
+   "MinidoracatBuilderFor42"
+  ],
+  "file_size": 5335121,
+  "tags": [
+   "Build 42",
+   "building",
+   "Interface",
+   "Multiplayer"
+  ],
+  "time_updated": 1798170331,
+  "subscriptions": 17147
+ },
+ "MoGArmySurplusGunNutLoot": {
+  "mod_id": "MoGArmySurplusGunNutLoot",
+  "status": "matched",
+  "workshop_id": "3801860979",
+  "title": "Guns of Marz High Tier Weapons Spawn +",
+  "declared_mod_ids": [
+   "MoGArmySurplusGunNutLoot"
+  ],
+  "file_size": 187437,
+  "tags": [],
+  "time_updated": 1793146174,
+  "subscriptions": 7086,
+  "via": "global-scan"
+ },
+ "ModernFirearmsSystem": {
+  "mod_id": "ModernFirearmsSystem",
+  "status": "matched",
+  "workshop_id": "3633421539",
+  "title": "ModernFirearmsSystem 42.23(SP/MP)",
+  "declared_mod_ids": [
+   "BackpackSystemB42",
+   "BladesmithSystemB42",
+   "ModernFirearmsSystem",
+   "ItemSpawnBlocker",
+   "ModernFirearmsSystemDamageSandbox"
+  ],
+  "file_size": 4044193007,
+  "tags": [],
+  "time_updated": 1797642335,
+  "subscriptions": 259791,
+  "via": "global-scan"
+ },
+ "ModernFirearmsSystemDamageSandbox": {
+  "mod_id": "ModernFirearmsSystemDamageSandbox",
+  "status": "matched",
+  "workshop_id": "3633421539",
+  "title": "ModernFirearmsSystem 42.23(SP/MP)",
+  "declared_mod_ids": [
+   "BackpackSystemB42",
+   "BladesmithSystemB42",
+   "ModernFirearmsSystem",
+   "ItemSpawnBlocker",
+   "ModernFirearmsSystemDamageSandbox"
+  ],
+  "file_size": 4044193007,
+  "tags": [
+   "Build 42",
+   "Multiplayer",
+   "Textures",
+   "Weapons"
+  ],
+  "time_updated": 1797642335,
+  "subscriptions": 259785
+ },
+ "NeatUI_Framework": {
+  "mod_id": "NeatUI_Framework",
+  "status": "matched",
+  "workshop_id": "3508537032",
+  "title": "NeatUI Framework [B42]",
+  "declared_mod_ids": [
+   "NeatUI_Framework"
+  ],
+  "file_size": 2313936,
+  "tags": [
+   "Build 42",
+   "Framework",
+   "Interface",
+   "Multiplayer",
+   "WIP"
+  ],
+  "time_updated": 1797521978,
+  "subscriptions": 1676600
+ },
+ "ModernStatus": {
+  "mod_id": "ModernStatus",
+  "status": "matched",
+  "workshop_id": "3451167732",
+  "title": "Modern Status [B42]",
+  "declared_mod_ids": [
+   "s",
+   "ModernStatus"
+  ],
+  "file_size": 5079606,
+  "tags": [
+   "Build 42",
+   "Interface",
+   "Multiplayer",
+   "QOL",
+   "WIP"
+  ],
+  "time_updated": 1797348207,
+  "subscriptions": 623711
+ },
+ "MotorGate": {
+  "mod_id": "MotorGate",
+  "status": "matched",
+  "workshop_id": "3856400435",
+  "title": "Motorized Gate - Indestructible Auto Gate [B42]",
+  "declared_mod_ids": [
+   "MotorGate"
+  ],
+  "file_size": 0,
+  "tags": [],
+  "time_updated": null,
+  "subscriptions": null,
+  "via": "override",
+  "evidence": "descrição declara Mod ID: MotorGate",
+  "needs_download_verification": false
+ },
+ "NWMF1": {
+  "mod_id": "NWMF1",
+  "status": "matched",
+  "workshop_id": "3651242585",
+  "title": "N.W.M.F. Weaponry",
+  "declared_mod_ids": [
+   "NWMF1"
+  ],
+  "file_size": 3172423,
+  "tags": [
+   "Build 42",
+   "Items",
+   "Military",
+   "Models",
+   "Multiplayer",
+   "Weapons"
+  ],
+  "time_updated": 1773101397,
+  "subscriptions": 63930
+ },
+ "Neat_Building": {
+  "mod_id": "Neat_Building",
+  "status": "matched",
+  "workshop_id": "3536052310",
+  "title": "Neat Building [B42]",
+  "declared_mod_ids": [
+   "Neat_Building",
+   "Neat_Building_Buildables_SESCompat",
+   "Neat_Building_Railings",
+   "Neat_Building_UIOnly"
+  ],
+  "file_size": 56232934,
+  "tags": [
+   "Build 42",
+   "building",
+   "Interface",
+   "Multiplayer",
+   "QOL",
+   "WIP"
+  ],
+  "time_updated": 1797521699,
+  "subscriptions": 714320
+ },
+ "Neat_Building_AddonXP": {
+  "mod_id": "Neat_Building_AddonXP",
+  "status": "matched",
+  "workshop_id": "3540503606",
+  "title": "Neat Crafting & Neat Building – XP & Mod Display",
+  "declared_mod_ids": [
+   "s and Workshop IDs to  Zomboid\\Server\\<YourServer>.ini ",
+   "— Workshop ID",
+   "Neat_Building_AddonXP",
+   "Neat_Crafting_AddonXP"
+  ],
+  "file_size": 4032046,
+  "tags": [
+   "Build 42",
+   "Balance",
+   "Interface",
+   "Multiplayer",
+   "QOL"
+  ],
+  "time_updated": 1797778213,
+  "subscriptions": 297415
+ },
+ "Neat_Crafting": {
+  "mod_id": "Neat_Crafting",
+  "status": "matched",
+  "workshop_id": "3502080466",
+  "title": "Neat Crafting [B42]",
+  "declared_mod_ids": [
+   "Neat_Crafting"
+  ],
+  "file_size": 4419813,
+  "tags": [
+   "Build 42",
+   "Balance",
+   "Interface",
+   "Multiplayer",
+   "QOL",
+   "WIP"
+  ],
+  "time_updated": 1797521882,
+  "subscriptions": 964596
+ },
+ "Neat_Crafting_AddonXP": {
+  "mod_id": "Neat_Crafting_AddonXP",
+  "status": "matched",
+  "workshop_id": "3540503606",
+  "title": "Neat Crafting & Neat Building – XP & Mod Display",
+  "declared_mod_ids": [
+   "s and Workshop IDs to  Zomboid\\Server\\<YourServer>.ini ",
+   "— Workshop ID",
+   "Neat_Building_AddonXP",
+   "Neat_Crafting_AddonXP"
+  ],
+  "file_size": 4032046,
+  "tags": [
+   "Build 42",
+   "Balance",
+   "Interface",
+   "Multiplayer",
+   "QOL"
+  ],
+  "time_updated": 1797778213,
+  "subscriptions": 297415
+ },
+ "OpenAllContainers": {
+  "mod_id": "OpenAllContainers",
+  "status": "matched",
+  "workshop_id": "3465040406",
+  "title": "Open All Containers [42MP]",
+  "declared_mod_ids": [
+   "OpenAllContainers"
+  ],
+  "file_size": 23023316,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Realistic",
+   "Textures"
+  ],
+  "time_updated": 1786239066,
+  "subscriptions": 458073
+ },
+ "OperatorGear": {
+  "mod_id": "OperatorGear",
+  "status": "matched",
+  "workshop_id": "3823941573",
+  "title": "Operator Gear [B42.20]",
+  "declared_mod_ids": [
+   "OperatorGear"
+  ],
+  "file_size": 8045081,
+  "tags": [
+   "Build 42",
+   "Balance",
+   "Clothing/Armor",
+   "Items",
+   "Military",
+   "Models",
+   "Multiplayer",
+   "Realistic",
+   "Textures"
+  ],
+  "time_updated": 1792578399,
+  "subscriptions": 13506
+ },
+ "PAR": {
+  "mod_id": "PAR",
+  "status": "matched",
+  "workshop_id": "3749848348",
+  "title": "Plysken Attachments Reborn",
+  "declared_mod_ids": [
+   "PAR"
+  ],
+  "file_size": 2003509,
+  "tags": [],
+  "time_updated": 1798113171,
+  "subscriptions": 72402,
+  "via": "global-scan"
+ },
+ "PNV": {
+  "mod_id": "PNV",
+  "status": "matched",
+  "workshop_id": "3470491629",
+  "title": "Night Vision Googles [B41/B42MP]",
+  "declared_mod_ids": [
+   "PNV"
+  ],
+  "file_size": 6030107,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Balance",
+   "Clothing/Armor",
+   "Items",
+   "Military",
+   "Misc",
+   "Models",
+   "Multiplayer",
+   "Realistic",
+   "Silly/Fun",
+   "Textures",
+   "QOL"
+  ],
+  "time_updated": 1773441779,
+  "subscriptions": 70446
+ },
+ "POM": {
+  "mod_id": "POM",
+  "status": "matched",
+  "workshop_id": "2922200931",
+  "title": "pom",
+  "declared_mod_ids": [
+   "pom"
+  ],
+  "file_size": 152859,
+  "tags": [],
+  "time_updated": 1674427180,
+  "subscriptions": 216
+ },
+ "PROJECTRVInterior42": {
+  "mod_id": "PROJECTRVInterior42",
+  "status": "matched",
+  "workshop_id": "3696390455",
+  "title": "自用b42",
+  "declared_mod_ids": [
+   "1967ChevyImpala",
+   "412356785499842.13test",
+   "49powerWagon",
+   "63Type2Van",
+   "69mini",
+   "69mini_ItalianJob",
+   "69mini_MrBean",
+   "69mini_PitbullSpecial",
+   "78amgeneralM35A2",
+   "78amgeneralM35A2extra",
+   "78amgeneralM49A2C",
+   "78amgeneralM50A3",
+   "78amgeneralM62",
+   "82jeepJ10",
+   "82jeepJ10t",
+   "82porsche911",
+   "84corvette",
+   "84merc",
+   "85chevyStepVan",
+   "85chevyStepVanexpanded",
+   "86chevyCUCV",
+   "87toyotaMR2",
+   "89dodgeCaravan",
+   "89fordBronco",
+   "90pierceArrow",
+   "91nissan240sx",
+   "92fordCVPI",
+   "99fordCVPI",
+   "Asakusa lake town",
+   "B42DisableDebugText",
+   "B42FRUsedCarsAnimAlpha",
+   "B42FRUsedCarsAnimTitle",
+   "B42ModTrans_CN",
+   "B42Survival",
+   "B42Trans_CN",
+   "BetterGeneratorInfo",
+   "BlackpineCounty",
+   "BlackstoneMapMod",
+   "BurdSurvivalJournals",
+   "CAExtendedCategories",
+   "DEON_CVG",
+   "Cathaya Valley 2.0 B42 version",
+   "Cathaya Valley 2.0 B42 version highway",
+   "ChuckleberryFinnAlertSystem",
+   "CleanHotBar",
+   "CleanUI",
+   "ClientModsToServer",
+   "UnofficialMappersCommunityTilePack",
+   "contactlensesb42",
+   "CustomSync",
+   "dailystatisticsandgains",
+   "Daisy County B42 version",
+   "Daisy County B42 version(items part)",
+   "damnlib",
+   "DarkWpnSlings",
+   "dawn_town",
+   "DeadMansDossier",
+   "DetailedDescriptionsForOccupationsAndTraits",
+   "Erikas_Tiles",
+   "errorMagnifier",
+   "Estate 39",
+   "Optimal",
+   "Performance",
+   "Excavation",
+   "ExerciseWithGearAgain",
+   "EZRoof",
+   "FasterHoodOpening",
+   "FirstAidVHSTapes",
+   "FluidTransferMax",
+   "ForceSprinters",
+   "ForceSprinters100",
+   "ForceSprintersLocations",
+   "forgotten farm",
+   "Fort Waterfront B42",
+   "FRCert_RVsOnly_B42",
+   "FR_RVsOnly_B42",
+   "FR_RVsOnly_MenuFix",
+   "FR_RVsOnly_NoCamper_B42",
+   "Bubbs_FRFC",
+   "FunctionalAppliances2",
+   "FWOFitnessWorkoutOverhaul",
+   "FWOBenchPress&Treadmill",
+   "kentuckynationalguardprofessionsgoose",
+   "Greenleaf B42 version",
+   "GreenRiver",
+   "HB_BLADESMIK05PS",
+   "HardwoodsPolicePack",
+   "HelicopterEventExpansionFramework",
+   "HereGoesTheSun",
+   "HBAC",
+   "HBACVFE",
+   "HBACVFE93",
+   "HBACVFES",
+   "HBVCEFb42",
+   "hydecoautomaticgaragedoors",
+   "hydeco_floatingremote",
+   "InvisibleWpnSlings",
+   "IrisEyot",
+   "ItemRarityUI",
+   "JeevesDrops",
+   "JeevesIntegration",
+   "JeevesPatches",
+   "JeevesPatches_AZ",
+   "JeevesPatches_DAMN",
+   "JeevesPatches_GGS",
+   "JeevesPatches_ISA",
+   "JeevesPatches_PlayerStatus",
+   "JeevesPatches_Spongie",
+   "JeevesPatches_Tanker",
+   "JeevesPatches_Vanilla",
+   "JeevesPatches_ZRE",
+   "Karas Zone Selector API",
+   "CargoTrailer_BubbysVariants",
+   "KI5campers",
+   "KI5trailers",
+   "LanternFix",
+   "LBB42",
+   "LSB42",
+   "LTWB42",
+   "LifestyleHobbies",
+   "Louisville_Quarantine_Zone",
+   "mapmodmanager",
+   "Maplewood",
+   "Meiya'sTown",
+   "melos_tiles_for_miles_pack",
+   "Military_Tool_Kit",
+   "MiniHealthPanel",
+   "MinimalSidebar",
+   "ModernStatus",
+   "ModLoadOrderSorter_b42",
+   "PROJECTRVInterior42",
+   "B42MoodleDescExFix",
+   "MoodleFramework",
+   "MoodleFramework_SafetyPatch",
+   "WayMoreCars",
+   "MoreDamagedObjects",
+   "muldraughmilitarybaseas24",
+   "NamedSkillVHSTapes",
+   "Neat_Building_AddonXP",
+   "Neat_Crafting_AddonXP",
+   "NeatUI_Framework",
+   "Neat_Building",
+   "Neat_Crafting",
+   "NepMoreOnFloor",
+   "Nettle Township B42 version",
+   "Nettle Township B42 version(items part)",
+   "PNV",
+   "NoVanillaDuplicates",
+   "NoVanillaProf",
+   "NoVanillaVehicles",
+   "NoVanillaStoriesKI5+Filibuster",
+   "NoVanillaStoriesKI5",
+   "NVFramework",
+   "OcciferCodys_RainWashesVehicles",
+   "OCsPacking",
+   "OpenAllContainers",
+   "P4PickingMeister",
+   "PainSense",
+   "PertsPartyTiles",
+   "vac_mod_b42_22",
+   "Project_Seasons_B42",
+   "Project_Seasons_B41",
+   "Project_Seasons_B42_NORUST",
+   "ProjectSummerCar",
+   "ProjectArcade",
+   "ProximityInventory",
+   "ItemretexturePSC",
+   "PseudoReflectedLight",
+   "RaccoonCityB42",
+   "RavenCreekB42",
+   "ReactiveSE",
+   "Reading+",
+   "RebalancedCalorieBurning",
+   "ReloadAllMagazines",
+   "ReloadSpeedFix",
+   "RepairableWindows",
+   "UnclearRipAllButton",
+   "Roccos_Tiles",
+   "RVInteriorExpansion",
+   "RVInteriorExpansionPart2",
+   "modid",
+   "SafeWayHamlet",
+   "Self_MaterialWeightReduction",
+   "serenitybunker",
+   "ShotgunTrajectory",
+   "simonMDsTiles",
+   "SimpleShowXP",
+   "simpleLockpicking",
+   "SimpleOverhaulTraitsAndOccupations",
+   "SmarterStorage",
+   "SomewhatWater",
+   "SomewhatWaterBright",
+   "Spawn Location_CN",
+   "SpawnSelectImage-ModMaps",
+   "StarlitLibrary",
+   "StopJumpingOffStairs",
+   "StorageWorks",
+   "TanksHavePropane42",
+   "TheShortcut",
+   "ThrowingWeapons",
+   "U.S.M113_APC_by_Papa_Chad",
+   "U.S. M41 Walker Bulldog by Papa_Chad",
+   "vac_mod_b42_utils",
+   "vac_playing_utils",
+   "42_VSGirlBody_v3.1",
+   "VASinked",
+   "VehicleRepairOverhaul",
+   "VehicleSalvageOverhaulB42",
+   "VehicleClassOverhaul",
+   "VehicleGroundGuard",
+   "VMZNEW",
+   "VFExpansionReduxb42",
+   "VFExpansion3Reduxb42",
+   "VFExpansion2Reduxb42",
+   "WaifuZombie",
+   "WaifuZombieSound",
+   "WashOrRot_MP",
+   "WashFix",
+   "WMTBoat",
+   "Willowbrook Bastion!",
+   "Willowbrook Bastion! (items part)",
+   "YAPZLib",
+   "ZombiePenetration_B4215",
+   "ZP_G93Penetration_B4215",
+   "ZP_MFSPenetration_B4215",
+   "ZP_FirearmsPenetration_B4215",
+   "ZP_GGSPenetration_B4215",
+   "zReArmorPackBYKB42",
+   "flipvehicleplustrailer",
+   "ModManager",
+   "B42MoodleDescriptionsExpanded"
+  ],
+  "file_size": 9027188609,
+  "tags": [],
+  "time_updated": 1774965765,
+  "subscriptions": 14,
+  "via": "global-scan"
+ },
+ "PSR": {
+  "mod_id": "PSR",
+  "status": "matched",
+  "workshop_id": "3725311427",
+  "title": "Plysken Solar Revolution",
+  "declared_mod_ids": [
+   "PSR"
+  ],
+  "file_size": 6354975,
+  "tags": [
+   "Build 42",
+   "Multiplayer",
+   "QOL"
+  ],
+  "time_updated": 1798115828,
+  "subscriptions": 244108
+ },
+ "PZAttachTwoWeaponsOnBack": {
+  "mod_id": "PZAttachTwoWeaponsOnBack",
+  "status": "matched",
+  "workshop_id": "3819163031",
+  "title": "Second Back Slot - Carry Two Weapons On Your Back",
+  "declared_mod_ids": [
+   "PZAttachTwoWeaponsOnBack"
+  ],
+  "file_size": 45024,
+  "tags": [
+   "Build 42",
+   "Balance",
+   "Interface",
+   "Misc",
+   "Multiplayer",
+   "Realistic",
+   "QOL",
+   "Weapons"
+  ],
+  "time_updated": 1792774295,
+  "subscriptions": 63181
+ },
+ "PingItemsFriends": {
+  "mod_id": "PingItemsFriends",
+  "status": "matched",
+  "workshop_id": "3776262249",
+  "title": "Ping Items! Friends! 42.20 MP Official",
+  "declared_mod_ids": [
+   "PingItemsFriends",
+   "PingItemsFriendsDefaultWheel",
+   "PingItemsFriendsLoLWheel"
+  ],
+  "file_size": 1623433,
+  "tags": [
+   "Build 42",
+   "Balance",
+   "Framework",
+   "Interface",
+   "Items",
+   "Map",
+   "Misc",
+   "Multiplayer",
+   "Silly/Fun",
+   "Vehicles",
+   "QOL"
+  ],
+  "time_updated": 1786839220,
+  "subscriptions": 48235
+ },
+ "PingItemsFriendsDefaultWheel": {
+  "mod_id": "PingItemsFriendsDefaultWheel",
+  "status": "matched",
+  "workshop_id": "3776262249",
+  "title": "Ping Items! Friends! 42.20 MP Official",
+  "declared_mod_ids": [
+   "PingItemsFriends",
+   "PingItemsFriendsDefaultWheel",
+   "PingItemsFriendsLoLWheel"
+  ],
+  "file_size": 1623433,
+  "tags": [
+   "Build 42",
+   "Balance",
+   "Framework",
+   "Interface",
+   "Items",
+   "Map",
+   "Misc",
+   "Multiplayer",
+   "Silly/Fun",
+   "Vehicles",
+   "QOL"
+  ],
+  "time_updated": 1786839220,
+  "subscriptions": 48235
+ },
+ "PingItemsFriendsLoLWheel": {
+  "mod_id": "PingItemsFriendsLoLWheel",
+  "status": "matched",
+  "workshop_id": "3776262249",
+  "title": "Ping Items! Friends! 42.20 MP Official",
+  "declared_mod_ids": [
+   "PingItemsFriends",
+   "PingItemsFriendsDefaultWheel",
+   "PingItemsFriendsLoLWheel"
+  ],
+  "file_size": 1623433,
+  "tags": [
+   "Build 42",
+   "Balance",
+   "Framework",
+   "Interface",
+   "Items",
+   "Map",
+   "Misc",
+   "Multiplayer",
+   "Silly/Fun",
+   "Vehicles",
+   "QOL"
+  ],
+  "time_updated": 1786839220,
+  "subscriptions": 48235
+ },
+ "PlayerRankings": {
+  "mod_id": "PlayerRankings",
+  "status": "matched",
+  "workshop_id": "3796689058",
+  "title": "Player Rankings [B42]",
+  "declared_mod_ids": [
+   "PlayerRankings"
+  ],
+  "file_size": 418439,
+  "tags": [
+   "Build 42",
+   "Balance",
+   "Interface",
+   "Multiplayer",
+   "QOL"
+  ],
+  "time_updated": 1792434559,
+  "subscriptions": 1186
+ },
+ "PlayersOnMapRedux": {
+  "mod_id": "PlayersOnMapRedux",
+  "status": "matched",
+  "workshop_id": "3792135936",
+  "title": "Players On Map Redux [B42]",
+  "declared_mod_ids": [
+   "PlayersOnMapRedux"
+  ],
+  "file_size": 1868830,
+  "tags": [
+   "Build 42",
+   "Interface",
+   "Map",
+   "Multiplayer",
+   "QOL"
+  ],
+  "time_updated": 1788094668,
+  "subscriptions": 25781
+ },
+ "Project_Cook": {
+  "mod_id": "Project_Cook",
+  "status": "matched",
+  "workshop_id": "3490188370",
+  "title": "Project Cook [B42]",
+  "declared_mod_ids": [
+   "Project_Cook",
+   "Project_Cook_Pixel_Icon_Pack"
+  ],
+  "file_size": 8319485,
+  "tags": [
+   "Build 42",
+   "Balance",
+   "Food",
+   "Interface",
+   "Multiplayer",
+   "Skills",
+   "QOL",
+   "WIP"
+  ],
+  "time_updated": 1797346401,
+  "subscriptions": 807788
+ },
+ "Project_Cook_Pixel_Icon_Pack": {
+  "mod_id": "Project_Cook_Pixel_Icon_Pack",
+  "status": "matched",
+  "workshop_id": "3490188370",
+  "title": "Project Cook [B42]",
+  "declared_mod_ids": [
+   "Project_Cook",
+   "Project_Cook_Pixel_Icon_Pack"
+  ],
+  "file_size": 8319485,
+  "tags": [
+   "Build 42",
+   "Balance",
+   "Food",
+   "Interface",
+   "Multiplayer",
+   "Skills",
+   "QOL",
+   "WIP"
+  ],
+  "time_updated": 1797346401,
+  "subscriptions": 807788
+ },
+ "PropaneExchangeCabinet": {
+  "mod_id": "PropaneExchangeCabinet",
+  "status": "matched",
+  "workshop_id": "3763470184",
+  "title": "Propane Exchange Cabinets",
+  "declared_mod_ids": [
+   "PropaneExchangeCabinet"
+  ],
+  "file_size": 1640689,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Balance",
+   "Misc",
+   "Multiplayer",
+   "Realistic"
+  ],
+  "time_updated": 1790635604,
+  "subscriptions": 242459
+ },
+ "ProximityInventory": {
+  "mod_id": "ProximityInventory",
+  "status": "matched",
+  "workshop_id": "3740165370",
+  "title": "Proximity Inventory",
+  "declared_mod_ids": [
+   "ProximityInventory"
+  ],
+  "file_size": 196474,
+  "tags": [
+   "Build 42",
+   "Interface",
+   "Misc",
+   "Multiplayer",
+   "QOL"
+  ],
+  "time_updated": 1781027517,
+  "subscriptions": 48016
+ },
+ "RET_LethalStealth": {
+  "mod_id": "RET_LethalStealth",
+  "status": "matched",
+  "workshop_id": "3531611692",
+  "title": "Lethal Stealth",
+  "declared_mod_ids": [
+   "RET_LethalStealth"
+  ],
+  "file_size": 24609347,
+  "tags": [
+   "Build 42",
+   "Balance",
+   "Military",
+   "Misc",
+   "Multiplayer",
+   "Realistic",
+   "Skills",
+   "QOL",
+   "WIP",
+   "Weapons"
+  ],
+  "time_updated": 1787519155,
+  "subscriptions": 158324
+ },
+ "RVInteriorExpansion": {
+  "mod_id": "RVInteriorExpansion",
+  "status": "matched",
+  "workshop_id": "3618427553",
+  "title": "RV Interior Expansion [B42]",
+  "declared_mod_ids": [
+   "RVInteriorExpansion"
+  ],
+  "file_size": 72214715,
+  "tags": [
+   "Build 42",
+   "building",
+   "Map",
+   "Multiplayer",
+   "Realistic",
+   "Vehicles"
+  ],
+  "time_updated": 1778260790,
+  "subscriptions": 305664
+ },
+ "RVInteriorExpansionPart2": {
+  "mod_id": "RVInteriorExpansionPart2",
+  "status": "matched",
+  "workshop_id": "3622163276",
+  "title": "RV Interior Expansion Part 2 [B42]",
+  "declared_mod_ids": [
+   "RVInteriorExpansionPart2"
+  ],
+  "file_size": 18066939,
+  "tags": [
+   "Build 42",
+   "building",
+   "Map",
+   "Multiplayer",
+   "Vehicles"
+  ],
+  "time_updated": 1765504267,
+  "subscriptions": 273137
+ },
+ "ReloadBackAgain": {
+  "mod_id": "ReloadBackAgain",
+  "status": "matched",
+  "workshop_id": "3837229266",
+  "title": "[42.22] Reload Your Weapons Again",
+  "declared_mod_ids": [
+   "ReloadBackAgain"
+  ],
+  "file_size": 92727,
+  "tags": [
+   "Build 42",
+   "Misc",
+   "Multiplayer",
+   "Weapons"
+  ],
+  "time_updated": 1794817629,
+  "subscriptions": 143008
+ },
+ "RemoveAndInstallDoors": {
+  "mod_id": "RemoveAndInstallDoors",
+  "status": "matched",
+  "workshop_id": "3810876724",
+  "title": "Remove & Install Doors [B42.21] - Single & Double Doors",
+  "declared_mod_ids": [
+   "RemoveAndInstallDoors"
+  ],
+  "file_size": 380884,
+  "tags": [
+   "Build 42",
+   "building",
+   "Interface",
+   "Items",
+   "Misc",
+   "Multiplayer",
+   "Skills",
+   "QOL"
+  ],
+  "time_updated": 1796313457,
+  "subscriptions": 10503
+ },
+ "RepairableWindows": {
+  "mod_id": "RepairableWindows",
+  "status": "matched",
+  "workshop_id": "3378304610",
+  "title": "[42MP] Repairable Windows",
+  "declared_mod_ids": [
+   "RepairableWindows"
+  ],
+  "file_size": 6661195,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "building",
+   "Misc",
+   "Multiplayer",
+   "Realistic"
+  ],
+  "time_updated": 1786645061,
+  "subscriptions": 383548
+ },
+ "SandboxOptionsEditorV99": {
+  "mod_id": "SandboxOptionsEditorV99",
+  "status": "matched",
+  "workshop_id": "3836526668",
+  "title": "Sandbox Options Editor V99 [B42]",
+  "declared_mod_ids": [
+   "SandboxOptionsEditorV99"
+  ],
+  "file_size": 1353738,
+  "tags": [
+   "Build 42",
+   "Interface",
+   "Multiplayer"
+  ],
+  "time_updated": 1797452973,
+  "subscriptions": 6939
+ },
+ "SearchModeAPI41": {
+  "mod_id": "SearchModeAPI41",
+  "status": "matched",
+  "workshop_id": "2851764922",
+  "title": "SearchModeAPI",
+  "declared_mod_ids": [
+   "SearchModeAPI41"
+  ],
+  "file_size": 15254,
+  "tags": [
+   "Build 41",
+   "Framework",
+   "Build 42"
+  ],
+  "time_updated": 1735267179,
+  "subscriptions": 327393
+ },
+ "SecondDawnWeaponry18": {
+  "mod_id": "SecondDawnWeaponry18",
+  "status": "matched",
+  "workshop_id": "3680810727",
+  "title": "Second Dawn Weaponry",
+  "declared_mod_ids": [
+   "SecondDawnWeaponry18"
+  ],
+  "file_size": 2555515,
+  "tags": [
+   "Build 42",
+   "Items",
+   "Models",
+   "Multiplayer",
+   "Weapons"
+  ],
+  "time_updated": 1773101533,
+  "subscriptions": 7695
+ },
+ "ShelterHold_Beehive": {
+  "mod_id": "ShelterHold_Beehive",
+  "status": "matched",
+  "workshop_id": "3596827035",
+  "title": "ShelterHold: Beehive",
+  "declared_mod_ids": [
+   "ShelterHold_Beehive"
+  ],
+  "file_size": 11131391,
+  "tags": [
+   "Build 42",
+   "building",
+   "Farming",
+   "Food",
+   "Interface",
+   "Items",
+   "Misc",
+   "Multiplayer",
+   "Silly/Fun",
+   "WIP"
+  ],
+  "time_updated": 1794822901,
+  "subscriptions": 127673
+ },
+ "SimpleReadWhileWalking41": {
+  "mod_id": "SimpleReadWhileWalking41",
+  "status": "matched",
+  "workshop_id": "2845952197",
+  "title": "Read While Walking",
+  "declared_mod_ids": [
+   "SimpleReadWhileWalking41"
+  ],
+  "file_size": 96922,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Hardmode",
+   "Interface",
+   "Literature",
+   "Misc",
+   "Multiplayer",
+   "Realistic"
+  ],
+  "time_updated": 1794980666,
+  "subscriptions": 786439
+ },
+ "SlayerArsenal": {
+  "mod_id": "SlayerArsenal",
+  "status": "matched",
+  "workshop_id": "2836541309",
+  "title": "Zombie Slayer Arsenal [42.23]",
+  "declared_mod_ids": [
+   "SlayerArsenal"
+  ],
+  "file_size": 1911764,
+  "tags": [
+   "Build 42",
+   "Items",
+   "Models",
+   "Multiplayer",
+   "Realistic",
+   "Textures",
+   "Weapons"
+  ],
+  "time_updated": 1798123638,
+  "subscriptions": 66167
+ },
+ "SpawnSelector": {
+  "mod_id": "SpawnSelector",
+  "status": "matched",
+  "workshop_id": "3815091444",
+  "title": "Spawn Selector",
+  "declared_mod_ids": [
+   "SpawnSelector"
+  ],
+  "file_size": 216315,
+  "tags": [
+   "Build 42",
+   "Balance"
+  ],
+  "time_updated": 1791586824,
+  "subscriptions": 205
+ },
+ "StrongPlayerWalls": {
+  "mod_id": "StrongPlayerWalls",
+  "status": "matched",
+  "workshop_id": "3823048486",
+  "title": "Strong Player Walls [B42.21 MP]",
+  "declared_mod_ids": [
+   "StrongPlayerWalls"
+  ],
+  "file_size": 52148,
+  "tags": [
+   "Build 42",
+   "Balance",
+   "building",
+   "Multiplayer"
+  ],
+  "time_updated": 1792432092,
+  "subscriptions": 41
+ },
+ "SweatWorkz": {
+  "mod_id": "SweatWorkz",
+  "status": "matched",
+  "workshop_id": "3830338118",
+  "title": "Project Iron: One Last Rep",
+  "declared_mod_ids": [
+   "SweatWorkz"
+  ],
+  "file_size": 23375850,
+  "tags": [
+   "Build 42",
+   "building",
+   "Items",
+   "Misc",
+   "Multiplayer",
+   "Pop Culture",
+   "Realistic",
+   "Skills",
+   "QOL",
+   "WIP"
+  ],
+  "time_updated": 1797606772,
+  "subscriptions": 17326
+ },
+ "TFC_VehicleRamAttachmentMod": {
+  "mod_id": "TFC_VehicleRamAttachmentMod",
+  "status": "matched",
+  "workshop_id": "3841587904",
+  "title": "Car Ram Attachment / Vehicle Battering Ram / Strike Zombies with Cars",
+  "declared_mod_ids": [
+   "TFC_VehicleRamAttachmentMod"
+  ],
+  "file_size": 0,
+  "tags": [],
+  "time_updated": null,
+  "subscriptions": null,
+  "via": "override",
+  "evidence": "descrição declara Mod ID: TFC_VehicleRamAttachmentMod",
+  "needs_download_verification": false
+ },
+ "TaillightsAndStoplights": {
+  "mod_id": "TaillightsAndStoplights",
+  "status": "matched",
+  "workshop_id": "3687394815",
+  "title": "Taillights and Stoplights",
+  "declared_mod_ids": [
+   "TaillightsAndStoplights"
+  ],
+  "file_size": 658686,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Vehicles",
+   "QOL"
+  ],
+  "time_updated": 1778083807,
+  "subscriptions": 97133
+ },
+ "TanksHavePropane42": {
+  "mod_id": "TanksHavePropane42",
+  "status": "matched",
+  "workshop_id": "3676347667",
+  "title": "Tanks Have Propane (B42) .14 & .15",
+  "declared_mod_ids": [
+   "TanksHavePropane42"
+  ],
+  "file_size": 1406458,
+  "tags": [
+   "Build 42",
+   "Interface",
+   "Language/Translation",
+   "Multiplayer",
+   "Realistic"
+  ],
+  "time_updated": 1773139137,
+  "subscriptions": 151939
+ },
+ "TheShortcut": {
+  "mod_id": "TheShortcut",
+  "status": "matched",
+  "workshop_id": "3470659758",
+  "title": "The Shortcut [B42]",
+  "declared_mod_ids": [
+   "TheShortcut"
+  ],
+  "file_size": 9560878,
+  "tags": [
+   "Build 42",
+   "Balance",
+   "Interface",
+   "Multiplayer",
+   "QOL",
+   "WIP"
+  ],
+  "time_updated": 1797522140,
+  "subscriptions": 421775
+ },
+ "Tuna_GunRacks": {
+  "mod_id": "Tuna_GunRacks",
+  "status": "matched",
+  "workshop_id": "3784677588",
+  "title": "3D Gun Racks",
+  "declared_mod_ids": [
+   "Tuna_GunRacks"
+  ],
+  "file_size": 891289,
+  "tags": [
+   "Build 42",
+   "building",
+   "Interface",
+   "Military",
+   "Misc",
+   "Models",
+   "Multiplayer",
+   "Realistic",
+   "QOL"
+  ],
+  "time_updated": 1788911786,
+  "subscriptions": 246610
+ },
+ "Tuna_EquipmentRacks": {
+  "mod_id": "Tuna_EquipmentRacks",
+  "status": "matched",
+  "workshop_id": "3793403177",
+  "title": "3D Equipment Lockers",
+  "declared_mod_ids": [
+   "Tuna_EquipmentRacks"
+  ],
+  "file_size": 1690144,
+  "tags": [
+   "Build 42",
+   "building",
+   "Clothing/Armor",
+   "Interface",
+   "Military",
+   "Misc",
+   "Models",
+   "Multiplayer",
+   "Realistic",
+   "QOL"
+  ],
+  "time_updated": 1788911849,
+  "subscriptions": 156846
+ },
+ "UsefulBarrels": {
+  "mod_id": "UsefulBarrels",
+  "status": "matched",
+  "workshop_id": "3436537035",
+  "title": "Useful Barrels",
+  "declared_mod_ids": [
+   "UsefulBarrelsMP",
+   "UsefulBarrels"
+  ],
+  "file_size": 1181356,
+  "tags": [
+   "Build 42",
+   "Misc",
+   "Multiplayer",
+   "Realistic",
+   "QOL"
+  ],
+  "time_updated": 1797442431,
+  "subscriptions": 703103
+ },
+ "VehicleArmorCrafting": {
+  "mod_id": "VehicleArmorCrafting",
+  "status": "matched",
+  "workshop_id": "3800858172",
+  "title": "Vehicle Armor Crafting [B42]",
+  "declared_mod_ids": [
+   "VehicleArmorCrafting"
+  ],
+  "file_size": 23866867,
+  "tags": [
+   "Build 42",
+   "Multiplayer",
+   "Vehicles"
+  ],
+  "time_updated": 1789588909,
+  "subscriptions": 32050
+ },
+ "WaterJugRacks": {
+  "mod_id": "WaterJugRacks",
+  "status": "matched",
+  "workshop_id": "3854010306",
+  "title": "Water Jug Racks",
+  "declared_mod_ids": [
+   "WaterJugRacks"
+  ],
+  "file_size": 6553495,
+  "tags": [
+   "Build 42",
+   "building",
+   "Items",
+   "Multiplayer"
+  ],
+  "time_updated": 1797858649,
+  "subscriptions": 4114
+ },
+ "WeaponModifiersFrameworkB42": {
+  "mod_id": "WeaponModifiersFrameworkB42",
+  "status": "matched",
+  "workshop_id": "3781966719",
+  "title": "Weapon Modifiers B42 Update",
+  "declared_mod_ids": [
+   "WeaponModifiersExtensiveB42",
+   "WeaponModifiersFrameworkB42",
+   "WeaponModifiersRealisticB42",
+   "WeaponModifiersReforgeB42"
+  ],
+  "file_size": 789339,
+  "tags": [
+   "Build 42",
+   "Framework",
+   "Items",
+   "Multiplayer",
+   "Skills",
+   "Traits",
+   "Weapons"
+  ],
+  "time_updated": 1789609513,
+  "subscriptions": 7496
+ },
+ "WeaponModifiersExtensiveB42": {
+  "mod_id": "WeaponModifiersExtensiveB42",
+  "status": "matched",
+  "workshop_id": "3781966719",
+  "title": "Weapon Modifiers B42 Update",
+  "declared_mod_ids": [
+   "WeaponModifiersExtensiveB42",
+   "WeaponModifiersFrameworkB42",
+   "WeaponModifiersRealisticB42",
+   "WeaponModifiersReforgeB42"
+  ],
+  "file_size": 789339,
+  "tags": [
+   "Build 42",
+   "Framework",
+   "Items",
+   "Multiplayer",
+   "Skills",
+   "Traits",
+   "Weapons"
+  ],
+  "time_updated": 1789609513,
+  "subscriptions": 7496
+ },
+ "WeaponModifiersReforgeB42": {
+  "mod_id": "WeaponModifiersReforgeB42",
+  "status": "matched",
+  "workshop_id": "3781966719",
+  "title": "Weapon Modifiers B42 Update",
+  "declared_mod_ids": [
+   "WeaponModifiersExtensiveB42",
+   "WeaponModifiersFrameworkB42",
+   "WeaponModifiersRealisticB42",
+   "WeaponModifiersReforgeB42"
+  ],
+  "file_size": 789339,
+  "tags": [
+   "Build 42",
+   "Framework",
+   "Items",
+   "Multiplayer",
+   "Skills",
+   "Traits",
+   "Weapons"
+  ],
+  "time_updated": 1789609513,
+  "subscriptions": 7496
+ },
+ "WorkingStreetLights": {
+  "mod_id": "WorkingStreetLights",
+  "status": "matched",
+  "workshop_id": "3849443932",
+  "title": "Working Street Lights",
+  "declared_mod_ids": [
+   "WorkingStreetLights"
+  ],
+  "file_size": 703547,
+  "tags": [
+   "Build 42",
+   "building",
+   "Misc",
+   "Multiplayer"
+  ],
+  "time_updated": 1797931350,
+  "subscriptions": 1537
+ },
+ "tsarslib": {
+  "mod_id": "tsarslib",
+  "status": "matched",
+  "workshop_id": "3650350021",
+  "title": "tsarslib Magyarra Fordítva",
+  "declared_mod_ids": [
+   "tsarslib"
+  ],
+  "file_size": 9612608,
+  "tags": [
+   "Build 41",
+   "Multiplayer"
+  ],
+  "time_updated": 1768906203,
+  "subscriptions": 3209
+ },
+ "[B42] Tatrapan": {
+  "mod_id": "[B42] Tatrapan",
+  "status": "matched",
+  "workshop_id": "3402789975",
+  "title": "Tatrapan [B42]",
+  "declared_mod_ids": [
+   "[B42] Tatrapan"
+  ],
+  "file_size": 8148940,
+  "tags": [
+   "Build 42",
+   "Military",
+   "Models",
+   "Multiplayer",
+   "Vehicles"
+  ],
+  "time_updated": 1765660700,
+  "subscriptions": 65911
+ },
+ "alicesWeaponSling": {
+  "mod_id": "alicesWeaponSling",
+  "status": "matched",
+  "workshop_id": "3775549570",
+  "title": "Alice's Weapon Sling",
+  "declared_mod_ids": [
+   "alicesWeaponSling",
+   "alicesWeaponSlingRadialMenu"
+  ],
+  "file_size": 1414532,
+  "tags": [
+   "Build 42",
+   "Clothing/Armor",
+   "Military",
+   "Multiplayer",
+   "QOL",
+   "Weapons"
+  ],
+  "time_updated": 1797390127,
+  "subscriptions": 610496
+ },
+ "alicesWeaponSlingRadialMenu": {
+  "mod_id": "alicesWeaponSlingRadialMenu",
+  "status": "matched",
+  "workshop_id": "3775549570",
+  "title": "Alice's Weapon Sling",
+  "declared_mod_ids": [
+   "alicesWeaponSling",
+   "alicesWeaponSlingRadialMenu"
+  ],
+  "file_size": 1414532,
+  "tags": [
+   "Build 42",
+   "Clothing/Armor",
+   "Military",
+   "Multiplayer",
+   "QOL",
+   "Weapons"
+  ],
+  "time_updated": 1797390127,
+  "subscriptions": 610496
+ },
+ "batman_LiveWater": {
+  "mod_id": "batman_LiveWater",
+  "status": "matched",
+  "workshop_id": "3842634322",
+  "title": "LiveWater",
+  "declared_mod_ids": [
+   "batman_LiveWater",
+   "batman_LiveWaterViewpoint"
+  ],
+  "file_size": 7250614,
+  "tags": [
+   "Build 42",
+   "Multiplayer"
+  ],
+  "time_updated": 1796219241,
+  "subscriptions": 39883
+ },
+ "batman_LiveWaterViewpoint": {
+  "mod_id": "batman_LiveWaterViewpoint",
+  "status": "matched",
+  "workshop_id": "3842634322",
+  "title": "LiveWater",
+  "declared_mod_ids": [
+   "batman_LiveWater",
+   "batman_LiveWaterViewpoint"
+  ],
+  "file_size": 7250614,
+  "tags": [
+   "Build 42",
+   "Multiplayer"
+  ],
+  "time_updated": 1796219241,
+  "subscriptions": 39883
+ },
+ "batman_TrainingTarget": {
+  "mod_id": "batman_TrainingTarget",
+  "status": "matched",
+  "workshop_id": "3810261246",
+  "title": "Training Target - Shooting Range & Training Dummy",
+  "declared_mod_ids": [
+   "batman_TrainingTarget",
+   "batman_TrainingTargetViewpoint"
+  ],
+  "file_size": 6606519,
+  "tags": [
+   "Build 42",
+   "Multiplayer",
+   "Skills",
+   "Weapons",
+   "Models"
+  ],
+  "time_updated": 1794603067,
+  "subscriptions": 11129
+ },
+ "batman_TrainingTargetViewpoint": {
+  "mod_id": "batman_TrainingTargetViewpoint",
+  "status": "matched",
+  "workshop_id": "3810261246",
+  "title": "Training Target - Shooting Range & Training Dummy",
+  "declared_mod_ids": [
+   "batman_TrainingTarget",
+   "batman_TrainingTargetViewpoint"
+  ],
+  "file_size": 6606519,
+  "tags": [
+   "Build 42",
+   "Multiplayer",
+   "Skills",
+   "Weapons",
+   "Models"
+  ],
+  "time_updated": 1794603067,
+  "subscriptions": 11129
+ },
+ "better-auto-mechanics": {
+  "mod_id": "better-auto-mechanics",
+  "status": "matched",
+  "workshop_id": "3635856965",
+  "title": "Better Auto Mechanics [B42.23+ MP+SP]",
+  "declared_mod_ids": [
+   "better-auto-mechanics"
+  ],
+  "file_size": 1497871,
+  "tags": [
+   "Build 42",
+   "Interface",
+   "Multiplayer",
+   "Vehicles",
+   "QOL"
+  ],
+  "time_updated": 1786212040,
+  "subscriptions": 570896
+ },
+ "cobbM540": {
+  "mod_id": "cobbM540",
+  "status": "matched",
+  "workshop_id": "3722240318",
+  "title": "Cobb Motor Company M540",
+  "declared_mod_ids": [
+   "cobbM540"
+  ],
+  "file_size": 7383779,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Military",
+   "Multiplayer",
+   "Pop Culture",
+   "Vehicles"
+  ],
+  "time_updated": 1778261581,
+  "subscriptions": 163625
+ },
+ "damnlibGlass": {
+  "mod_id": "damnlibGlass",
+  "status": "matched",
+  "workshop_id": "3171167894",
+  "title": "that DAMN Library",
+  "declared_mod_ids": [
+   "damnlib",
+   "damnlibGlass"
+  ],
+  "file_size": 44271510,
+  "tags": [],
+  "time_updated": 1798217802,
+  "subscriptions": 3356036,
+  "via": "global-scan"
+ },
+ "daneLibrary": {
+  "mod_id": "daneLibrary",
+  "status": "matched",
+  "workshop_id": "3715021740",
+  "title": "dane's Library",
+  "declared_mod_ids": [
+   "daneLibrary"
+  ],
+  "file_size": 112382,
+  "tags": [
+   "Build 42",
+   "Framework",
+   "Interface",
+   "Multiplayer",
+   "QOL"
+  ],
+  "time_updated": 1787010043,
+  "subscriptions": 37167
+ },
+ "dustinguished_bolt_cutters": {
+  "mod_id": "dustinguished_bolt_cutters",
+  "status": "matched",
+  "workshop_id": "3671176591",
+  "title": "dustinguished bolt cutters",
+  "declared_mod_ids": [
+   "dustinguished_bolt_cutters"
+  ],
+  "file_size": 423181,
+  "tags": [
+   "Build 42",
+   "Items",
+   "Misc",
+   "Multiplayer",
+   "Realistic",
+   "QOL"
+  ],
+  "time_updated": 1788893249,
+  "subscriptions": 314962
+ },
+ "haloM12C": {
+  "mod_id": "haloM12C",
+  "status": "matched",
+  "workshop_id": "2839713081",
+  "title": "Halo M12-C Hog",
+  "declared_mod_ids": [
+   "haloM12C"
+  ],
+  "file_size": 11154042,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Multiplayer",
+   "Pop Culture",
+   "Vehicles"
+  ],
+  "time_updated": 1795721193,
+  "subscriptions": 156661
+ },
+ "haloM12warthog": {
+  "mod_id": "haloM12warthog",
+  "status": "matched",
+  "workshop_id": "2682411284",
+  "title": "Halo M12 Warthog",
+  "declared_mod_ids": [
+   "haloM12warthog"
+  ],
+  "file_size": 19105136,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Pop Culture",
+   "Vehicles"
+  ],
+  "time_updated": 1795721151,
+  "subscriptions": 229704
+ },
+ "lockMartM577": {
+  "mod_id": "lockMartM577",
+  "status": "matched",
+  "workshop_id": "3652371248",
+  "title": "Lock-Mart Industries M577",
+  "declared_mod_ids": [
+   "lockMartM577"
+  ],
+  "file_size": 8340099,
+  "tags": [
+   "Build 41",
+   "Build 42",
+   "Military",
+   "Multiplayer",
+   "Pop Culture",
+   "Vehicles"
+  ],
+  "time_updated": 1770319314,
+  "subscriptions": 216264
+ },
+ "manageContainers": {
+  "mod_id": "manageContainers",
+  "status": "matched",
+  "workshop_id": "3814444518",
+  "title": "ManageContainersFix",
+  "declared_mod_ids": [
+   "manageContainers"
+  ],
+  "file_size": 1554550,
+  "tags": [
+   "Build 42"
+  ],
+  "time_updated": 1791465030,
+  "subscriptions": 3
+ },
+ "serellancustomspawn": {
+  "mod_id": "serellancustomspawn",
+  "status": "matched",
+  "workshop_id": "3287958074",
+  "title": "Choose Your Spawn!",
+  "declared_mod_ids": [
+   "serellancustomspawn"
+  ],
+  "file_size": 1693552,
+  "tags": [
+   "Map",
+   "Build 41",
+   "Interface",
+   "Misc",
+   "Multiplayer",
+   "Build 42"
+  ],
+  "time_updated": 1737614324,
+  "subscriptions": 93272
+ }
+}

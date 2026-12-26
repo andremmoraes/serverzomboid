@@ -1,0 +1,17 @@
+services:
+  zomboid-server:
+    image: ghcr.io/meshi-team/project-zomboid-server:latest
+    container_name: zomboid-server
+    restart: unless-stopped
+    stop_grace_period: 120s
+    env_file:
+      - .env
+      - config/mods.env
+    ports:
+      - "16261:16261/udp"
+      - "16262:16262/udp"
+      - "127.0.0.1:27015:27015/tcp" # RCON (console de admin) — só localhost
+    volumes:
+      - ./data:/root/Zomboid # saves, .ini, logs, backups
+      - ./workshop:/root/.local/share/Steam/steamapps/workshop # mods da Workshop
+    mem_limit: 10g

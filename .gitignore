@@ -1,0 +1,11 @@
+# segredos e configuração local
+.env
+
+# dados do servidor (saves, logs, ini) e cache de mods
+data/
+workshop/
+
+# cache de resolução de mods
+.cache/
+__pycache__/
+*.pyc

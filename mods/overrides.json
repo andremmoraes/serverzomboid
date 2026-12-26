@@ -1,0 +1,64 @@
+{
+  "ArmasB42": {
+    "workshop_id": "3787234689",
+    "title": "Armas & Profissões B42",
+    "declared_mod_ids": ["ArmasB42"],
+    "evidence": "plysken.com/en/modids/ArmasB42 — único item que declara o Mod ID (descrição, footer)"
+  },
+  "Explosives": {
+    "workshop_id": "3745718141",
+    "title": "US Military Grenades [B42]",
+    "declared_mod_ids": ["Explosives"],
+    "evidence": "plysken.com/en/modids/Explosives — 2 itens declaram 'Explosives'; escolhido o B42 ativo (195k inscritos) em vez do antigo B41 'Rocket launcher and land mines Mod'"
+  },
+  "FullBookcases": {
+    "workshop_id": "3804156157",
+    "title": "BADLANDS Furniture",
+    "declared_mod_ids": ["FullBookcases"],
+    "evidence": "descrição do item traz 'Server operators WorkshopItems=3804156157 Mods=FullBookcases' (sem linha 'Mod ID:')"
+  },
+  "HBAmmoCraft": {
+    "workshop_id": "3610677934",
+    "title": "[41/42.21MP] Visible Casing Ejection Framework - Hot Brass",
+    "declared_mod_ids": ["HBVCEFb42", "HBTacReload", "HBAmmoCraft"],
+    "evidence": "descrição declara Mod ID: HBVCEFb42 / HBTacReload / HBAmmoCraft"
+  },
+  "HBTacReload": {
+    "workshop_id": "3610677934",
+    "title": "[41/42.21MP] Visible Casing Ejection Framework - Hot Brass",
+    "declared_mod_ids": ["HBVCEFb42", "HBTacReload", "HBAmmoCraft"],
+    "evidence": "descrição declara Mod ID: HBVCEFb42 / HBTacReload / HBAmmoCraft"
+  },
+  "KillCount": {
+    "workshop_id": "2553809727",
+    "title": "KillCount",
+    "declared_mod_ids": ["KillCount"],
+    "evidence": "descrição declara Mod ID: KillCount (busca por título; a busca pelo id só trazia patches)"
+  },
+  "MotorGate": {
+    "workshop_id": "3856400435",
+    "title": "Motorized Gate - Indestructible Auto Gate [B42]",
+    "declared_mod_ids": ["MotorGate"],
+    "evidence": "descrição declara Mod ID: MotorGate"
+  },
+  "TFC_VehicleRamAttachmentMod": {
+    "workshop_id": "3841587904",
+    "title": "Car Ram Attachment / Vehicle Battering Ram / Strike Zombies with Cars",
+    "declared_mod_ids": ["TFC_VehicleRamAttachmentMod"],
+    "evidence": "descrição declara Mod ID: TFC_VehicleRamAttachmentMod"
+  },
+  "74amgeneralM151A2extra": {
+    "workshop_id": "2785549133",
+    "title": "'74 AM General M151A2 MUTT",
+    "declared_mod_ids": ["74amgeneralM151A2"],
+    "needs_download_verification": true,
+    "evidence": "nenhum item público declara este Mod ID isolado; presumido como 2º mod dentro do item do Ki5 (confirmar em mod.info após download)"
+  },
+  "83amgeneralM923extra": {
+    "workshop_id": "2811383142",
+    "title": "'83 AM General M923",
+    "declared_mod_ids": ["83amgeneralM923"],
+    "needs_download_verification": true,
+    "evidence": "nenhum item público declara este Mod ID isolado; presumido como 2º mod dentro do item do Ki5 (confirmar em mod.info após download)"
+  }
+}
