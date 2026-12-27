@@ -1,9 +1,9 @@
 # Verificação dos mods
 
 - Versão do servidor: `42.23.0`
-- Mod IDs pedidos: **198**
-- Encontrados no disco (mod.info): **198**
-- Itens da Workshop esperados/baixados: **164** / **164**
+- Mod IDs pedidos: **207**
+- Encontrados no disco (mod.info): **207**
+- Itens da Workshop esperados/baixados: **173** / **173**
 
 ## Mods ausentes (não existem nos itens baixados)
 
@@ -31,6 +31,7 @@
 - `SimpleReadWhileWalking41`: ['workshop/content/108600/2845952197/mods/SimpleReadWhileWalking', 'workshop/content/108600/2845952197/mods/SimpleReadWhileWalking/42']
 - `84gageV300`: ['workshop/content/108600/3171184800/mods/84gageV300', 'workshop/content/108600/3171184800/mods/84gageV300/42.17']
 - `cobbM540`: ['workshop/content/108600/3722240318/mods/cobbM540', 'workshop/content/108600/3722240318/mods/cobbM540/42.13']
+- `ZombieBuddy`: ['workshop/content/108600/3619862853/mods/ZombieBuddy/41', 'workshop/content/108600/3619862853/mods/ZombieBuddy/42']
 - `93fordF350`: ['workshop/content/108600/3073430075/mods/93fordF350', 'workshop/content/108600/3073430075/mods/93fordF350/42.20', 'workshop/content/108600/3073430075/mods/93fordF350/42.0', 'workshop/content/108600/3073430075/mods/93fordF350/42.13']
 - `TaillightsAndStoplights`: ['workshop/content/108600/3687394815/mods/Taillights and Stoplights', 'workshop/content/108600/3687394815/mods/Taillights and Stoplights/42']
 - `Mad Crafter`: ['workshop/content/108600/3418701509/mods/MadCrafter/42.12', 'workshop/content/108600/3418701509/mods/MadCrafter/42.15', 'workshop/content/108600/3418701509/mods/MadCrafter/42.13']
@@ -101,6 +102,7 @@
 - `Atlas Underground`: ['workshop/content/108600/3717208771/mods/Atlas Underground Complex', 'workshop/content/108600/3717208771/mods/Atlas Underground Complex/42']
 - `ProximityInventory`: ['workshop/content/108600/2847184718/mods/ProximityInventory', 'workshop/content/108600/2847184718/mods/ProximityInventory/42']
 - `89dodgeCaravan`: ['workshop/content/108600/3034636011/mods/89dodgeCaravan', 'workshop/content/108600/3034636011/mods/89dodgeCaravan/42.20', 'workshop/content/108600/3034636011/mods/89dodgeCaravan/42.0', 'workshop/content/108600/3034636011/mods/89dodgeCaravan/42.13']
+- `BLTAnnotations`: ['workshop/content/108600/2815560151/mods/BLTAnnotations', 'workshop/content/108600/2815560151/mods/BLTAnnotations/42']
 - `[J&G] Trauma Responder Uniform`: ['workshop/content/108600/3443982326/mods/[J&G] Trauma Responder Uniform', 'workshop/content/108600/3443982326/mods/[J&G] Trauma Responder Uniform/42.19']
 - `97bushmaster`: ['workshop/content/108600/2897390033/mods/97bushmaster', 'workshop/content/108600/2897390033/mods/97bushmaster/42.20', 'workshop/content/108600/2897390033/mods/97bushmaster/42.0', 'workshop/content/108600/2897390033/mods/97bushmaster/42.13']
 - `AbsoluteBarricades_Uninstall`: ['workshop/content/108600/3832592795/mods/AbsoluteBarricades_Uninstall', 'workshop/content/108600/3832592795/mods/AbsoluteBarricades_Uninstall/42', 'workshop/content/108600/3832592795/mods/AbsoluteBarricades_Uninstall/common']
@@ -128,6 +130,7 @@
 - `84jeepXJ`: ['workshop/content/108600/3409287192/mods/84jeepXJ', 'workshop/content/108600/3409287192/mods/84jeepXJ/42.0', 'workshop/content/108600/3409287192/mods/84jeepXJ/42.13']
 - `MoGArmySurplusGunNutLoot`: ['workshop/content/108600/3801860979/mods/MoGArmySurplusGunNutLoot', 'workshop/content/108600/3801860979/mods/MoGArmySurplusGunNutLoot/42']
 - `93fordElgin`: ['workshop/content/108600/2969343830/mods/93fordElgin', 'workshop/content/108600/2969343830/mods/93fordElgin/42.20', 'workshop/content/108600/2969343830/mods/93fordElgin/42.0', 'workshop/content/108600/2969343830/mods/93fordElgin/42.13', 'workshop/content/108600/2969343830/mods/93fordElgin/42.17']
+- `SpawnSelectImage-ModMaps`: ['workshop/content/108600/3563035377/mods/SpawnSelectImage-ModMaps/42', 'workshop/content/108600/3563035377/mods/SpawnSelectImage-ModMaps/common']
 - `SandboxOptionsEditorV99`: ['workshop/content/108600/3836526668/mods/SandboxOptionsEditorV99', 'workshop/content/108600/3836526668/mods/SandboxOptionsEditorV99/42']
 - `ChevalDeFrise`: ['workshop/content/108600/2927800433/mods/ChevalDeFrise', 'workshop/content/108600/2927800433/mods/ChevalDeFrise/42.0']
 - `90fordF350ambulance`: ['workshop/content/108600/2952802178/mods/90fordF350ambulance', 'workshop/content/108600/2952802178/mods/90fordF350ambulance/42.20', 'workshop/content/108600/2952802178/mods/90fordF350ambulance/42.0', 'workshop/content/108600/2952802178/mods/90fordF350ambulance/42.13']
@@ -152,22 +155,11 @@
 - `86fordE150mm`: ['workshop/content/108600/2870394916/mods/86fordE150mm', 'workshop/content/108600/2870394916/mods/86fordE150mm/42.0']
 - `89fordBronco`: ['workshop/content/108600/2886833398/mods/89fordBronco', 'workshop/content/108600/2886833398/mods/89fordBronco/42.20', 'workshop/content/108600/2886833398/mods/89fordBronco/42.0', 'workshop/content/108600/2886833398/mods/89fordBronco/42.13']
 
-## Log do servidor (`data/Logs/2026-12-26_06-01_DebugLog-server.txt`)
+## Log do servidor (`data/Logs/2026-12-26_23-59_DebugLog-server.txt`)
 
 - Avisos de `required mod ... not found`: **0**
   - nenhum
-- Exceções lançadas (`Exception thrown`): **14**
+- Exceções lançadas (`Exception thrown`): **3**
   - Exception thrown :: java.lang.RuntimeException: attempted index: render of non-table: null at KahluaThread.tableget(KahluaThread.java:1417).
-  - Exception thrown java.util.MissingFormatArgumentException: Format specifier '% f' at Formatter.format(null:-1). Message: ERROR: Missing arguments for "Sandbox_ExplosivesOptions_FireDamageMultiplier_tooltip". :: [26-12-26 06:05:09.797] WARN : General      f:0 st:3,139,449,235> Translator.reportMissingArgumentsFromPastAbuse> Exception thrown java.util.FormatFlagsConversi
-  - Exception thrown java.util.FormatFlagsConversionMismatchException: Conversion = b, Flags =   at Formatter$FormatSpecifier.failMismatch(null:-1). Message: ERROR: Formatting "Sandbox_ModernFirearmsSystemDamageSandbox_FirearmDamage_tooltip". :: [26-12-26 06:05:09.975] LOG  : Lua          f:0 st:3,139,449,413> ArmasB42: Warning, AttachedWeaponDefinitions missing category: bladeBack.
-  - Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: SweatWorkzSpotPullUp at IsoPropertyType.lookup(IsoPropertyType
-  - Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: IsVerticalPipe at IsoPropertyType.lookup(IsoPropertyType.java:
-  - Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: FlatTextureOffset at IsoPropertyType.lookup(IsoPropertyType.ja
-  - Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: SweatWorkzSpot at IsoPropertyType.lookup(IsoPropertyType.java:
-  - Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: IsDrainPipe at IsoPropertyType.lookup(IsoPropertyType.java:278
-  - Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: SweatWorkzStation at IsoPropertyType.lookup(IsoPropertyType.ja
-  - Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: SweatWorkzMatCart at IsoPropertyType.lookup(IsoPropertyType.ja
-  - Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: TunaRackPiece at IsoPropertyType.lookup(IsoPropertyType.java:2
-  - Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: SweatWorkzYogaMat at IsoPropertyType.lookup(IsoPropertyType.ja
-  - Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: TunaERPiece at IsoPropertyType.lookup(IsoPropertyType.java:278
-  - Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: IsGutterPipe at IsoPropertyType.lookup(IsoPropertyType.java:27
+  - Exception thrown java.util.MissingFormatArgumentException: Format specifier '% f' at Formatter.format(null:-1). Message: ERROR: Missing arguments for "Sandbox_ExplosivesOptions_FireDamageMultiplier_tooltip". :: [27-12-26 00:03:55.406] WARN : General      f:0 st:3,204,174,843> Translator.reportMissingArgumentsFromPastAbuse> Exception thrown java.util.FormatFlagsConversi
+  - Exception thrown java.util.FormatFlagsConversionMismatchException: Conversion = b, Flags =   at Formatter$FormatSpecifier.failMismatch(null:-1). Message: ERROR: Formatting "Sandbox_ModernFirearmsSystemDamageSandbox_FirearmDamage_tooltip". :: [27-12-26 00:03:55.617] LOG  : Lua          f:0 st:3,204,175,055> ArmasB42: Warning, AttachedWeaponDefinitions missing category: bladeBack.

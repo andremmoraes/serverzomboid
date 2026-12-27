@@ -1,6 +1,6 @@
 services:
   zomboid-server:
-    image: ghcr.io/meshi-team/project-zomboid-server:latest
+    image: andremmoraes/serverzomboid:latest
     container_name: zomboid-server
     restart: unless-stopped
     stop_grace_period: 120s

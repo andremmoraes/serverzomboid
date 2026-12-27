@@ -1,28 +1,17 @@
 {
  "server_version": "42.23.0",
- "log": "data/Logs/2026-12-26_06-01_DebugLog-server.txt",
+ "log": "data/Logs/2026-12-26_23-59_DebugLog-server.txt",
  "log_required_not_found": [],
  "log_exceptions": [
   "Exception thrown :: java.lang.RuntimeException: attempted index: render of non-table: null at KahluaThread.tableget(KahluaThread.java:1417).",
-  "Exception thrown java.util.MissingFormatArgumentException: Format specifier '% f' at Formatter.format(null:-1). Message: ERROR: Missing arguments for \"Sandbox_ExplosivesOptions_FireDamageMultiplier_tooltip\". :: [26-12-26 06:05:09.797] WARN : General      f:0 st:3,139,449,235> Translator.reportMissingArgumentsFromPastAbuse> Exception thrown java.util.FormatFlagsConversi",
-  "Exception thrown java.util.FormatFlagsConversionMismatchException: Conversion = b, Flags =   at Formatter$FormatSpecifier.failMismatch(null:-1). Message: ERROR: Formatting \"Sandbox_ModernFirearmsSystemDamageSandbox_FirearmDamage_tooltip\". :: [26-12-26 06:05:09.975] LOG  : Lua          f:0 st:3,139,449,413> ArmasB42: Warning, AttachedWeaponDefinitions missing category: bladeBack.",
-  "Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: SweatWorkzSpotPullUp at IsoPropertyType.lookup(IsoPropertyType",
-  "Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: IsVerticalPipe at IsoPropertyType.lookup(IsoPropertyType.java:",
-  "Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: FlatTextureOffset at IsoPropertyType.lookup(IsoPropertyType.ja",
-  "Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: SweatWorkzSpot at IsoPropertyType.lookup(IsoPropertyType.java:",
-  "Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: IsDrainPipe at IsoPropertyType.lookup(IsoPropertyType.java:278",
-  "Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: SweatWorkzStation at IsoPropertyType.lookup(IsoPropertyType.ja",
-  "Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: SweatWorkzMatCart at IsoPropertyType.lookup(IsoPropertyType.ja",
-  "Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: TunaRackPiece at IsoPropertyType.lookup(IsoPropertyType.java:2",
-  "Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: SweatWorkzYogaMat at IsoPropertyType.lookup(IsoPropertyType.ja",
-  "Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: TunaERPiece at IsoPropertyType.lookup(IsoPropertyType.java:278",
-  "Exception thrown :: zombie.core.properties.IsoPropertyType$IsoPropertyTypeNotFoundException: Property Name not found: IsGutterPipe at IsoPropertyType.lookup(IsoPropertyType.java:27"
+  "Exception thrown java.util.MissingFormatArgumentException: Format specifier '% f' at Formatter.format(null:-1). Message: ERROR: Missing arguments for \"Sandbox_ExplosivesOptions_FireDamageMultiplier_tooltip\". :: [27-12-26 00:03:55.406] WARN : General      f:0 st:3,204,174,843> Translator.reportMissingArgumentsFromPastAbuse> Exception thrown java.util.FormatFlagsConversi",
+  "Exception thrown java.util.FormatFlagsConversionMismatchException: Conversion = b, Flags =   at Formatter$FormatSpecifier.failMismatch(null:-1). Message: ERROR: Formatting \"Sandbox_ModernFirearmsSystemDamageSandbox_FirearmDamage_tooltip\". :: [27-12-26 00:03:55.617] LOG  : Lua          f:0 st:3,204,175,055> ArmasB42: Warning, AttachedWeaponDefinitions missing category: bladeBack."
  ],
- "requested": 198,
- "found": 198,
+ "requested": 207,
+ "found": 207,
  "missing": [],
- "workshop_items_expected": 164,
- "workshop_items_downloaded": 164,
+ "workshop_items_expected": 173,
+ "workshop_items_downloaded": 173,
  "items_without_modinfo": [],
  "manifest_mismatch": [],
  "unmet_requirements": [
@@ -381,6 +370,24 @@
     "versionMax": null
    }
   ],
+  "ZombieBuddy": [
+   {
+    "workshop_id": "3619862853",
+    "folder": "41",
+    "path": "workshop/content/108600/3619862853/mods/ZombieBuddy/41",
+    "name": "ZombieBuddy",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3619862853",
+    "folder": "42",
+    "path": "workshop/content/108600/3619862853/mods/ZombieBuddy/42",
+    "name": "ZombieBuddy",
+    "require": [],
+    "versionMax": null
+   }
+  ],
   "93fordF350": [
    {
     "workshop_id": "3073430075",
@@ -668,7 +675,7 @@
     "workshop_id": "3461263912",
     "folder": "42.15",
     "path": "workshop/content/108600/3461263912/mods/CleanHotBar/42.15",
-    "name": "CleanHotBar",
+    "name": "Clean HotBar",
     "require": [],
     "versionMax": null
    },
@@ -676,7 +683,7 @@
     "workshop_id": "3461263912",
     "folder": "42",
     "path": "workshop/content/108600/3461263912/mods/CleanHotBar/42",
-    "name": "CleanHotBar",
+    "name": "Clean HotBar",
     "require": [],
     "versionMax": "42.14.99"
    }
@@ -2301,6 +2308,24 @@
     "versionMax": null
    }
   ],
+  "BLTAnnotations": [
+   {
+    "workshop_id": "2815560151",
+    "folder": "BLTAnnotations",
+    "path": "workshop/content/108600/2815560151/mods/BLTAnnotations",
+    "name": "Share Annotations",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "2815560151",
+    "folder": "42",
+    "path": "workshop/content/108600/2815560151/mods/BLTAnnotations/42",
+    "name": "Share Annotations",
+    "require": [],
+    "versionMax": null
+   }
+  ],
   "[J&G] Trauma Responder Uniform": [
    {
     "workshop_id": "3443982326",
@@ -3141,6 +3166,24 @@
     "versionMax": null
    }
   ],
+  "SpawnSelectImage-ModMaps": [
+   {
+    "workshop_id": "3563035377",
+    "folder": "42",
+    "path": "workshop/content/108600/3563035377/mods/SpawnSelectImage-ModMaps/42",
+    "name": "SpawnSelectImage-ModMaps",
+    "require": [],
+    "versionMax": null
+   },
+   {
+    "workshop_id": "3563035377",
+    "folder": "common",
+    "path": "workshop/content/108600/3563035377/mods/SpawnSelectImage-ModMaps/common",
+    "name": "SpawnSelectImage-ModMaps",
+    "require": [],
+    "versionMax": null
+   }
+  ],
   "SandboxOptionsEditorV99": [
    {
     "workshop_id": "3836526668",
@@ -3418,7 +3461,7 @@
     "workshop_id": "3171167894",
     "folder": "damnlib",
     "path": "workshop/content/108600/3171167894/mods/damnlib",
-    "name": "that DAMN Library 0.9917b",
+    "name": "that DAMN Library 0.9906b",
     "require": [],
     "versionMax": null
    },

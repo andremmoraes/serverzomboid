@@ -5308,5 +5308,149 @@
   "via": "declared-id",
   "score": 224.4,
   "alternatives": []
+ },
+ "EmreMotorhome": {
+  "mod_id": "EmreMotorhome",
+  "status": "matched",
+  "workshop_id": "3862481370",
+  "title": "MISSING VANILLA VEHICLE PACK",
+  "declared_mod_ids": [
+   "EmreMotorhome"
+  ],
+  "file_size": 0,
+  "tags": [],
+  "time_updated": null,
+  "subscriptions": null,
+  "via": "override",
+  "evidence": "mod.info do item 3862481370 (workshop/content/108600/3862481370/mods/EmreMotorhome/42/mod.info) declara id=EmreMotorhome; pedido do usuário",
+  "needs_download_verification": false
+ },
+ "BaseMovelBlindada": {
+  "mod_id": "BaseMovelBlindada",
+  "status": "matched",
+  "workshop_id": "3861469874",
+  "title": "Base Móvel Blindada",
+  "declared_mod_ids": [
+   "BaseMovelBlindada"
+  ],
+  "file_size": 0,
+  "tags": [],
+  "time_updated": null,
+  "subscriptions": null,
+  "via": "override",
+  "evidence": "mod.info do item 3861469874; pedido do usuário; require=ZombieBuddy (mod Java via ZombieBuddy)",
+  "needs_download_verification": false
+ },
+ "ZombieBuddy": {
+  "mod_id": "ZombieBuddy",
+  "status": "matched",
+  "workshop_id": "3619862853",
+  "title": "ZombieBuddy",
+  "declared_mod_ids": [
+   "ZombieBuddy"
+  ],
+  "file_size": 0,
+  "tags": [],
+  "time_updated": null,
+  "subscriptions": null,
+  "via": "override",
+  "evidence": "dependência exigida por BaseMovelBlindada (require=ZombieBuddy); mod.info id=ZombieBuddy",
+  "needs_download_verification": false
+ },
+ "SpawnSelectImage-ModMaps": {
+  "mod_id": "SpawnSelectImage-ModMaps",
+  "status": "matched",
+  "workshop_id": "3563035377",
+  "title": "SpawnSelectImage-ModMaps",
+  "declared_mod_ids": [
+   "SpawnSelectImage-ModMaps"
+  ],
+  "file_size": 0,
+  "tags": [],
+  "time_updated": null,
+  "subscriptions": null,
+  "via": "override",
+  "evidence": "mod.info do item 3563035377; pedido do usuário",
+  "needs_download_verification": false
+ },
+ "ThisIsYourLifePTBR": {
+  "mod_id": "ThisIsYourLifePTBR",
+  "status": "matched",
+  "workshop_id": "3774764561",
+  "title": "[GUI] This Is Your Life [B42.22] WIP (Brazilian Portuguese)",
+  "declared_mod_ids": [
+   "ThisIsYourLifePTBR"
+  ],
+  "file_size": 0,
+  "tags": [],
+  "time_updated": null,
+  "subscriptions": null,
+  "via": "override",
+  "evidence": "mod.info do item 3774764561 (tradução PT-BR); require=ThisIsYourLife; pedido do usuário",
+  "needs_download_verification": false
+ },
+ "ThisIsYourLife": {
+  "mod_id": "ThisIsYourLife",
+  "status": "matched",
+  "workshop_id": "3773911887",
+  "title": "This Is Your Life [B42 Stable] WIP",
+  "declared_mod_ids": [
+   "ThisIsYourLife"
+  ],
+  "file_size": 0,
+  "tags": [],
+  "time_updated": null,
+  "subscriptions": null,
+  "via": "override",
+  "evidence": "dependência exigida pela tradução ThisIsYourLifePTBR (require=ThisIsYourLife); mod.info id=ThisIsYourLife",
+  "needs_download_verification": false
+ },
+ "BLTAnnotations": {
+  "mod_id": "BLTAnnotations",
+  "status": "matched",
+  "workshop_id": "2815560151",
+  "title": "Share Annotations",
+  "declared_mod_ids": [
+   "BLTAnnotations"
+  ],
+  "file_size": 0,
+  "tags": [],
+  "time_updated": null,
+  "subscriptions": null,
+  "via": "override",
+  "evidence": "mod.info do item 2815560151 (name=Share Annotations, id=BLTAnnotations); pedido do usuário",
+  "needs_download_verification": false
+ },
+ "MinidoracatMiniMapCompatFor42": {
+  "mod_id": "MinidoracatMiniMapCompatFor42",
+  "status": "matched",
+  "workshop_id": "3765182411",
+  "title": "[B42] MiniMap - MOD Compatibility by Minidoracat",
+  "declared_mod_ids": [
+   "MinidoracatMiniMapCompatFor42"
+  ],
+  "file_size": 0,
+  "tags": [],
+  "time_updated": null,
+  "subscriptions": null,
+  "via": "override",
+  "evidence": "mod.info do item 3765182411; require=MinidoracatMiniMapFor42; pedido do usuário",
+  "needs_download_verification": false
+ },
+ "MinidoracatMiniMapFor42": {
+  "mod_id": "MinidoracatMiniMapFor42",
+  "status": "matched",
+  "workshop_id": "3763913359",
+  "title": "[B42] MiniMap by Minidoracat",
+  "declared_mod_ids": [
+   "MinidoracatMiniMapFor42"
+  ],
+  "file_size": 0,
+  "tags": [],
+  "time_updated": null,
+  "subscriptions": null,
+  "via": "override",
+  "evidence": "dependência exigida por MinidoracatMiniMapCompatFor42; require=MinidoracatUIFor42; item 3763913359",
+  "needs_download_verification": false
  }
 }

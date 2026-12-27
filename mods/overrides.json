@@ -1,172 +1,244 @@
 {
-  "ArmasB42": {
-    "workshop_id": "3787234689",
-    "title": "Armas & Profissões B42",
-    "declared_mod_ids": [
-      "ArmasB42"
-    ],
-    "evidence": "plysken.com/en/modids/ArmasB42 — único item que declara o Mod ID (descrição, footer)"
-  },
-  "Explosives": {
-    "workshop_id": "3745718141",
-    "title": "US Military Grenades [B42]",
-    "declared_mod_ids": [
-      "Explosives"
-    ],
-    "evidence": "plysken.com/en/modids/Explosives — 2 itens declaram 'Explosives'; escolhido o B42 ativo (195k inscritos) em vez do antigo B41 'Rocket launcher and land mines Mod'"
-  },
-  "FullBookcases": {
-    "workshop_id": "3804156157",
-    "title": "BADLANDS Furniture",
-    "declared_mod_ids": [
-      "FullBookcases"
-    ],
-    "evidence": "descrição do item traz 'Server operators WorkshopItems=3804156157 Mods=FullBookcases' (sem linha 'Mod ID:')"
-  },
-  "HBAmmoCraft": {
-    "workshop_id": "3610677934",
-    "title": "[41/42.21MP] Visible Casing Ejection Framework - Hot Brass",
-    "declared_mod_ids": [
-      "HBVCEFb42",
-      "HBTacReload",
-      "HBAmmoCraft"
-    ],
-    "evidence": "descrição declara Mod ID: HBVCEFb42 / HBTacReload / HBAmmoCraft"
-  },
-  "HBTacReload": {
-    "workshop_id": "3610677934",
-    "title": "[41/42.21MP] Visible Casing Ejection Framework - Hot Brass",
-    "declared_mod_ids": [
-      "HBVCEFb42",
-      "HBTacReload",
-      "HBAmmoCraft"
-    ],
-    "evidence": "descrição declara Mod ID: HBVCEFb42 / HBTacReload / HBAmmoCraft"
-  },
-  "KillCount": {
-    "workshop_id": "2553809727",
-    "title": "KillCount",
-    "declared_mod_ids": [
-      "KillCount"
-    ],
-    "evidence": "descrição declara Mod ID: KillCount (busca por título; a busca pelo id só trazia patches)"
-  },
-  "MotorGate": {
-    "workshop_id": "3856400435",
-    "title": "Motorized Gate - Indestructible Auto Gate [B42]",
-    "declared_mod_ids": [
-      "MotorGate"
-    ],
-    "evidence": "descrição declara Mod ID: MotorGate"
-  },
-  "TFC_VehicleRamAttachmentMod": {
-    "workshop_id": "3841587904",
-    "title": "Car Ram Attachment / Vehicle Battering Ram / Strike Zombies with Cars",
-    "declared_mod_ids": [
-      "TFC_VehicleRamAttachmentMod"
-    ],
-    "evidence": "descrição declara Mod ID: TFC_VehicleRamAttachmentMod"
-  },
-  "74amgeneralM151A2extra": {
-    "workshop_id": "2785549133",
-    "title": "'74 AM General M151A2 MUTT",
-    "declared_mod_ids": [
-      "74amgeneralM151A2"
-    ],
-    "needs_download_verification": true,
-    "evidence": "nenhum item público declara este Mod ID isolado; presumido como 2º mod dentro do item do Ki5 (confirmar em mod.info após download)"
-  },
-  "83amgeneralM923extra": {
-    "workshop_id": "2811383142",
-    "title": "'83 AM General M923",
-    "declared_mod_ids": [
-      "83amgeneralM923"
-    ],
-    "needs_download_verification": true,
-    "evidence": "nenhum item público declara este Mod ID isolado; presumido como 2º mod dentro do item do Ki5 (confirmar em mod.info após download)"
-  },
-  "KI5trailers": {
-    "workshop_id": "3330403100",
-    "title": "Trailers!",
-    "declared_mod_ids": [
-      "KI5trailers"
-    ],
-    "evidence": "descrição declara Mod ID: KI5trailers (item do Ki5 'Trailers!', 1.8M inscritos); a busca pelo id só trazia patches/packs"
-  },
-  "PROJECTRVInterior42": {
-    "workshop_id": "3543229299",
-    "title": "[B42]Project RV Interior",
-    "declared_mod_ids": [
-      "PROJECTRVInterior42"
-    ],
-    "evidence": "descrição declara Mod ID: PROJECTRVInterior42 (item oficial, 838k inscritos); outro item que declara o id é um pack pessoal chinês de 9GB"
-  },
-  "95impreza": {
-    "workshop_id": "3647735736",
-    "title": "'95 Subaru Impreza WRX STI",
-    "declared_mod_ids": [
-      "95impreza"
-    ],
-    "evidence": "item original do Ki5 (506k inscritos, n=1); havia pack 'mods for server' declarando o id"
-  },
-  "83gmcVanduraATeam": {
-    "workshop_id": "3799732653",
-    "title": "'83 GMC G-Series Vans",
-    "declared_mod_ids": [
-      "83gmcGseriesVans",
-      "83gmcVanduraATeam"
-    ],
-    "evidence": "item original do Ki5 (281k inscritos, n=2); havia 'LithopiaCarPack' e 'AVTO' declarando o id"
-  },
-  "96lancerEVO": {
-    "workshop_id": "3647736504",
-    "title": "'96 Mitsubishi Lancer EVO IV",
-    "declared_mod_ids": [
-      "96lancerEVO"
-    ],
-    "evidence": "item original do Ki5 (650k inscritos, n=1); havia packs declarando o id"
-  },
-  "Project_Cook": {
-    "workshop_id": "3490188370",
-    "title": "Project Cook [B42]",
-    "declared_mod_ids": [
-      "Project_Cook",
-      "Project_Cook_Pixel_Icon_Pack"
-    ],
-    "evidence": "item oficial (808k inscritos, n=2)"
-  },
-  "Project_Cook_Pixel_Icon_Pack": {
-    "workshop_id": "3490188370",
-    "title": "Project Cook [B42]",
-    "declared_mod_ids": [
-      "Project_Cook",
-      "Project_Cook_Pixel_Icon_Pack"
-    ],
-    "evidence": "mesmo item do Project Cook (declara os dois Mod IDs)"
-  },
-  "TheShortcut": {
-    "workshop_id": "3470659758",
-    "title": "The Shortcut [B42]",
-    "declared_mod_ids": [
-      "TheShortcut"
-    ],
-    "evidence": "item oficial (422k inscritos, n=1)"
-  },
-  "KatanaStance2": {
-    "workshop_id": "3308966632",
-    "title": "KatanaStance2",
-    "declared_mod_ids": [
-      "KatanaStance2"
-    ],
-    "evidence": "item com o título exato do Mod ID (7.7k inscritos); a lista de ids declarados vem do pacote do autor"
-  },
-  "92amgeneralM998extra": {
-    "workshop_id": "2642541073",
-    "title": "'92 AM General M998 + M101A3 Cargo trailer",
-    "declared_mod_ids": [
-      "92amgeneralM998"
-    ],
-    "needs_download_verification": true,
-    "evidence": "nenhum item público declara este Mod ID isolado; presumido como 2º mod dentro do item do Ki5 (confirmar em mod.info após download)"
-  }
+ "ArmasB42": {
+  "workshop_id": "3787234689",
+  "title": "Armas & Profissões B42",
+  "declared_mod_ids": [
+   "ArmasB42"
+  ],
+  "evidence": "plysken.com/en/modids/ArmasB42 — único item que declara o Mod ID (descrição, footer)"
+ },
+ "Explosives": {
+  "workshop_id": "3745718141",
+  "title": "US Military Grenades [B42]",
+  "declared_mod_ids": [
+   "Explosives"
+  ],
+  "evidence": "plysken.com/en/modids/Explosives — 2 itens declaram 'Explosives'; escolhido o B42 ativo (195k inscritos) em vez do antigo B41 'Rocket launcher and land mines Mod'"
+ },
+ "FullBookcases": {
+  "workshop_id": "3804156157",
+  "title": "BADLANDS Furniture",
+  "declared_mod_ids": [
+   "FullBookcases"
+  ],
+  "evidence": "descrição do item traz 'Server operators WorkshopItems=3804156157 Mods=FullBookcases' (sem linha 'Mod ID:')"
+ },
+ "HBAmmoCraft": {
+  "workshop_id": "3610677934",
+  "title": "[41/42.21MP] Visible Casing Ejection Framework - Hot Brass",
+  "declared_mod_ids": [
+   "HBVCEFb42",
+   "HBTacReload",
+   "HBAmmoCraft"
+  ],
+  "evidence": "descrição declara Mod ID: HBVCEFb42 / HBTacReload / HBAmmoCraft"
+ },
+ "HBTacReload": {
+  "workshop_id": "3610677934",
+  "title": "[41/42.21MP] Visible Casing Ejection Framework - Hot Brass",
+  "declared_mod_ids": [
+   "HBVCEFb42",
+   "HBTacReload",
+   "HBAmmoCraft"
+  ],
+  "evidence": "descrição declara Mod ID: HBVCEFb42 / HBTacReload / HBAmmoCraft"
+ },
+ "KillCount": {
+  "workshop_id": "2553809727",
+  "title": "KillCount",
+  "declared_mod_ids": [
+   "KillCount"
+  ],
+  "evidence": "descrição declara Mod ID: KillCount (busca por título; a busca pelo id só trazia patches)"
+ },
+ "MotorGate": {
+  "workshop_id": "3856400435",
+  "title": "Motorized Gate - Indestructible Auto Gate [B42]",
+  "declared_mod_ids": [
+   "MotorGate"
+  ],
+  "evidence": "descrição declara Mod ID: MotorGate"
+ },
+ "TFC_VehicleRamAttachmentMod": {
+  "workshop_id": "3841587904",
+  "title": "Car Ram Attachment / Vehicle Battering Ram / Strike Zombies with Cars",
+  "declared_mod_ids": [
+   "TFC_VehicleRamAttachmentMod"
+  ],
+  "evidence": "descrição declara Mod ID: TFC_VehicleRamAttachmentMod"
+ },
+ "74amgeneralM151A2extra": {
+  "workshop_id": "2785549133",
+  "title": "'74 AM General M151A2 MUTT",
+  "declared_mod_ids": [
+   "74amgeneralM151A2"
+  ],
+  "needs_download_verification": true,
+  "evidence": "nenhum item público declara este Mod ID isolado; presumido como 2º mod dentro do item do Ki5 (confirmar em mod.info após download)"
+ },
+ "83amgeneralM923extra": {
+  "workshop_id": "2811383142",
+  "title": "'83 AM General M923",
+  "declared_mod_ids": [
+   "83amgeneralM923"
+  ],
+  "needs_download_verification": true,
+  "evidence": "nenhum item público declara este Mod ID isolado; presumido como 2º mod dentro do item do Ki5 (confirmar em mod.info após download)"
+ },
+ "KI5trailers": {
+  "workshop_id": "3330403100",
+  "title": "Trailers!",
+  "declared_mod_ids": [
+   "KI5trailers"
+  ],
+  "evidence": "descrição declara Mod ID: KI5trailers (item do Ki5 'Trailers!', 1.8M inscritos); a busca pelo id só trazia patches/packs"
+ },
+ "PROJECTRVInterior42": {
+  "workshop_id": "3543229299",
+  "title": "[B42]Project RV Interior",
+  "declared_mod_ids": [
+   "PROJECTRVInterior42"
+  ],
+  "evidence": "descrição declara Mod ID: PROJECTRVInterior42 (item oficial, 838k inscritos); outro item que declara o id é um pack pessoal chinês de 9GB"
+ },
+ "95impreza": {
+  "workshop_id": "3647735736",
+  "title": "'95 Subaru Impreza WRX STI",
+  "declared_mod_ids": [
+   "95impreza"
+  ],
+  "evidence": "item original do Ki5 (506k inscritos, n=1); havia pack 'mods for server' declarando o id"
+ },
+ "83gmcVanduraATeam": {
+  "workshop_id": "3799732653",
+  "title": "'83 GMC G-Series Vans",
+  "declared_mod_ids": [
+   "83gmcGseriesVans",
+   "83gmcVanduraATeam"
+  ],
+  "evidence": "item original do Ki5 (281k inscritos, n=2); havia 'LithopiaCarPack' e 'AVTO' declarando o id"
+ },
+ "96lancerEVO": {
+  "workshop_id": "3647736504",
+  "title": "'96 Mitsubishi Lancer EVO IV",
+  "declared_mod_ids": [
+   "96lancerEVO"
+  ],
+  "evidence": "item original do Ki5 (650k inscritos, n=1); havia packs declarando o id"
+ },
+ "Project_Cook": {
+  "workshop_id": "3490188370",
+  "title": "Project Cook [B42]",
+  "declared_mod_ids": [
+   "Project_Cook",
+   "Project_Cook_Pixel_Icon_Pack"
+  ],
+  "evidence": "item oficial (808k inscritos, n=2)"
+ },
+ "Project_Cook_Pixel_Icon_Pack": {
+  "workshop_id": "3490188370",
+  "title": "Project Cook [B42]",
+  "declared_mod_ids": [
+   "Project_Cook",
+   "Project_Cook_Pixel_Icon_Pack"
+  ],
+  "evidence": "mesmo item do Project Cook (declara os dois Mod IDs)"
+ },
+ "TheShortcut": {
+  "workshop_id": "3470659758",
+  "title": "The Shortcut [B42]",
+  "declared_mod_ids": [
+   "TheShortcut"
+  ],
+  "evidence": "item oficial (422k inscritos, n=1)"
+ },
+ "KatanaStance2": {
+  "workshop_id": "3308966632",
+  "title": "KatanaStance2",
+  "declared_mod_ids": [
+   "KatanaStance2"
+  ],
+  "evidence": "item com o título exato do Mod ID (7.7k inscritos); a lista de ids declarados vem do pacote do autor"
+ },
+ "92amgeneralM998extra": {
+  "workshop_id": "2642541073",
+  "title": "'92 AM General M998 + M101A3 Cargo trailer",
+  "declared_mod_ids": [
+   "92amgeneralM998"
+  ],
+  "needs_download_verification": true,
+  "evidence": "nenhum item público declara este Mod ID isolado; presumido como 2º mod dentro do item do Ki5 (confirmar em mod.info após download)"
+ },
+ "EmreMotorhome": {
+  "workshop_id": "3862481370",
+  "title": "MISSING VANILLA VEHICLE PACK",
+  "declared_mod_ids": [
+   "EmreMotorhome"
+  ],
+  "evidence": "mod.info do item 3862481370 (workshop/content/108600/3862481370/mods/EmreMotorhome/42/mod.info) declara id=EmreMotorhome; pedido do usuário"
+ },
+ "BaseMovelBlindada": {
+  "workshop_id": "3861469874",
+  "title": "Base Móvel Blindada",
+  "declared_mod_ids": [
+   "BaseMovelBlindada"
+  ],
+  "evidence": "mod.info do item 3861469874; pedido do usuário; require=ZombieBuddy (mod Java via ZombieBuddy)"
+ },
+ "ZombieBuddy": {
+  "workshop_id": "3619862853",
+  "title": "ZombieBuddy",
+  "declared_mod_ids": [
+   "ZombieBuddy"
+  ],
+  "evidence": "dependência exigida por BaseMovelBlindada (require=ZombieBuddy); mod.info id=ZombieBuddy"
+ },
+ "SpawnSelectImage-ModMaps": {
+  "workshop_id": "3563035377",
+  "title": "SpawnSelectImage-ModMaps",
+  "declared_mod_ids": [
+   "SpawnSelectImage-ModMaps"
+  ],
+  "evidence": "mod.info do item 3563035377; pedido do usuário"
+ },
+ "ThisIsYourLifePTBR": {
+  "workshop_id": "3774764561",
+  "title": "[GUI] This Is Your Life [B42.22] WIP (Brazilian Portuguese)",
+  "declared_mod_ids": [
+   "ThisIsYourLifePTBR"
+  ],
+  "evidence": "mod.info do item 3774764561 (tradução PT-BR); require=ThisIsYourLife; pedido do usuário"
+ },
+ "ThisIsYourLife": {
+  "workshop_id": "3773911887",
+  "title": "This Is Your Life [B42 Stable] WIP",
+  "declared_mod_ids": [
+   "ThisIsYourLife"
+  ],
+  "evidence": "dependência exigida pela tradução ThisIsYourLifePTBR (require=ThisIsYourLife); mod.info id=ThisIsYourLife"
+ },
+ "BLTAnnotations": {
+  "workshop_id": "2815560151",
+  "title": "Share Annotations",
+  "declared_mod_ids": [
+   "BLTAnnotations"
+  ],
+  "evidence": "mod.info do item 2815560151 (name=Share Annotations, id=BLTAnnotations); pedido do usuário"
+ },
+ "MinidoracatMiniMapCompatFor42": {
+  "workshop_id": "3765182411",
+  "title": "[B42] MiniMap - MOD Compatibility by Minidoracat",
+  "declared_mod_ids": [
+   "MinidoracatMiniMapCompatFor42"
+  ],
+  "evidence": "mod.info do item 3765182411; require=MinidoracatMiniMapFor42; pedido do usuário"
+ },
+ "MinidoracatMiniMapFor42": {
+  "workshop_id": "3763913359",
+  "title": "[B42] MiniMap by Minidoracat",
+  "declared_mod_ids": [
+   "MinidoracatMiniMapFor42"
+  ],
+  "evidence": "dependência exigida por MinidoracatMiniMapCompatFor42; require=MinidoracatUIFor42; item 3763913359"
+ }
 }
