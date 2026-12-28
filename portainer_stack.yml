@@ -1,0 +1,34 @@
+# Stack do Portainer — Project Zomboid B42 (42.23.0) com os 207 mods do serverzomboid.
+# Uso: Portainer > Stacks > Add stack > Web editor, cole este arquivo e defina
+# ADMIN_PASSWORD e RCON_PASSWORD em "Environment variables" (as demais têm padrão).
+# MODS e WORKSHOP_ITEMS já vêm embutidos na imagem (ENV), não precisa declará-los aqui.
+services:
+  zomboid-server:
+    image: andremmoraes/serverzomboid:latest
+    container_name: zomboid-server
+    restart: unless-stopped
+    stop_grace_period: 120s
+    environment:
+      SERVER_NAME: ${SERVER_NAME:-serverzomboid}
+      SERVER_MEMORY: ${SERVER_MEMORY:-8g}
+      ADMIN_USERNAME: ${ADMIN_USERNAME:-andremmoraes}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?defina ADMIN_PASSWORD nas variaveis da stack}
+      RCON_PORT: ${RCON_PORT:-27015}
+      RCON_PASSWORD: ${RCON_PASSWORD:?defina RCON_PASSWORD nas variaveis da stack}
+      PUBLIC: ${PUBLIC:-false}
+      PUBLIC_NAME: ${PUBLIC_NAME:-ServerZomboid BR}
+      PUBLIC_DESCRIPTION: ${PUBLIC_DESCRIPTION:-Servidor Project Zomboid Build 42 com mods de veiculos, armas e construcao}
+      MAX_PLAYERS: ${MAX_PLAYERS:-16}
+      PVP: ${PVP:-true}
+    ports:
+      - "16261:16261/udp"
+      - "16262:16262/udp"
+      - "127.0.0.1:27015:27015/tcp" # RCON (console de admin) — só localhost
+    volumes:
+      - zomboid_data:/root/Zomboid # saves, .ini, logs, backups
+      - zomboid_workshop:/root/.local/share/Steam/steamapps/workshop # mods da Workshop
+    mem_limit: ${MEM_LIMIT:-10g}
+
+volumes:
+  zomboid_data:
+  zomboid_workshop:

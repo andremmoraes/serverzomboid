@@ -116,6 +116,14 @@ docker push andremmoraes/serverzomboid:42.23.0-mods207
 - Os itens da Workshop **não** vão na imagem: o entrypoint baixa o que faltar no primeiro start
   (volume `./workshop`), como antes.
 
+## Stack para Portainer
+
+`portainer_stack.yml` traz o mesmo serviço no formato de stack do Portainer (volumes nomeados
+`zomboid_data` e `zomboid_workshop`, variáveis de ambiente com `ADMIN_PASSWORD` e `RCON_PASSWORD`
+obrigatórias). Em Portainer: **Stacks → Add stack → Web editor**, cole o arquivo e preencha as
+duas senhas em *Environment variables*. `MODS`/`WORKSHOP_ITEMS` não precisam ser declarados
+(estão embutidos na imagem).
+
 ### Observações do log (não fatais, mantidos)
 
 - `ModernFirearmsSystem` (`Escape from Kentucky4215`): `ISPlace3DItemCursor_Fix.lua` referencia
